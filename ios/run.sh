@@ -23,5 +23,12 @@ xcodegen generate
 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination "id=$UDID" -derivedDataPath /tmp/dd | tail -15
 xcrun simctl openurl "$UDID" https://carimakanhalal.com/
 sleep 15
-TEST_RUNNER_PAGE_LANG=$LANG_ xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -destination "id=$UDID" -derivedDataPath /tmp/dd | tail -60
+# Safari on the simulator quits or misses a tap now and then: start over until the installed app has opened.
+for try in 1 2 3 4; do
+  rm -f /tmp/shots/*.png /tmp/shots/0*.txt /tmp/shots/fail* /tmp/shots/taps.txt
+  TEST_RUNNER_PAGE_LANG=$LANG_ xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -destination "id=$UDID" -derivedDataPath /tmp/dd | grep -v "Get all elements\|Checking existence" | tail -40
+  [ -f /tmp/shots/08-app.png ] && break
+  xcrun simctl terminate "$UDID" com.apple.mobilesafari; sleep 3
+  xcrun simctl openurl "$UDID" https://carimakanhalal.com/; sleep 15
+done
 xcrun simctl io "$UDID" screenshot /tmp/shots/zz-end.png

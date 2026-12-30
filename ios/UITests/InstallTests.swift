@@ -63,6 +63,11 @@ final class InstallTests: XCTestCase {
             tap(more)
             shot("02-menu", safari)
             button = find(safari, share)
+            if button == nil {  // the first tap was missed
+                more.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5)).tap()
+                shot("02-menu", safari)
+                button = find(safari, share)
+            }
         }
         guard let button else { shot("fail-share", safari); return XCTFail("no Share") }
         tap(button)
