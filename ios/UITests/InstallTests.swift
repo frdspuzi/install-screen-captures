@@ -71,6 +71,9 @@ final class InstallTests: XCTestCase {
         if safari.state != .runningForeground { safari.activate(); sleep(15) }
         redrawMap(safari)
         shot("01-page", safari)
+        // A page that is there but not painted makes a very small picture.
+        let page = (try? Data(contentsOf: URL(fileURLWithPath: "\(out)/01-page.png")).count) ?? 0
+        if page < 700_000 { return XCTFail("the page is not painted: \(page) bytes") }
 
         let share = ["ShareButton", "Share", "Share…", "Kongsi", "Kongsi…"]
         var button = find(safari, share, wait: 2)
@@ -88,11 +91,13 @@ final class InstallTests: XCTestCase {
         guard let button else { shot("fail-share", safari); return XCTFail("no Share") }
         tap(button)
         _ = find(safari, ["Copy", "Salin"], wait: 20)
+        sleep(12)  // the icons come later
         shot("03-share", safari)
 
         let add = ["Add to Home Screen", "Tambah ke Skrin Utama", "Tambah pada Skrin Utama"]
         if find(safari, add, wait: 1) == nil, let more = find(safari, ["View More", "Lihat Lagi", "Lihat Lebih"], wait: 1) {
             tap(more)
+            sleep(8)
             shot("04-more", safari)
         }
         for _ in 0..<5 where find(safari, add, wait: 1) == nil {
@@ -103,13 +108,18 @@ final class InstallTests: XCTestCase {
         guard let row = find(safari, add) else { shot("fail-add", safari); return XCTFail("no Add to Home Screen") }
         tap(row)
         sleep(12)  // the sheet is empty at first
+        for _ in 0..<15 {
+            if let add = find(safari, ["Add", "Tambah"], wait: 1), add.isEnabled { break }
+            sleep(3)
+        }
+        if let tip = find(safari, ["Continue", "Teruskan"], wait: 2) { tip.tap(); sleep(3) }  // the keyboard's first-run tip
         shot("06-dialog", safari)
 
         guard let done = find(safari, ["Add", "Tambah"]) else { shot("fail-done", safari); return XCTFail("no Add") }
         tap(done)
-        sleep(8)
+        sleep(30)  // the icons are grey at first
         shot("07-home", home)
-        guard let icon = find(home, ["CariMakanHalal"], wait: 10) else { shot("fail-icon", home); return XCTFail("no icon") }
+        guard let icon = find(home, ["CariMakanHalal"], wait: 30) else { shot("fail-icon", home); return XCTFail("no icon") }
         tap(icon)
         sleep(20)
         redrawMap(home)
