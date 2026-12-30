@@ -18,7 +18,7 @@ xcrun simctl spawn "$UDID" defaults write "Apple Global Domain" AppleLocale -str
 xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID"
 xcrun simctl ui "$UDID" appearance light
 xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ""
-which xcodegen || brew install xcodegen
+which xcodegen || brew install xcodegen || { curl -sL -o /tmp/xg.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip && unzip -q /tmp/xg.zip -d /tmp/xg && export PATH="/tmp/xg/xcodegen/bin:$PATH"; }
 xcodegen generate
 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination "id=$UDID" -derivedDataPath /tmp/dd | tail -15
 xcrun simctl openurl "$UDID" https://carimakanhalal.com/
@@ -28,7 +28,9 @@ for try in 1 2 3 4; do
   rm -f /tmp/shots/*.png /tmp/shots/0*.txt /tmp/shots/fail* /tmp/shots/taps.txt
   TEST_RUNNER_PAGE_LANG=$LANG_ xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -destination "id=$UDID" -derivedDataPath /tmp/dd | grep -v "Get all elements\|Checking existence" | tail -40
   [ -f /tmp/shots/08-app.png ] && break
-  xcrun simctl terminate "$UDID" com.apple.mobilesafari; sleep 3
+  # Once Safari has crashed its pages stay blank: restart the phone.
+  xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID"; sleep 20
+  xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ""
   xcrun simctl openurl "$UDID" https://carimakanhalal.com/; sleep 15
 done
 xcrun simctl io "$UDID" screenshot /tmp/shots/zz-end.png
