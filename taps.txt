@@ -1,0 +1,5 @@
+com.android.chrome:id/negative_button | 449 1658 680 1784
+EN | 939 252 1047 336
+com.android.chrome:id/menu_button_wrapper | 954 63 1080 210
+Add to Home screen | 493 1551 917 1677
+Install app | 90 999 353 1084

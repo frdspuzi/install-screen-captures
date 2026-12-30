@@ -1,0 +1,3 @@
+not found ('com.android.chrome:id/positive_button', 'com.android.chrome:id/button_install', 'Install', 'Pasang')
+not found ('CariMakanHalal',)
+not found ('CariMakanHalal',)
