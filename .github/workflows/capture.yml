@@ -1,5 +1,5 @@
-name: capture
-on: { push: { branches: [main] }, workflow_dispatch: {} }
+name: iphone
+on: { push: { branches: [main], paths: ['ios/**'] }, workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
   ios:
@@ -15,28 +15,3 @@ jobs:
       - run: mkdir -p /tmp/shots; bash ios/run.sh ${{ matrix.language }} ${{ matrix.phone.major }} 2>&1 | tee /tmp/shots/log.txt
       - if: always()
         run: bash save.sh shots-ios${{ matrix.phone.major }}-${{ matrix.language }}
-  android:
-    strategy:
-      fail-fast: false
-      matrix:
-        language: [ms, en]
-        image: [{ api: '37.0', target: google_apis }, { api: '37.1', target: google_apis_ps16k }]
-    runs-on: ubuntu-latest
-    timeout-minutes: 45
-    steps:
-      - uses: actions/checkout@v4
-      - run: |
-          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
-          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm; mkdir -p /tmp/shots
-      - uses: reactivecircus/android-emulator-runner@v2
-        with:
-          api-level: ${{ matrix.image.api }}
-          target: ${{ matrix.image.target }}
-          arch: x86_64
-          profile: pixel_7
-          ram-size: 4096M
-          disable-animations: false
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
-          script: python3 android/run.py ${{ matrix.language }} 2>&1 | tee /tmp/shots/log.txt
-      - if: always()
-        run: bash save.sh shots-android${{ matrix.image.api }}-${{ matrix.language }}
