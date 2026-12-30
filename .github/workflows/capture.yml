@@ -7,8 +7,7 @@ jobs:
       fail-fast: false
       matrix:
         language: [ms, en]
-        phone: [{ major: 26, image: macos-26 }, { major: 27, image: xcode-27 }]
-        exclude: [{ language: en, phone: { major: 27, image: xcode-27 } }]
+        phone: [{ major: 18, image: macos-15 }, { major: 26, image: macos-26 }, { major: 27, image: xcode-27 }]
     runs-on: ${{ matrix.phone.image }}
     timeout-minutes: 45
     steps:

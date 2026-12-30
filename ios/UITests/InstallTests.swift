@@ -93,6 +93,8 @@ final class InstallTests: XCTestCase {
         _ = find(safari, ["Copy", "Salin"], wait: 20)
         sleep(12)  // the icons come later
         shot("03-share", safari)
+        let sheet = (try? Data(contentsOf: URL(fileURLWithPath: "\(out)/03-share.png")).count) ?? 0
+        if sheet < 700_000 { return XCTFail("the page behind the share sheet is not painted: \(sheet) bytes") }
 
         let add = ["Add to Home Screen", "Tambah ke Skrin Utama", "Tambah pada Skrin Utama"]
         if find(safari, add, wait: 1) == nil, let more = find(safari, ["View More", "Lihat Lagi", "Lihat Lebih"], wait: 1) {
@@ -123,6 +125,7 @@ final class InstallTests: XCTestCase {
         tap(icon)
         sleep(20)
         redrawMap(home)
+        redrawMap(home)  // once was not enough on iOS 26
         shot("08-app", home)
     }
 }
