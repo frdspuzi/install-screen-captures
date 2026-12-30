@@ -1,0 +1,4 @@
+com.android.chrome:id/negative_button | 448 1694 679 1820
+com.android.chrome:id/menu_button | 954 136 1080 283
+Add to Home screen | 493 1918 917 2044
+Install | 780 1474 1011 1600
