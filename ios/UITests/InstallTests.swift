@@ -37,6 +37,7 @@ final class InstallTests: XCTestCase {
     }
 
     func testInstall() throws {
+        continueAfterFailure = false
         try? FileManager.default.createDirectory(atPath: out, withIntermediateDirectories: true)
         // Safari 26 sometimes quits on the simulator while the page starts: open it again.
         for _ in 0..<4 {
@@ -46,7 +47,11 @@ final class InstallTests: XCTestCase {
         }
         try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: "\(out)/00-first.png"))
         // The first-run tip above the toolbar goes away with a tap on its cross (or anywhere quiet on the page).
-        if let ok = find(safari, ["Close", "Tutup"], wait: 2) { tap(ok); sleep(2) }
+        if let ok = find(safari, ["Close", "Tutup"], wait: 2) {
+            tap(ok)
+            sleep(6)  // Safari 26.4 quits here on the simulator
+            if safari.state != .runningForeground { safari.activate(); sleep(25) }
+        }
         if ProcessInfo.processInfo.environment["PAGE_LANG"] == "en", let en = find(safari, ["EN"], wait: 5) { tap(en); sleep(4) }
         if safari.state != .runningForeground { safari.activate(); sleep(15) }
         shot("01-page", safari)
@@ -81,7 +86,7 @@ final class InstallTests: XCTestCase {
 
         guard let done = find(safari, ["Add", "Tambah"]) else { shot("fail-done", safari); return XCTFail("no Add") }
         tap(done)
-        sleep(4)
+        sleep(8)
         shot("07-home", home)
         guard let icon = find(home, ["CariMakanHalal"], wait: 10) else { shot("fail-icon", home); return XCTFail("no icon") }
         tap(icon)
