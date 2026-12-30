@@ -16,7 +16,11 @@ jobs:
       - if: always()
         run: bash save.sh shots-ios${{ matrix.phone.major }}-${{ matrix.language }}
   android:
-    strategy: { fail-fast: false, matrix: { language: [ms, en] } }
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [ms, en]
+        image: [{ api: '37.0', target: google_apis }, { api: '37.1', target: google_apis_ps16k }]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -26,8 +30,8 @@ jobs:
           sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm; mkdir -p /tmp/shots
       - uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 36
-          target: google_apis
+          api-level: ${{ matrix.image.api }}
+          target: ${{ matrix.image.target }}
           arch: x86_64
           profile: pixel_7
           ram-size: 4096M
@@ -35,4 +39,4 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
           script: python3 android/run.py ${{ matrix.language }} 2>&1 | tee /tmp/shots/log.txt
       - if: always()
-        run: bash save.sh shots-android-${{ matrix.language }}
+        run: bash save.sh shots-android${{ matrix.image.api }}-${{ matrix.language }}

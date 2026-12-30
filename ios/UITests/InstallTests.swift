@@ -18,7 +18,7 @@ final class InstallTests: XCTestCase {
         let until = Date().addingTimeInterval(wait)
         repeat {
             for p in same + begins {
-                for q in [app.buttons, app.cells, app.otherElements, app.staticTexts] {
+                for q in [app.buttons, app.switches, app.cells, app.icons, app.staticTexts] {
                     if let e = q.matching(p).allElementsBoundByIndex.first(where: { $0.exists && $0.isHittable }) { return e }
                 }
             }
@@ -38,11 +38,17 @@ final class InstallTests: XCTestCase {
 
     func testInstall() throws {
         try? FileManager.default.createDirectory(atPath: out, withIntermediateDirectories: true)
-        XCTAssertTrue(safari.wait(for: .runningForeground, timeout: 60))
-        sleep(12)
-        shot("00-first", safari)
-        if let ok = find(safari, ["Continue", "Teruskan", "Not Now", "Bukan Sekarang", "Close", "Tutup"], wait: 2) { ok.tap(); sleep(2) }
-        if ProcessInfo.processInfo.environment["PAGE_LANG"] == "en", let en = find(safari, ["EN"], wait: 5) { en.tap(); sleep(3) }
+        // Safari 26 sometimes quits on the simulator while the page starts: open it again.
+        for _ in 0..<4 {
+            if safari.state != .runningForeground { safari.activate() }
+            sleep(20)
+            if safari.state == .runningForeground { break }
+        }
+        try? XCUIScreen.main.screenshot().pngRepresentation.write(to: URL(fileURLWithPath: "\(out)/00-first.png"))
+        // The first-run tip above the toolbar goes away with a tap on its cross (or anywhere quiet on the page).
+        if let ok = find(safari, ["Close", "Tutup"], wait: 2) { tap(ok); sleep(2) }
+        if ProcessInfo.processInfo.environment["PAGE_LANG"] == "en", let en = find(safari, ["EN"], wait: 5) { tap(en); sleep(4) }
+        if safari.state != .runningForeground { safari.activate(); sleep(15) }
         shot("01-page", safari)
 
         let share = ["ShareButton", "Share", "Share…", "Kongsi", "Kongsi…"]
@@ -55,10 +61,11 @@ final class InstallTests: XCTestCase {
         }
         guard let button else { shot("fail-share", safari); return XCTFail("no Share") }
         tap(button)
+        _ = find(safari, ["Copy", "Salin"], wait: 20)
         shot("03-share", safari)
 
         let add = ["Add to Home Screen", "Tambah ke Skrin Utama", "Tambah pada Skrin Utama"]
-        if find(safari, add, wait: 1) == nil, let more = find(safari, ["View More", "Lihat Lagi", "Lihat Lebih", "More", "Lagi"], wait: 1) {
+        if find(safari, add, wait: 1) == nil, let more = find(safari, ["View More", "Lihat Lagi", "Lihat Lebih"], wait: 1) {
             tap(more)
             shot("04-more", safari)
         }
@@ -69,6 +76,7 @@ final class InstallTests: XCTestCase {
         shot("05-scrolled", safari)
         guard let row = find(safari, add) else { shot("fail-add", safari); return XCTFail("no Add to Home Screen") }
         tap(row)
+        sleep(12)  // the sheet is empty at first
         shot("06-dialog", safari)
 
         guard let done = find(safari, ["Add", "Tambah"]) else { shot("fail-done", safari); return XCTFail("no Add") }
@@ -77,7 +85,7 @@ final class InstallTests: XCTestCase {
         shot("07-home", home)
         guard let icon = find(home, ["CariMakanHalal"], wait: 10) else { shot("fail-icon", home); return XCTFail("no icon") }
         tap(icon)
-        sleep(12)
+        sleep(20)
         shot("08-app", home)
     }
 }
