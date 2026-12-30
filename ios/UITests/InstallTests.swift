@@ -78,7 +78,7 @@ final class InstallTests: XCTestCase {
         let share = ["ShareButton", "Share", "Share…", "Kongsi", "Kongsi…"]
         var button = find(safari, share, wait: 2)
         if button == nil {
-            guard let more = find(safari, ["MoreMenuButton", "PageFormatMenuButton", "More", "Lagi", "Page Menu", "Menu Halaman"]) else { shot("fail-more", safari); return XCTFail("no page menu") }
+            guard let more = find(safari, ["MoreMenuButton", "More", "Lagi"]) else { shot("fail-more", safari); return XCTFail("no page menu") }
             tap(more)
             shot("02-menu", safari)
             button = find(safari, share)

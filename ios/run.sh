@@ -9,7 +9,8 @@ UDID=$(xcrun simctl list devices available -j | python3 -c "
 import json,sys
 want=['iPhone 17','iPhone 16','iPhone 18 Pro','iPhone 17 Pro']
 all=[(r,d) for r,ds in json.load(sys.stdin)['devices'].items() if 'iOS-$MAJOR-' in r for d in ds]
-all.sort(key=lambda x:(int(x[0].split('-')[-1]) * (1 if '$MAJOR' == '26' else -1), want.index(x[1]['name']) if x[1]['name'] in want else 9))  # the oldest iOS 26 (26.4 does not paint), else the newest
+all=[x for x in all if x[1]['name'] in want]
+all.sort(key=lambda x:(int(x[0].split('-')[-1]), want.index(x[1]['name'])))  # the oldest of this iOS: 26.4 does not paint
 print(all[0][1]['udid'])")
 [ "$LANG_" = ms ] && LOCALE=ms_MY CODE=ms-MY || LOCALE=en_MY CODE=en-MY
 xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID"
