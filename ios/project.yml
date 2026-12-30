@@ -1,0 +1,12 @@
+name: Captures
+options: { deploymentTarget: { iOS: "18.0" }, bundleIdPrefix: com.example.captures }
+targets:
+  Host: { type: application, platform: iOS, sources: [App], settings: { GENERATE_INFOPLIST_FILE: YES, CODE_SIGNING_ALLOWED: NO } }
+  UITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [UITests]
+    dependencies: [{ target: Host }]
+    settings: { GENERATE_INFOPLIST_FILE: YES, CODE_SIGNING_ALLOWED: NO, SWIFT_VERSION: "5.0" }
+schemes:
+  UITests: { build: { targets: { UITests: [test], Host: all } }, test: { targets: [UITests] } }
