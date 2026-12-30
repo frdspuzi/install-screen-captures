@@ -36,6 +36,21 @@ final class InstallTests: XCTestCase {
         e.tap()
     }
 
+    /// The state map is sometimes left blank by the simulator: open a state and close it again, so the page draws it once more.
+    var chip = CGPoint.zero, cross = CGPoint.zero
+    func point(_ p: CGPoint) -> XCUICoordinate { home.coordinate(withNormalizedOffset: .zero).withOffset(CGVector(dx: p.x, dy: p.y)) }
+    func redrawMap(_ app: XCUIApplication) {
+        if chip == .zero {
+            guard let title = find(app, ["Cari ikut negeri", "Browse by state"], wait: 5) else { return }
+            let w = app.frame.width
+            chip = CGPoint(x: w * 0.56, y: title.frame.midY + w * 0.27)
+        }
+        point(chip).tap(); sleep(3)
+        if cross == .zero, let close = find(app, ["Semua negeri", "All states"], wait: 5) { cross = CGPoint(x: close.frame.midX, y: close.frame.midY) }
+        guard cross != .zero else { return }
+        point(cross).tap(); sleep(4)
+    }
+
     func testInstall() throws {
         continueAfterFailure = false
         try? FileManager.default.createDirectory(atPath: out, withIntermediateDirectories: true)
@@ -54,6 +69,7 @@ final class InstallTests: XCTestCase {
         }
         if ProcessInfo.processInfo.environment["PAGE_LANG"] == "en", let en = find(safari, ["EN"], wait: 5) { tap(en); sleep(4) }
         if safari.state != .runningForeground { safari.activate(); sleep(15) }
+        redrawMap(safari)
         shot("01-page", safari)
 
         let share = ["ShareButton", "Share", "Share…", "Kongsi", "Kongsi…"]
@@ -96,6 +112,7 @@ final class InstallTests: XCTestCase {
         guard let icon = find(home, ["CariMakanHalal"], wait: 10) else { shot("fail-icon", home); return XCTFail("no icon") }
         tap(icon)
         sleep(20)
+        redrawMap(home)
         shot("08-app", home)
     }
 }
