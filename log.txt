@@ -1,0 +1,4 @@
+not found ('Install and create shortcut', 'Pasang dan buat pintasan', 'Install app', 'Pasang apl', 'Add to Home screen', 'Tambah pada Skrin Utama', 'Tambah ke skrin utama', 'Tambahkan pada')
+not found ('com.android.chrome:id/positive_button', 'com.android.chrome:id/button_install', 'Install', 'Pasang')
+not found ('CariMakanHalal',)
+not found ('CariMakanHalal',)

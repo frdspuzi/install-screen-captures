@@ -1,0 +1,6 @@
+    versionName=149.0.7827.5
+    versionName=149.0.7827.5
+17
+ms-MY
+Physical size: 1080x2400
+Physical density: 420

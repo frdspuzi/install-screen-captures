@@ -1,0 +1,4 @@
+com.android.chrome:id/negative_button | 317 1694 680 1820
+com.android.chrome:id/menu_button | 954 136 1080 283
+Tambahkan kepada Skrin utama | 493 1729 1023 1855
+Pasang | 780 1474 1011 1600
