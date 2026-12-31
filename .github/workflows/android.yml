@@ -1,5 +1,5 @@
-name: android
-on: { push: { branches: [main], paths: ['android/**'] }, workflow_dispatch: {} }
+name: android-play
+on: { push: { branches: [playstore] }, workflow_dispatch: {} }
 permissions: { contents: write }
 jobs:
   android:
@@ -7,7 +7,7 @@ jobs:
       fail-fast: false
       matrix:
         language: [ms, en]
-        image: [{ api: '37.0', target: google_apis }]
+        image: [{ api: '37.0', target: google_apis_playstore }, { api: '36', target: google_apis_playstore }]
     runs-on: ubuntu-latest
     timeout-minutes: 45
     steps:
@@ -26,4 +26,4 @@ jobs:
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
           script: python3 android/run.py ${{ matrix.language }} 2>&1 | tee /tmp/shots/log.txt
       - if: always()
-        run: bash save.sh shots-android${{ matrix.image.api }}-${{ matrix.language }}
+        run: bash save.sh shots-play${{ matrix.image.api }}-${{ matrix.language }}

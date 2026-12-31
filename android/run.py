@@ -67,6 +67,7 @@ def fix_head(port=9222):
 
 adb('root'); time.sleep(3); adb('wait-for-device')
 sh(f'setprop persist.sys.locale {"ms-MY" if LANG == "ms" else "en-US"}')
+sh(f'settings put system system_locales {"ms-MY" if LANG == "ms" else "en-US"}')  # phones with the Play Store give no root
 adb('reboot'); time.sleep(10); adb('wait-for-device')
 for _ in range(60):
     if '1' in sh('getprop sys.boot_completed'): break
@@ -100,6 +101,7 @@ shot('04b-dialog')
 tap('Add to home screen', 'Tambahkan pada skrin utama', wait=10)
 time.sleep(25)
 shot('05-after')
+open(f'{OUT}/webapk.txt', 'w').write(sh('pm list packages | grep -i webapk; dumpsys package com.android.vending | grep versionName; dumpsys shortcut | grep -i -A3 carimakan | head -20'))
 sh('input keyevent HOME'); shot('06-home')
 sh('input swipe 950 1000 150 1000 250'); shot('07-home-2')
 tap('CariMakanHalal', wait=8)
