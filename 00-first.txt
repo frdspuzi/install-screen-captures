@@ -1,0 +1,247 @@
+Attributes: Application, 0x10aa7a800, pid: 47238, label: 'Safari'
+Element subtree:
+ →Application, 0x10aa7a800, pid: 47238, label: 'Safari'
+    Window (Main), 0x10aa7e940, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10aa7fac0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10aa7fc00, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x10aa7fd40, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=D0515876-3ED5-4A30-A737-7AE18AE3CBBA&UsingLoweredBar=true&IsSecure=true&IsTabBarAvailable=false'
+            Other, 0x10aa7f700, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x10aa7f840, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x10aa7f980, {{0.0, 0.0}, {402.0, 49.0}}
+                  Other, 0x10aa7f340, {{0.0, 0.0}, {402.0, 49.0}}
+                  Other, 0x10aa7f480, {{0.0, 0.0}, {402.0, 49.0}}
+                Other, 0x10aa7f0c0, {{0.0, 0.0}, {402.0, 62.0}}
+                ScrollView, 0x10aa7f200, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x10aa7ee40, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x10aa7ea80, {{0.0, 0.0}, {402.0, 102.0}}
+                  Other, 0x10aa7ebc0, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x10aa7e6c0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=6EBE1E5D-EEE2-4762-9270-9D8B41AC444A&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=47254'
+                    WebView, 0x10aa7e800, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'WebView'
+                      WebView, 0x10aa7c3c0, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x10aa7cc80, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x10aa7e580, {{0.0, 0.0}, {402.0, 89.0}}
+                          Other, 0x10aa7cf00, {{0.0, 736.0}, {402.0, 138.0}}
+                        Other, 0x10aa7ca00, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x10aa7cdc0, {{0.0, 0.0}, {402.0, 89.0}}
+                        WebView, 0x10aa7c8c0, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x10aa7cb40, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x10aa7c140, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x10aa7c640, {{0.0, 62.0}, {402.0, 874.0}}
+                                Other, 0x10aa7c500, {{0.0, 62.0}, {402.0, 714.0}}, label: 'Peta restoran halal JAKIM | CariMakanHalal', Focused
+                                  Other, 0x10aa7c280, {{21.0, 83.0}, {40.0, 40.0}}, label: 'Menu aplikasi', Focused
+                                  Other, 0x10aa7c780, {{61.0, 83.0}, {320.0, 40.0}}, label: 'carian', Focused
+                                    Button, 0x10aa7c000, {{61.0, 81.0}, {44.0, 44.0}}, label: 'Cari', Focused
+                                    SearchField, 0x10aa7ef80, {{61.0, 83.0}, {320.0, 40.0}}, label: 'Cari...', placeholderValue: 'Cari...', value: Cari..., Focused
+                                      Other, 0x10ab30000, {{101.0, 93.0}, {264.0, 20.0}}, Focused
+                                        StaticText, 0x10ab30140, {{101.0, 93.0}, {43.0, 20.0}}, label: 'Cari...', value: Cari..., Focused
+                                      StaticText, 0x10ab30280, {{101.0, 93.0}, {43.0, 20.0}}, label: 'Cari...', value: Cari..., Focused
+                                  Other, 0x10ab303c0, {{12.0, 140.0}, {82.0, 32.0}}, label: 'Menu', Focused
+                                  Other, 0x10ab30500, {{70.0, 692.0}, {262.0, 61.0}}, Focused
+                                    Button, 0x10ab30640, {{70.0, 692.0}, {262.0, 61.0}}, label: 'Tempat ini ada sijil halal?', Focused
+                                  Button, 0x10ab30780, {{12.0, 704.0}, {48.0, 48.0}}, label: 'Lokasi disekat. Tunjuk cara membenarkannya', Focused
+                                  Other, 0x10ab308c0, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                    Button, 0x10ab30a00, {{0.0, 62.0}, {402.0, 10.0}}, label: 'Pintasan papan kekunci', Focused
+                                  Other, 0x10ab30b40, {{0.0, 62.0}, {402.0, 714.0}}, label: 'Peta', Focused
+                                  Other, 0x10ab30c80, {{0.0, 62.0}, {402.0, 714.0}}, Focused
+                                    Other, 0x10ab30dc0, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                      Other, 0x10ab30f00, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                        Other, 0x10ab31040, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                          Other, 0x10ab31180, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                            Other, 0x10ab312c0, {{161.0, 322.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab31400, {{0.0, 322.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab31540, {{0.0, 66.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab31680, {{161.0, 66.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab317c0, {{161.0, 578.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab31900, {{0.0, 578.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab31a40, {{0.0, -190.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab31b80, {{161.0, -190.0}, {256.0, 256.0}}, Focused
+                                      Other, 0x10ab31cc0, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                        Other, 0x10ab31e00, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                          Other, 0x10ab31f40, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                            Other, 0x10ab32080, {{161.0, 322.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab321c0, {{0.0, 322.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab32300, {{0.0, 66.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab32440, {{161.0, 66.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab32580, {{161.0, 578.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab326c0, {{0.0, 578.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab32800, {{0.0, -190.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab32940, {{161.0, -190.0}, {256.0, 256.0}}, Focused
+                                      Other, 0x10ab32a80, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                      Other, 0x10ab32bc0, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                        Other, 0x10ab32d00, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                          Other, 0x10ab32e40, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                            Other, 0x10ab32f80, {{161.0, 322.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab330c0, {{0.0, 322.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab33200, {{0.0, 66.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab33340, {{161.0, 66.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab33480, {{161.0, 578.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab335c0, {{0.0, 578.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab33700, {{0.0, -190.0}, {256.0, 256.0}}, Focused
+                                            Other, 0x10ab33840, {{161.0, -190.0}, {256.0, 256.0}}, Focused
+                                        Other, 0x10ab33980, {{249.0, 539.0}, {21.0, 27.0}}, Focused
+                                        Other, 0x10ab33ac0, {{250.0, -38.0}, {32.0, 32.0}}, Focused
+                                        Other, 0x10ab33c00, {{343.0, -86.0}, {32.0, 32.0}}, Focused
+                                        Other, 0x10ab33d40, {{0.0, 29.0}, {56.0, 47.0}}, Focused
+                                          Image, 0x10ab33e80, {{11.0, 44.0}, {32.0, 32.0}}, Focused
+                                        Other, 0x10ab3c000, {{121.0, 722.0}, {32.0, 32.0}}, Focused
+                                        Other, 0x10ab3c140, {{7.0, -33.0}, {56.0, 47.0}}, Focused
+                                        Other, 0x10ab3c280, {{132.0, 316.0}, {44.0, 44.0}}, Focused
+                                        Other, 0x10ab3c3c0, {{180.0, 274.0}, {44.0, 44.0}}, Focused
+                                        Other, 0x10ab3c500, {{269.0, -120.0}, {68.0, 59.0}}, Focused
+                                          Image, 0x10ab3c640, {{281.0, -105.0}, {44.0, 44.0}}, Focused
+                                        Other, 0x10ab3c780, {{411.0, 85.0}, {44.0, 44.0}}, Focused
+                                        Other, 0x10ab3c8c0, {{0.0, 63.0}, {68.0, 59.0}}, Focused
+                                        Other, 0x10ab3ca00, {{50.0, 743.0}, {44.0, 44.0}}, Focused
+                                        Other, 0x10ab3cb40, {{0.0, 675.0}, {44.0, 44.0}}, Focused
+                                        Other, 0x10ab3cc80, {{51.0, 348.0}, {44.0, 44.0}}, Focused
+                                        Other, 0x10ab3cdc0, {{104.0, 473.0}, {44.0, 44.0}}, Focused
+                                        Other, 0x10ab3cf00, {{34.0, 537.0}, {44.0, 44.0}}, Focused
+                                        Other, 0x10ab3d040, {{163.0, 140.0}, {21.0, 27.0}}, Focused
+                                        Other, 0x10ab3d180, {{0.0, 703.0}, {45.0, 54.0}}, Focused
+                                          Other, 0x10ab3d2c0, {{0.0, 703.0}, {45.0, 54.0}}, Focused
+                                            Image, 0x10ab3d400, {{0.0, 730.0}, {21.0, 27.0}}, Focused
+                                            Other, 0x10ab3d540, {{0.0, 703.0}, {23.0, 13.0}}, Focused
+                                              StaticText, 0x10ab3d680, {{0.0, 718.0}, {23.0, 13.0}}, label: 'Baru', value: Baru, Focused
+                                        Other, 0x10ab3d7c0, {{266.0, 93.0}, {82.0, 73.0}}, Focused
+                                          Image, 0x10ab3d900, {{278.0, 108.0}, {58.0, 58.0}}, Focused
+                                        Other, 0x10ab3da40, {{0.0, 378.0}, {82.0, 73.0}}, Focused
+                                          Image, 0x10ab3db80, {{0.0, 393.0}, {58.0, 58.0}}, Focused
+                                        Other, 0x10ab3dcc0, {{334.0, 254.0}, {50.0, 50.0}}, Focused
+                                        Other, 0x10ab3de00, {{45.0, -45.0}, {74.0, 65.0}}, Focused
+                                          Image, 0x10ab3df40, {{57.0, -30.0}, {50.0, 50.0}}, Focused
+                                        Other, 0x10ab3e080, {{94.0, 363.0}, {74.0, 65.0}}, Focused
+                                        Other, 0x10ab3e1c0, {{249.0, 276.0}, {74.0, 65.0}}, Focused
+                                          Image, 0x10ab3e300, {{261.0, 291.0}, {50.0, 50.0}}, Focused
+                                        Other, 0x10ab3e440, {{392.0, 25.0}, {21.0, 27.0}}, Focused
+                                        Other, 0x10ab3e580, {{122.0, 213.0}, {21.0, 27.0}}, Focused
+                                        Other, 0x10ab3e6c0, {{62.0, 117.0}, {21.0, 27.0}}, Focused
+                                        Other, 0x10ab3e800, {{56.0, 311.0}, {21.0, 27.0}}, Focused
+                                        Other, 0x10ab3e940, {{0.0, 337.0}, {21.0, 27.0}}, Focused
+                                        Other, 0x10ab3ea80, {{71.0, 411.0}, {79.0, 61.0}}, Focused
+                                        Other, 0x10ab3ebc0, {{119.0, 308.0}, {79.0, 69.0}}, Focused
+                                        Other, 0x10ab3ed00, {{137.0, 297.0}, {79.0, 65.0}}, Focused
+                                      Other, 0x10ab3ee40, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                        Other, 0x10ab3ef80, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                    Other, 0x10ab3f0c0, {{0.0, 62.0}, {402.0, 714.0}}, Focused
+                                      Other, 0x10ab3f200, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                        Other, 0x10ab3f340, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                        Other, 0x10ab3f480, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                        Other, 0x10ab3f5c0, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                          Other, 0x10ab3f700, {{0.0, 418.0}, {1.0, 1.0}}, Focused
+                                          Button, 0x10ab3f840, {{241.0, 531.0}, {37.0, 43.0}}, label: 'Premis bersijil JAKIM', Focused
+                                          Button, 0x10ab3f980, {{242.0, -46.0}, {48.0, 48.0}}, label: '2 premis', Focused
+                                          Button, 0x10ab3fac0, {{335.0, -94.0}, {48.0, 48.0}}, label: '4 premis', Focused
+                                          Button, 0x10ab3fc00, {{0.0, 21.0}, {72.0, 63.0}}, label: '3 premis', Focused
+                                          Button, 0x10ab3fd40, {{113.0, 714.0}, {48.0, 48.0}}, label: '2 premis', Focused
+                                          Button, 0x10ab3fe80, {{0.0, -41.0}, {72.0, 63.0}}, label: '4 premis', Focused
+                                          Button, 0x10abd0000, {{124.0, 308.0}, {60.0, 60.0}}, label: '6 premis', Focused
+                                          Button, 0x10abd0140, {{172.0, 266.0}, {60.0, 60.0}}, label: '5 premis', Focused
+                                          Button, 0x10abd0280, {{261.0, -128.0}, {84.0, 75.0}}, label: '9 premis', Focused
+                                          Button, 0x10abd03c0, {{403.0, 77.0}, {60.0, 60.0}}, label: '9 premis', Focused
+                                          Button, 0x10abd0500, {{0.0, 55.0}, {84.0, 75.0}}, label: '9 premis', Focused
+                                          Button, 0x10abd0640, {{42.0, 735.0}, {60.0, 60.0}}, label: '5 premis', Focused
+                                          Button, 0x10abd0780, {{0.0, 667.0}, {60.0, 60.0}}, label: '6 premis', Focused
+                                          Button, 0x10abd08c0, {{43.0, 340.0}, {60.0, 60.0}}, label: '7 premis', Focused
+                                          Button, 0x10abd0a00, {{96.0, 465.0}, {60.0, 60.0}}, label: '8 premis', Focused
+                                          Button, 0x10abd0b40, {{26.0, 529.0}, {60.0, 60.0}}, label: '12 premis', Focused
+                                          Button, 0x10abd0c80, {{155.0, 132.0}, {37.0, 43.0}}, label: 'Premis bersijil JAKIM', Focused
+                                          Button, 0x10abd0dc0, {{0.0, 695.0}, {61.0, 70.0}}, label: 'Premis bersijil JAKIM', Focused
+                                          Button, 0x10abd0f00, {{258.0, 85.0}, {98.0, 89.0}}, label: '138 premis', Focused
+                                          Button, 0x10abd1040, {{0.0, 370.0}, {98.0, 89.0}}, label: '80 premis', Focused
+                                          Button, 0x10abd1180, {{326.0, 246.0}, {66.0, 66.0}}, label: '19 premis', Focused
+                                          Button, 0x10abd12c0, {{37.0, -53.0}, {90.0, 81.0}}, label: '24 premis', Focused
+                                          Button, 0x10abd1400, {{86.0, 355.0}, {90.0, 81.0}}, label: '31 premis', Focused
+                                          Button, 0x10abd1540, {{241.0, 268.0}, {90.0, 81.0}}, label: '40 premis', Focused
+                                          Button, 0x10abd1680, {{384.0, 17.0}, {37.0, 43.0}}, label: 'Premis bersijil JAKIM', Focused
+                                          Button, 0x10abd17c0, {{114.0, 205.0}, {37.0, 43.0}}, label: 'Premis bersijil JAKIM', Focused
+                                          Button, 0x10abd1900, {{54.0, 109.0}, {37.0, 43.0}}, label: 'Premis bersijil JAKIM', Focused
+                                          Button, 0x10abd1a40, {{48.0, 303.0}, {37.0, 43.0}}, label: 'Premis bersijil JAKIM', Focused
+                                          Button, 0x10abd1b80, {{0.0, 329.0}, {37.0, 43.0}}, label: 'Premis bersijil JAKIM', Focused
+                                          Button, 0x10abd1cc0, {{63.0, 403.0}, {95.0, 77.0}}, Focused
+                                          Button, 0x10abd1e00, {{111.0, 300.0}, {95.0, 85.0}}, Focused
+                                          Button, 0x10abd1f40, {{129.0, 289.0}, {95.0, 81.0}}, Focused
+                                        Other, 0x10abd2080, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                  Other, 0x10abd21c0, {{0.0, 62.0}, {402.0, 714.0}}, Focused
+                                  Other, 0x10abd2300, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                  Other, 0x10abd2440, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                  Other, 0x10abd2580, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                  Other, 0x10abd26c0, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                  Other, 0x10abd2800, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                  Other, 0x10abd2940, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                  Other, 0x10abd2a80, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                  Other, 0x10abd2bc0, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                  Other, 0x10abd2d00, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                  Other, 0x10abd2e40, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                    Other, 0x10abd2f80, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                      Other, 0x10abd30c0, {{352.0, 712.0}, {40.0, 40.0}}, Focused
+                                        Button, 0x10abd3200, {{352.0, 712.0}, {40.0, 40.0}}, label: 'Kawalan kamera peta', Focused
+                                  Other, 0x10abd3340, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                    Link, 0x10abd3480, {{5.0, 750.0}, {66.0, 26.0}}, label: 'Buka kawasan ini di Google Maps (membuka tetingkap baharu)', Focused
+                                      Link, 0x10abd35c0, {{5.0, 750.0}, {66.0, 26.0}}, label: 'Buka kawasan ini di Google Maps (membuka tetingkap baharu)', Focused
+                                        Image, 0x10abd3700, {{5.0, 750.0}, {66.0, 26.0}}, label: 'Buka kawasan ini di Google Maps (membuka tetingkap baharu)', Focused
+                                  Other, 0x10abd3840, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                  Other, 0x10abd3980, {{0.0, 62.0}, {402.0, 10.0}}, Focused
+                                    Other, 0x10abd3ac0, {{122.0, 762.0}, {119.0, 15.0}}, Focused
+                                      Other, 0x10abd3c00, {{122.0, 762.0}, {119.0, 10.0}}, Focused
+                                      Other, 0x10abd3d40, {{123.0, 762.0}, {118.0, 14.0}}, Focused
+                                      Other, 0x10abd3e80, {{122.0, 763.0}, {119.0, 15.0}}, Focused
+                                        Button, 0x10abd8000, {{128.0, 763.0}, {107.0, 15.0}}, label: 'Pintasan papan kekunci', Focused
+                                    Other, 0x10abd8140, {{240.0, 762.0}, {123.0, 15.0}}, Focused
+                                      Other, 0x10abd8280, {{240.0, 762.0}, {123.0, 10.0}}, Focused
+                                      Other, 0x10abd83c0, {{241.0, 762.0}, {122.0, 14.0}}, Focused
+                                      Other, 0x10abd8500, {{240.0, 763.0}, {123.0, 15.0}}, Focused
+                                        StaticText, 0x10abd8640, {{246.0, 763.0}, {111.0, 14.0}}, label: 'Data peta ©2026 Google', value: Data peta ©2026 Go..., Focused
+                                    Other, 0x10abd8780, {{362.0, 762.0}, {41.0, 15.0}}, Focused
+                                      Other, 0x10abd88c0, {{362.0, 762.0}, {41.0, 10.0}}, Focused
+                                      Other, 0x10abd8a00, {{363.0, 762.0}, {40.0, 14.0}}, Focused
+                                      Other, 0x10abd8b40, {{362.0, 763.0}, {41.0, 15.0}}, Focused
+                                        Link, 0x10abd8c80, {{368.0, 763.0}, {28.0, 14.0}}, label: 'Syarat (dibuka dalam tab baharu)', Focused
+                                          StaticText, 0x10abd8dc0, {{368.0, 763.0}, {28.0, 14.0}}, label: 'Syarat (dibuka dalam tab baharu)', value: Syarat, Focused
+                                  Other, 0x10abd8f00, {{0.0, 775.0}, {1.0, 1.0}}, label: 'isyarat', Focused
+                                    StaticText, 0x10abd9040, {{0.0, 777.0}, {311.0, 20.0}}, label: 'Peta restoran halal JAKIM | CariMakanHalal', value: Peta restoran hala..., Focused
+                        Other, 0x10abd9180, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Bar skrol menegak, 1 halaman', value: 0%
+                          Other, 0x10abd92c0, {{396.0, 65.0}, {3.0, 744.0}}
+                        Other, 0x10abd9400, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                          Other, 0x10abd9540, {{65.0, 868.0}, {272.0, 3.0}}
+                        Other, 0x10abd9680, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Bar skrol menegak, 1 halaman', value: 0%
+                          Other, 0x10abd97c0, {{396.0, 65.0}, {3.0, 744.0}}
+                        Other, 0x10abd9900, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                          Other, 0x10abd9a40, {{65.0, 868.0}, {272.0, 3.0}}
+                  Other, 0x10abd9b80, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                    Other, 0x10abd9cc0, {{334.3, 868.0}, {7.0, 3.0}}
+                  Other, 0x10abd9e00, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                    Other, 0x10abd9f40, {{334.3, 868.0}, {7.0, 3.0}}
+            Other, 0x10abda080, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'CapsuleViewController'
+              Other, 0x10abda1c0, {{0.0, 776.0}, {402.0, 98.0}}
+                Other, 0x10abda300, {{0.0, 776.0}, {402.0, 98.0}}
+                  Other, 0x10abda440, {{0.0, 776.0}, {402.0, 98.0}}
+                    Other, 0x10abda580, {{0.0, 776.0}, {402.0, 98.0}}
+                      Other, 0x10abda6c0, {{0.0, 776.0}, {402.0, 98.0}}
+                        Other, 0x10abda800, {{0.0, 776.0}, {402.0, 98.0}}
+                          Other, 0x10abda940, {{0.0, 776.0}, {402.0, 98.0}}
+                      Other, 0x10abdaa80, {{0.0, 776.0}, {402.0, 98.0}}
+                        Other, 0x10abdabc0, {{0.0, 776.0}, {402.0, 98.0}}
+                Other, 0x10abdad00, {{34.0, 792.0}, {48.0, 48.0}}
+                  Other, 0x10abdae40, {{34.0, 792.0}, {48.0, 48.0}}
+                    Button, 0x10abdaf80, {{34.0, 792.0}, {48.0, 48.0}}, identifier: 'BackButton', label: 'Balik'
+                Other, 0x10abdb0c0, {{90.0, 792.0}, {222.0, 48.0}}
+                  Other, 0x10abdb200, {{90.0, 792.0}, {222.0, 48.0}}
+                    Other, 0x10abdb340, {{90.0, 792.0}, {222.0, 48.0}}
+                      Other, 0x10abdb480, {{90.0, 792.0}, {222.0, 48.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                        Button, 0x10abdb5c0, {{90.0, 792.0}, {48.0, 48.0}}, identifier: 'MoreMenuButton', label: 'Menu Halaman'
+                          StaticText, 0x10abdb700, {{90.0, 792.0}, {0.0, 0.0}}
+                        TextField, 0x10abdb840, {{140.0, 806.0}, {128.3, 20.3}}, identifier: 'TabBarItemTitle', label: 'Alamat', value: ‎carimakanhalal.com
+                        Button, 0x10abdb980, {{281.3, 805.3}, {17.7, 21.7}}, identifier: 'ReloadButton', label: 'segar semula'
+                Other, 0x10abdbac0, {{320.0, 792.0}, {48.0, 48.0}}
+                  Other, 0x10abdbc00, {{320.0, 792.0}, {48.0, 48.0}}
+                    Button, 0x10abdbd40, {{320.0, 792.0}, {48.0, 48.0}}, identifier: 'TabOverviewButton', label: 'Tab'
+    Window, 0x10abdbe80, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10abe8000, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10abe8140, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x10aa7a800, pid: 47238, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x10abe8280, pid: 47238, label: 'Safari'
+  }

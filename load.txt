@@ -1,0 +1,168 @@
+Thu Dec 31 20:48:22 UTC 2026
+20:48  up 5 mins, 1 user, load averages: 318.55 153.89 68.13
+ %CPU ELAPSED COMM
+ 15.5   03:00 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKdiagnosticd
+ 12.7   01:45 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKappstored
+ 12.1   02:03 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKgamed
+ 11.3   03:04 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKnavd
+ 11.0   01:23 /var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKSpotlight
+ 10.7   02:57 /usr/libexec/diagnosticd
+ 10.5   02:33 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKPosterBoard
+ 10.2   01:58 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKamsengagementd
+ 10.0   02:21 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKhomed
+  9.7   00:44 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKGeneralMapsWidget
+  9.3   01:33 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKcalaccessd
+Thu Dec 31 20:52:45 UTC 2026
+20:52  up 9 mins, 1 user, load averages: 294.55 249.59 136.85
+ %CPU ELAPSED COMM
+ 68.1   04:38 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKamsengagementd
+ 15.7   05:27 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKdiagnosticd
+ 11.9   12:33 /sbin/launchd
+  8.5   10:28 /usr/libexec/diagnosticd
+  7.5   12:08 /usr/libexec/networkserviceproxy
+  7.2   12:29 /SystemWindowServer
+  5.7   00:01 /SystemSetStoreUpdateService
+  5.7   06:33 /Systemjetpackassetd
+  5.7   12:02 /Systemmdbulkimport
+  5.4   10:04 /Systemmanagedappdistributiond
+  5.2   11:45 /Systemgenerativeexperiencesd
+Thu Dec 31 20:59:14 UTC 2026
+20:59  up 16 mins, 1 user, load averages: 664.91 445.55 265.04
+ %CPU ELAPSED COMM
+ 48.8   08:31 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKdiagnosticd
+ 27.9   13:32 /usr/libexec/diagnosticd
+ 27.7   02:50 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKBackgroundShortcutRunner
+ 24.3   08:28 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKapsd
+ 12.4   08:37 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKdasd
+  8.5   00:17 /SystemReportCrashService
+  6.4   08:37 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKSpringBoard
+  4.5   15:25 /Systemcoresymbolicationd
+  4.2   14:02 /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/provjobd444198482
+  3.3   15:21 /usr/libexec/airportd
+  3.2   08:39 SimMetalHost
+Thu Dec 31 21:02:38 UTC 2026
+21:02  up 19 mins, 1 user, load averages: 363.43 427.38 298.93
+ %CPU ELAPSED COMM
+ 99.0   00:05 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKNewsTodayIntents
+ 38.4   11:56 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKdiagnosticd
+ 25.9   11:53 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKapsd
+ 24.0   16:57 /usr/libexec/diagnosticd
+ 20.0   00:13 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKFitnessWidget
+ 13.2   00:02 (diskutil)
+  5.0   17:27 /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/provjobd444198482
+  4.1   11:03 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKtrustd
+  2.8   18:58 /usr/libexec/diskarbitrationd
+  2.6   19:02 /sbin/launchd
+  2.5   18:56 /Systemauthd
+Thu Dec 31 21:05:45 UTC 2026
+21:05  up 22 mins, 1 user, load averages: 143.25 315.06 278.35
+ %CPU ELAPSED COMM
+ 25.1   15:00 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKdiagnosticd
+ 23.8   20:31 /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/provjobd444198482
+ 12.3   20:01 /usr/libexec/diagnosticd
+  9.2   14:57 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKapsd
+  8.7   03:26 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKsearchd
+  6.0   14:30 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKmobileassetd
+  4.4   00:08 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKeventkitsyncd
+  4.3   00:08 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKbrookcompaniond
+  3.8   14:11 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKamsengagementd
+  3.4   14:01 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKdataaccessd
+  3.1   00:08 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKaddressbooksyncd
+Thu Dec 31 21:08:47 UTC 2026
+21:08  up 25 mins, 1 user, load averages: 36.58 188.10 232.02
+ %CPU ELAPSED COMM
+ 67.3   18:02 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKdiagnosticd
+ 40.2   17:59 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKapsd
+ 37.0   23:03 /usr/libexec/diagnosticd
+  3.6   17:09 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKtrustd
+  2.6   17:45 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKsecurityd
+  1.5   18:08 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKlogd
+  1.5   18:01 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKcfprefsd
+  1.4   25:04 /usr/sbin/notifyd
+  1.3   23:16 com.apple.CoreSimulator.CoreSimulatorService
+  1.3   18:08 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKidentityservicesd
+  1.3   25:02 /usr/libexec/symptomsd
+Thu Dec 31 21:11:51 UTC 2026
+21:11  up 28 mins, 1 user, load averages: 184.33 165.80 212.01
+ %CPU ELAPSED COMM
+ 55.3   00:15 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKnanotimekitcompaniond
+ 32.0   01:27 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKcom.apple.WebKit.GPU
+ 27.0   21:16 SimMetalHost
+ 20.8   21:08 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKdiagnosticd
+ 16.8   01:27 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKcom.apple.WebKit.WebContent
+ 11.9   26:09 /usr/libexec/diagnosticd
+  6.7   21:05 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKapsd
+  5.7   21:17 SimRenderServer
+  4.8   01:39 /var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKMobileSafari
+  4.4   26:39 /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/provjobd444198482
+  2.7   00:01 /Applications/Xcode_27.1.app/Contents/SharedFrameworks/DVTInstrumentsFoundation.framework/Resources/DTServiceHub
+Thu Dec 31 21:15:36 UTC 2026
+21:15  up 32 mins, 1 user, load averages: 273.55 251.13 240.84
+ %CPU ELAPSED COMM
+ 40.5   05:11 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKcom.apple.WebKit.WebContent
+ 29.8   24:52 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKdiagnosticd
+ 28.8   05:23 /var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKMobileSafari
+ 19.2   29:53 /usr/libexec/diagnosticd
+ 18.7   03:56 /Users/runnerUITests-Runner
+ 16.5   24:49 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKapsd
+ 15.4   04:24 /usr/sbin/spindump
+ 15.2   05:11 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKcom.apple.WebKit.GPU
+ 11.2   04:22 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKtestmanagerd
+  8.4   25:00 SimMetalHost
+  6.0   04:43 /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild
+Thu Dec 31 21:18:40 UTC 2026
+21:18  up 35 mins, 1 user, load averages: 165.78 210.23 225.94
+ %CPU ELAPSED COMM
+ 12.5   24:15 CoreDeviceService
+  9.6   33:10 com.apple.CoreSimulator.CoreSimulatorService
+  8.4   34:58 /Systemfseventsd
+  5.8   33:27 /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/provjobd444198482
+  4.2   34:58 /SystemWindowServer
+  4.1   34:49 /SystemWindowManager
+  3.9   35:02 /sbin/launchd
+  3.7   34:45 /SystemCommCenter
+  2.9   34:50 /Systemcoresymbolicationd
+  2.7   34:49 /SystemDock
+  2.0   34:58 /Systemloginwindow
+Thu Dec 31 21:23:53 UTC 2026
+21:23  up 40 mins, 1 user, load averages: 327.13 258.80 240.57
+ %CPU ELAPSED COMM
+ 43.4   00:26 /Users/runnerUITests-Runner
+ 30.1   02:21 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKcom.apple.WebKit.GPU
+ 27.8   05:11 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKSpringBoard
+ 25.6   05:13 SimMetalHost
+ 24.7   05:07 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKdiagnosticd
+ 14.8   02:22 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKcom.apple.WebKit.WebContent
+  9.8   38:12 /usr/libexec/diagnosticd
+  9.1   05:04 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKapsd
+  5.8   05:14 SimRenderServer
+  5.0   02:28 /var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKMobileSafari
+  3.7   40:17 /sbin/launchd
+Thu Dec 31 21:27:15 UTC 2026
+21:27  up 44 mins, 1 user, load averages: 545.68 383.85 296.47
+ %CPU ELAPSED COMM
+ 60.6   00:23 /var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKPreferences
+ 25.0   41:50 /usr/libexec/diagnosticd
+ 21.3   08:45 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKdiagnosticd
+ 13.4   06:06 /var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKMobileSafari
+  7.7   08:42 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKapsd
+  6.3   00:08 /Systemcommerce
+  6.0   06:05 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKMTLCompilerService
+  5.6   43:55 /sbin/launchd
+  5.2   08:16 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKiconservicesagent
+  5.0   43:51 /usr/libexec/diskarbitrationd
+  4.5   43:39 /usr/libexec/airportd
+Thu Dec 31 21:30:48 UTC 2026
+21:30  up 47 mins, 1 user, load averages: 425.90 406.24 325.89
+ %CPU ELAPSED COMM
+ 53.1   12:13 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKdiagnosticd
+ 30.9   45:18 /usr/libexec/diagnosticd
+ 30.9   12:10 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKapsd
+ 13.0   09:28 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKcom.apple.WebKit.WebContent
+ 10.7   09:27 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKcom.apple.WebKit.GPU
+ 10.0   09:41 (NewsToday2)
+  7.2   12:19 SimMetalHost
+  6.3   12:17 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKbackboardd
+  5.5   12:20 SimRenderServer
+  5.0   09:34 /var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKMobileSafari
+  4.2   06:21 /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.YBkzyKintelligenceflowd
