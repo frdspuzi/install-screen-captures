@@ -1,0 +1,45 @@
+Attributes: Application, 0x102fe96b0, pid: 25268, label: 'Seting'
+Element subtree:
+ →Application, 0x102fe96b0, pid: 25268, label: 'Seting'
+    Window (Main), 0x102ff2d60, {{0.0, 0.0}, {393.0, 852.0}}
+      Other, 0x102ffd440, {{0.0, 0.0}, {393.0, 852.0}}
+        Other, 0x102fecd90, {{0.0, 0.0}, {393.0, 852.0}}
+          Other, 0x102ff0820, {{0.0, 0.0}, {393.0, 852.0}}
+            Other, 0x102fe79d0, {{0.0, 0.0}, {393.0, 852.0}}
+              Other, 0x102fe8a70, {{0.0, 0.0}, {393.0, 852.0}}
+                Other, 0x1124fb520, {{0.0, 0.0}, {393.0, 852.0}}
+                  Other, 0x1124fbd60, {{0.0, 0.0}, {393.0, 852.0}}
+                    NavigationBar, 0x1028e9a00, {{0.0, 53.7}, {393.0, 44.0}}, identifier: 'Tapak Web Safari'
+                      Button, 0x1028e9c70, {{0.0, 53.7}, {66.7, 44.0}}, label: 'Perkhidmatan Lokasi'
+                      StaticText, 0x1028fa630, {{127.7, 65.3}, {137.7, 20.3}}, label: 'Tapak Web Safari'
+                    Other, 0x1028dd980, {{0.0, 0.0}, {393.0, 852.0}}
+                      Other, 0x1028fa210, {{0.0, 0.0}, {393.0, 852.0}}
+                        Other, 0x1028f9df0, {{0.0, 0.0}, {393.0, 852.0}}
+                          Other, 0x1028db040, {{0.0, 0.0}, {393.0, 852.0}}
+                            Other, 0x1028d81a0, {{0.0, 0.0}, {393.0, 852.0}}
+                              Table, 0x1028dac20, {{0.0, 0.0}, {393.0, 852.0}}
+                                Other, 0x1028d46c0, {{0.0, 97.7}, {393.0, 55.3}}, identifier: 'BENARKAN AKSES LOKASI'
+                                  Other, 0x1028d3e80, {{0.0, 97.7}, {393.0, 55.3}}, label: 'BENARKAN AKSES LOKASI'
+                                Cell, 0x1028d42a0, {{16.0, 153.0}, {361.0, 44.0}}, label: 'Jangan', Selected
+                                  StaticText, 0x1028d4f00, {{36.0, 165.0}, {55.7, 20.3}}, identifier: 'LOCATION_SERVICES_AUTH_NEVER', label: 'Jangan'
+                                  Other, 0x1028d6be0, {{36.0, 196.7}, {341.0, 0.3}}
+                                  Button, 0x1028d29e0, {{335.5, 166.3}, {19.0, 17.3}}, label: 'checkmark', Disabled
+                                Cell, 0x1028e3360, {{16.0, 197.0}, {361.0, 44.0}}, label: 'Minta Lain Kali/Bila Berkongsi'
+                                  StaticText, 0x1028d5320, {{36.0, 209.0}, {222.0, 20.3}}, identifier: 'LOCATION_SERVICES_AUTH_NOT_DETERMINED', label: 'Minta Lain Kali/Bila Berkongsi'
+                                  Other, 0x1028d3220, {{36.0, 240.7}, {341.0, 0.3}}
+                                Cell, 0x1028d4ae0, {{16.0, 241.0}, {361.0, 44.0}}, label: 'Semasa Guna App'
+                                  Other, 0x1028da3e0, {{16.0, 284.7}, {361.0, 0.3}}
+                                  StaticText, 0x1028d9fc0, {{36.0, 253.0}, {140.3, 20.3}}, identifier: 'LOCATION_SERVICES_AUTH_WHEN_IN_USE', label: 'Semasa Guna App'
+                                Other, 0x1028d5740, {{0.0, 285.0}, {393.0, 46.0}}, identifier: 'Penerangan app: “Tapak web yang anda lawati mungkin meminta lokasi anda.”'
+                                  Other, 0x1028e0f20, {{0.0, 285.0}, {393.0, 46.0}}, label: 'Penerangan app: “Tapak web yang anda lawati mungkin meminta lokasi anda.”'
+                                Other, 0x1028d5b60, {{360.0, 97.7}, {30.0, 705.0}}, label: 'Bar skrol menegak, 1 halaman', value: 0%
+                                  Other, 0x1028fbef0, {{387.0, 567.7}, {3.0, 232.0}}
+                                Other, 0x1028e2700, {{49.3, 819.0}, {294.3, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                  Other, 0x1028929f0, {{52.3, 846.0}, {288.3, 3.0}}
+Path to element:
+ →Application, 0x102fe96b0, pid: 25268, label: 'Seting'
+Query chain:
+ →Find: Application 'com.apple.Preferences'
+  Output: {
+    Application, 0x1028bb510, pid: 25268, label: 'Seting'
+  }

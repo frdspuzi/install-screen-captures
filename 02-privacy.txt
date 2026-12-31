@@ -1,0 +1,128 @@
+Attributes: Application, 0x102ff2d80, pid: 25268, label: 'Seting'
+Element subtree:
+ →Application, 0x102ff2d80, pid: 25268, label: 'Seting'
+    Window (Main), 0x102ff7320, {{0.0, 0.0}, {393.0, 852.0}}
+      Other, 0x102ff6670, {{0.0, 0.0}, {393.0, 852.0}}
+        Other, 0x102ff8c70, {{0.0, 0.0}, {393.0, 852.0}}
+          Other, 0x102ff6eb0, {{0.0, 0.0}, {393.0, 852.0}}
+            Other, 0x102ff5e30, {{0.0, 0.0}, {393.0, 852.0}}
+              Other, 0x102ff1880, {{0.0, 0.0}, {393.0, 852.0}}
+                Other, 0x102feac80, {{0.0, 0.0}, {393.0, 852.0}}
+                  Other, 0x102fde740, {{0.0, 0.0}, {393.0, 852.0}}
+                    NavigationBar, 0x102fd50f0, {{0.0, 53.7}, {393.0, 44.0}}, identifier: 'Privasi & Keselamatan'
+                      Button, 0x102fd10a0, {{0.0, 53.7}, {79.0, 44.0}}, label: 'Seting'
+                      StaticText, 0x102fde320, {{108.7, 65.7}, {175.7, 20.3}}, label: 'Privasi & Keselamatan'
+                    Other, 0x102ffeae0, {{0.0, 0.0}, {393.0, 852.0}}
+                      Other, 0x102ffce00, {{0.0, 0.0}, {393.0, 852.0}}
+                        Other, 0x102fe5050, {{0.0, 0.0}, {393.0, 852.0}}
+                          Other, 0x102fd6520, {{0.0, 0.0}, {393.0, 852.0}}
+                            Other, 0x102ffe6c0, {{0.0, 0.0}, {393.0, 852.0}}
+                              Other, 0x102fddae0, {{0.0, 0.0}, {393.0, 852.0}}
+                                Other, 0x102fd29b0, {{0.0, 0.0}, {393.0, 852.0}}
+                                  CollectionView, 0x102fd14c0, {{0.0, 0.0}, {393.0, 852.0}}
+                                    Other, 0x102fdb7a0, {{-20.0, -1606.3}, {433.0, 2013.0}}
+                                    Cell, 0x102fd5510, {{20.0, 132.7}, {353.0, 256.3}}
+                                      Other, 0x102fdd6c0, {{20.0, 132.7}, {353.0, 256.3}}
+                                        Other, 0x102ff8330, {{20.0, 132.7}, {353.0, 256.3}}
+                                      Other, 0x102ff7f10, {{20.0, 132.7}, {353.0, 256.3}}
+                                        Other, 0x1048c8040, {{20.0, 132.7}, {353.0, 256.3}}
+                                          Other, 0x1048d31f0, {{20.0, 132.7}, {353.0, 256.3}}
+                                            Image, 0x1048d29b0, {{166.7, 168.7}, {60.0, 60.0}}
+                                            StaticText, 0x1048d2590, {{82.8, 238.7}, {227.3, 26.3}}, label: 'Privasi & Keselamatan'
+                                            StaticText, 0x1048b9ab0, {{58.5, 275.0}, {276.0, 78.0}}, label: 'Kawal app yang boleh mengakses data, lokasi, kamera dan mikrofon anda, serta urus perlindungan keselamatan. Ketahui lebih lanjut…'
+                                    Other, 0x1048b8610, {{-20.0, 406.7}, {433.0, 138.0}}
+                                    Cell, 0x1048c2ce0, {{20.0, 424.3}, {353.0, 58.7}}
+                                      Other, 0x102ff55d0, {{20.0, 424.3}, {353.0, 58.7}}
+                                        Other, 0x102ff51b0, {{20.0, 424.3}, {353.0, 58.7}}
+                                      Other, 0x102ff4d90, {{20.0, 424.3}, {353.0, 58.7}}
+                                        Other, 0x102ff4970, {{20.0, 424.3}, {353.0, 58.7}}
+                                          Other, 0x102ff1440, {{20.0, 424.3}, {353.0, 58.7}}
+                                            Button, 0x102fef760, {{20.0, 424.3}, {353.0, 58.7}}, identifier: 'LOCATION', label: 'Perkhidmatan Lokasi, Tiada'
+                                              Image, 0x102fefb80, {{39.7, 439.3}, {29.0, 29.0}}
+                                              StaticText, 0x102fef340, {{84.0, 435.3}, {157.7, 20.3}}, label: 'Perkhidmatan Lokasi'
+                                              StaticText, 0x102fea850, {{84.0, 457.7}, {31.3, 14.3}}, label: 'Tiada'
+                                              Image, 0x102fec110, {{345.3, 447.7}, {7.0, 12.0}}, identifier: 'chevron.forward'
+                                    Cell, 0x102fec530, {{20.0, 483.0}, {353.0, 44.0}}
+                                      Other, 0x112447140, {{20.0, 483.0}, {353.0, 44.0}}
+                                        Other, 0x11246e420, {{20.0, 483.0}, {353.0, 44.0}}
+                                      Other, 0x112468b80, {{20.0, 483.0}, {353.0, 44.0}}
+                                        Other, 0x112447450, {{20.0, 483.0}, {353.0, 44.0}}
+                                          Other, 0x11246c740, {{20.0, 483.0}, {353.0, 44.0}}
+                                            Button, 0x11246aa60, {{20.0, 483.0}, {353.0, 44.0}}, identifier: 'USER_TRACKING', label: 'Penjejakan, 0'
+                                              StaticText, 0x102ff3560, {{84.0, 494.8}, {81.7, 20.3}}, label: 'Penjejakan'
+                                              StaticText, 0x102ff3680, {{324.3, 494.8}, {10.3, 20.3}}, label: '0'
+                                              Image, 0x102ff37a0, {{39.7, 490.7}, {29.0, 29.0}}
+                                              Image, 0x102ff38c0, {{345.3, 499.0}, {7.0, 12.0}}, identifier: 'chevron.forward'
+                                    Other, 0x102ff39e0, {{84.0, 482.7}, {289.0, 0.3}}
+                                    Other, 0x102ff3b00, {{-20.0, 544.7}, {433.0, 622.0}}
+                                    Cell, 0x102ff3c20, {{20.0, 562.3}, {353.0, 58.7}}
+                                      Other, 0x102ff3d40, {{20.0, 562.3}, {353.0, 58.7}}
+                                        Other, 0x102ff3e60, {{20.0, 562.3}, {353.0, 58.7}}
+                                      Other, 0x102ff3f80, {{20.0, 562.3}, {353.0, 58.7}}
+                                        Other, 0x102ff40a0, {{20.0, 562.3}, {353.0, 58.7}}
+                                          Other, 0x102ff41c0, {{20.0, 562.3}, {353.0, 58.7}}
+                                            Button, 0x102ff42e0, {{20.0, 562.3}, {353.0, 58.7}}, identifier: 'CALENDARS', label: 'Kalendar, Tiada'
+                                              Image, 0x102ff4400, {{39.7, 577.3}, {29.0, 29.0}}
+                                              StaticText, 0x102ff4520, {{84.0, 573.3}, {67.3, 20.3}}, label: 'Kalendar'
+                                              StaticText, 0x102ff0c50, {{84.0, 595.7}, {31.3, 14.3}}, label: 'Tiada'
+                                              Image, 0x102ff0d70, {{345.3, 585.7}, {7.0, 12.0}}, identifier: 'chevron.forward'
+                                    Cell, 0x102ff0e90, {{20.0, 621.0}, {353.0, 58.7}}
+                                      Other, 0x102ff0fb0, {{20.0, 621.0}, {353.0, 58.7}}
+                                        Other, 0x102ff10d0, {{20.0, 621.0}, {353.0, 58.7}}
+                                      Other, 0x102feffa0, {{20.0, 621.0}, {353.0, 58.7}}
+                                        Other, 0x102ff00c0, {{20.0, 621.0}, {353.0, 58.7}}
+                                          Other, 0x102ff01e0, {{20.0, 621.0}, {353.0, 58.7}}
+                                            Button, 0x102ff0300, {{20.0, 621.0}, {353.0, 58.7}}, identifier: 'CONTACTS', label: 'Kenalan, Tiada'
+                                              Image, 0x102ff0420, {{39.7, 636.0}, {29.0, 29.0}}
+                                              StaticText, 0x102ff0540, {{84.0, 632.0}, {60.3, 20.3}}, label: 'Kenalan'
+                                              StaticText, 0x102ff0660, {{84.0, 654.3}, {31.3, 14.3}}, label: 'Tiada'
+                                              Image, 0x102ff0780, {{345.3, 644.3}, {7.0, 12.0}}, identifier: 'chevron.forward'
+                                    Other, 0x102ff08a0, {{84.0, 620.7}, {289.0, 0.3}}
+                                    Cell, 0x102fee330, {{20.0, 679.7}, {353.0, 58.7}}
+                                      Other, 0x102fee450, {{20.0, 679.7}, {353.0, 58.7}}
+                                        Other, 0x102fee570, {{20.0, 679.7}, {353.0, 58.7}}
+                                      Other, 0x102fee690, {{20.0, 679.7}, {353.0, 58.7}}
+                                        Other, 0x102fee7b0, {{20.0, 679.7}, {353.0, 58.7}}
+                                          Other, 0x102fee8d0, {{20.0, 679.7}, {353.0, 58.7}}
+                                            Button, 0x102fee9f0, {{20.0, 679.7}, {353.0, 58.7}}, identifier: 'FILEACCESS', label: 'Fail & Folder, Tiada'
+                                              Image, 0x102feeb10, {{39.7, 694.7}, {29.0, 29.0}}
+                                              StaticText, 0x102feec30, {{84.0, 690.7}, {94.0, 20.3}}, label: 'Fail & Folder'
+                                              StaticText, 0x102feed50, {{84.0, 713.0}, {31.3, 14.3}}, label: 'Tiada'
+                                              Image, 0x102feee70, {{345.3, 703.0}, {7.0, 12.0}}, identifier: 'chevron.forward'
+                                    Other, 0x102feef90, {{84.0, 679.3}, {289.0, 0.3}}
+                                    Cell, 0x102fed1d0, {{20.0, 738.3}, {353.0, 58.7}}
+                                      Other, 0x102fed2f0, {{20.0, 738.3}, {353.0, 58.7}}
+                                        Other, 0x102fed410, {{20.0, 738.3}, {353.0, 58.7}}
+                                      Other, 0x102fed530, {{20.0, 738.3}, {353.0, 58.7}}
+                                        Other, 0x102fed650, {{20.0, 738.3}, {353.0, 58.7}}
+                                          Other, 0x102fed770, {{20.0, 738.3}, {353.0, 58.7}}
+                                            Button, 0x102fed890, {{20.0, 738.3}, {353.0, 58.7}}, identifier: 'FOCUS', label: 'Fokus, Tiada'
+                                              Image, 0x102fed9b0, {{39.7, 753.3}, {29.0, 29.0}}
+                                              StaticText, 0x102fedad0, {{84.0, 749.3}, {45.7, 20.3}}, label: 'Fokus'
+                                              StaticText, 0x102fedbf0, {{84.0, 771.7}, {31.3, 14.3}}, label: 'Tiada'
+                                              Image, 0x102fedd10, {{345.3, 761.7}, {7.0, 12.0}}, identifier: 'chevron.forward'
+                                    Other, 0x102fede30, {{84.0, 738.0}, {289.0, 0.3}}
+                                    Cell, 0x1028dd980, {{20.0, 797.0}, {353.0, 58.7}}
+                                      Other, 0x1028fbef0, {{20.0, 797.0}, {353.0, 58.7}}
+                                        Other, 0x1028faa50, {{20.0, 797.0}, {353.0, 58.7}}
+                                      Other, 0x1028fa630, {{20.0, 797.0}, {353.0, 58.7}}
+                                        Other, 0x1028fa210, {{20.0, 797.0}, {353.0, 58.7}}
+                                          Other, 0x1028f9df0, {{20.0, 797.0}, {353.0, 58.7}}
+                                            Button, 0x1028f99d0, {{20.0, 797.0}, {353.0, 58.7}}, identifier: 'HEALTH', label: 'Kesihatan, Tiada'
+                                              Image, 0x1028f95b0, {{39.7, 812.0}, {29.0, 29.0}}
+                                              StaticText, 0x1028f9190, {{84.0, 808.0}, {74.3, 20.3}}, label: 'Kesihatan'
+                                              StaticText, 0x1028f8d70, {{84.0, 830.3}, {31.3, 14.3}}, label: 'Tiada'
+                                              Image, 0x102fedf50, {{345.3, 820.3}, {7.0, 12.0}}, identifier: 'chevron.forward'
+                                    Other, 0x102feb090, {{84.0, 796.7}, {289.0, 0.3}}
+                                    Other, 0x102feb1b0, {{360.0, 97.7}, {30.0, 705.0}}, label: 'Bar skrol menegak, 3 halaman', value: 0%
+                                      Other, 0x102feb2d0, {{387.0, 808.0}, {3.0, 7.0}}
+                                    Other, 0x102feb3f0, {{360.0, 97.7}, {30.0, 705.0}}, label: 'Bar skrol menegak, 3 halaman', value: 0%
+                                      Other, 0x102feb510, {{387.0, 808.0}, {3.0, 7.0}}
+                                  Other, 0x102feb630, {{0.0, 97.7}, {393.0, 720.3}}
+Path to element:
+ →Application, 0x102ff2d80, pid: 25268, label: 'Seting'
+Query chain:
+ →Find: Application 'com.apple.Preferences'
+  Output: {
+    Application, 0x104f5e0c0, pid: 25268, label: 'Seting'
+  }

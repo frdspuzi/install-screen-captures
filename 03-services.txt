@@ -1,0 +1,83 @@
+Attributes: Application, 0x1048e0850, pid: 25268, label: 'Seting'
+Element subtree:
+ →Application, 0x1048e0850, pid: 25268, label: 'Seting'
+    Window (Main), 0x1048c8040, {{0.0, 0.0}, {393.0, 852.0}}
+      Other, 0x1048deb10, {{0.0, 0.0}, {393.0, 852.0}}
+        Other, 0x1048cde70, {{0.0, 0.0}, {393.0, 852.0}}
+          Other, 0x1048e1470, {{0.0, 0.0}, {393.0, 852.0}}
+            Other, 0x1048df350, {{0.0, 0.0}, {393.0, 852.0}}
+              Other, 0x1048d04b0, {{0.0, 0.0}, {393.0, 852.0}}
+                Other, 0x1048d5680, {{0.0, 0.0}, {393.0, 852.0}}
+                  Other, 0x1048f6c90, {{0.0, 0.0}, {393.0, 852.0}}
+                    NavigationBar, 0x1048e7f40, {{0.0, 53.7}, {393.0, 44.0}}, identifier: 'Perkhidmatan Lokasi'
+                      Button, 0x1048e8780, {{0.0, 53.7}, {66.7, 44.0}}, label: 'Balik'
+                      StaticText, 0x1048ee1b0, {{113.7, 65.3}, {165.7, 20.3}}, label: 'Perkhidmatan Lokasi'
+                    Other, 0x1048e5e20, {{0.0, 0.0}, {393.0, 852.0}}
+                      Other, 0x1048e3f60, {{0.0, 0.0}, {393.0, 852.0}}
+                        Other, 0x1028fa210, {{0.0, 0.0}, {393.0, 852.0}}
+                          Other, 0x1028dd980, {{0.0, 0.0}, {393.0, 852.0}}
+                            Other, 0x1028fa630, {{0.0, 0.0}, {393.0, 852.0}}
+                              Table, 0x1028f9df0, {{0.0, 0.0}, {393.0, 852.0}}
+                                Other, 0x1028f99d0, {{0.0, 97.7}, {393.0, 17.7}}
+                                Cell, 0x1028f8d70, {{16.0, 115.3}, {361.0, 44.0}}, label: 'Perkhidmatan Lokasi', value: 1
+                                  StaticText, 0x1028f9190, {{36.0, 127.3}, {157.7, 20.3}}, identifier: 'Perkhidmatan Lokasi', label: 'Perkhidmatan Lokasi'
+                                  Switch, 0x1028f95b0, {{306.0, 122.0}, {51.0, 31.0}}, label: 'Perkhidmatan Lokasi', value: 1
+                                Cell, 0x1028fbef0, {{16.0, 159.3}, {361.0, 44.0}}, label: 'Isyarat Lokasi'
+                                  Other, 0x1028f8530, {{16.0, 203.0}, {361.0, 0.3}}
+                                  StaticText, 0x1028929f0, {{36.0, 171.3}, {103.0, 20.3}}, identifier: 'LOCATION_SERVICES_MASTER', label: 'Isyarat Lokasi'
+                                  Button, 0x1028e2700, {{346.7, 174.3}, {10.3, 14.0}}, label: 'chevron', Disabled
+                                Other, 0x1028d5320, {{0.0, 203.3}, {393.0, 96.0}}
+                                  TextView, 0x1028d3220, {{36.0, 211.3}, {321.0, 80.0}}, value: Perkhidmatan Lokas...
+                                    TextView, 0x1028d5740, {{36.0, 211.3}, {322.7, 80.0}}, label: 'Perkhidmatan Lokasi menggunakan GPS, Bluetooth dan maklumat lokasi hotspot Wi‑Fi serta menara selular yang disumberkan daripada orang ramai untuk menentukan lokasi anda. Perihal Perkhidmatan Lokasi & Privasi…'
+                                      Link, 0x1028d5b60, {{36.0, 259.3}, {322.7, 32.0}}, label: 'Perihal Perkhidmatan Lokasi & Privasi…'
+                                    Other, 0x1028da3e0, {{36.0, 258.3}, {321.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                      Other, 0x1028d9fc0, {{-3.0, 285.3}, {36.0, 3.0}}
+                                Other, 0x1028e3360, {{0.0, 299.3}, {393.0, 17.7}}
+                                Cell, 0x1028d46c0, {{16.0, 317.0}, {361.0, 44.0}}, label: 'Klip App', value: 0
+                                  Image, 0x1028d29e0, {{36.0, 324.3}, {29.0, 29.0}}
+                                  StaticText, 0x1028d6be0, {{80.0, 329.0}, {63.7, 20.3}}, identifier: 'APP_CLIPS', label: 'Klip App'
+                                  Other, 0x1028d4f00, {{80.0, 360.7}, {297.0, 0.3}}
+                                  StaticText, 0x1028d42a0, {{328.3, 329.0}, {10.3, 20.3}}, label: '0'
+                                  Button, 0x1028d3e80, {{346.7, 332.0}, {10.3, 14.0}}, label: 'chevron', Disabled
+                                Cell, 0x1028db040, {{16.0, 361.0}, {361.0, 44.0}}, label: 'Kongsi Lokasi Saya', value: Apabila Dikongsi
+                                  Image, 0x1028dac20, {{36.0, 368.3}, {29.0, 29.0}}
+                                  StaticText, 0x1028d81a0, {{80.0, 373.0}, {144.7, 20.3}}, identifier: '/System/Library/PrivateFrameworks/FMF.framework', label: 'Kongsi Lokasi Saya'
+                                  Other, 0x104f72c20, {{80.0, 404.7}, {297.0, 0.3}}
+                                  StaticText, 0x104f72800, {{230.7, 373.0}, {108.0, 20.3}}, label: 'Apabila Dikongsi'
+                                  Button, 0x10282c170, {{346.7, 376.0}, {10.3, 14.0}}, label: 'chevron', Disabled
+                                Cell, 0x1028fb2d0, {{16.0, 405.0}, {361.0, 44.0}}, label: 'Siri', value: Apabila Dikongsi
+                                  Image, 0x1028fb3f0, {{36.0, 412.3}, {29.0, 29.0}}
+                                  StaticText, 0x1028fb510, {{80.0, 417.0}, {24.0, 20.3}}, identifier: '/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AssistantServices.framework', label: 'Siri'
+                                  Other, 0x1028fb630, {{80.0, 448.7}, {297.0, 0.3}}
+                                  StaticText, 0x1028fb750, {{212.3, 417.0}, {126.3, 20.3}}, label: 'Apabila Dikongsi'
+                                  Button, 0x1028ef430, {{346.7, 420.0}, {10.3, 14.0}}, label: 'chevron', Disabled
+                                Cell, 0x1028ef550, {{16.0, 449.0}, {361.0, 44.0}}, label: 'Tapak Web Safari', value: Jangan
+                                  Image, 0x1028ef670, {{36.0, 456.3}, {29.0, 29.0}}
+                                  StaticText, 0x1028ef790, {{80.0, 461.0}, {132.0, 20.3}}, identifier: 'com.apple.mobilesafari', label: 'Tapak Web Safari'
+                                  Other, 0x1028ef8b0, {{80.0, 492.7}, {297.0, 0.3}}
+                                  StaticText, 0x1028ef9d0, {{283.0, 461.0}, {55.7, 20.3}}, label: 'Jangan'
+                                  Button, 0x1028efaf0, {{346.7, 464.0}, {10.3, 14.0}}, label: 'chevron', Disabled
+                                Cell, 0x1028efc10, {{16.0, 493.0}, {361.0, 44.0}}, label: 'Perkhidmatan Sistem, Meminta lokasi anda dalam masa 24 jam lalu'
+                                  Other, 0x1028efd30, {{16.0, 536.7}, {361.0, 0.3}}
+                                  Image, 0x1028efe50, {{36.0, 500.3}, {29.0, 29.0}}
+                                  StaticText, 0x1028eff70, {{80.0, 505.0}, {161.3, 20.3}}, identifier: 'SYSTEM_SERVICES', label: 'Perkhidmatan Sistem'
+                                  Image, 0x1028f0090, {{312.7, 505.7}, {20.0, 18.7}}, identifier: 'location.fill', label: 'perkhidmatan lokasi'
+                                  Button, 0x1028f01b0, {{346.7, 508.0}, {10.3, 14.0}}, label: 'chevron', Disabled
+                                Other, 0x1028f02d0, {{0.0, 537.0}, {393.0, 170.8}}, identifier: 'Perkhidmatan sistem yang telah meminta akses ke lokasi anda akan kelihatan di sini.'
+                                  StaticText, 0x1028f03f0, {{32.0, 549.0}, {308.0, 31.5}}, label: 'Perkhidmatan sistem yang telah meminta akses ke lokasi anda akan kelihatan di sini.'
+                                  StaticText, 0x1028f0510, {{58.0, 596.7}, {302.3, 31.5}}, label: 'Anak panah ungu menandakan bahawa item telah menggunakan lokasi anda baru-baru ini.'
+                                  StaticText, 0x1028fc240, {{58.0, 636.3}, {288.9, 47.5}}, label: 'Anak panah kelabu menandakan bahawa item telah menggunakan lokasi anda dalam masa 24 jam lalu.'
+                                Other, 0x1028fc360, {{360.0, 97.7}, {30.0, 705.0}}, label: 'Bar skrol menegak, 1 halaman', value: 0%
+                                  Other, 0x1028fc480, {{387.0, 190.7}, {3.0, 609.0}}
+                                Other, 0x1028fc5a0, {{49.3, 819.0}, {294.3, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                  Other, 0x1028fc6c0, {{52.3, 846.0}, {288.3, 3.0}}
+                                StaticText, 0x1028e8820, {{58.0, 596.7}, {302.3, 31.5}}, label: 'Anak panah ungu menandakan bahawa item telah menggunakan lokasi anda baru-baru ini.'
+                                StaticText, 0x1028e8940, {{58.0, 636.3}, {288.9, 47.5}}, label: 'Anak panah kelabu menandakan bahawa item telah menggunakan lokasi anda dalam masa 24 jam lalu.'
+                                StaticText, 0x1028e8a60, {{32.0, 549.0}, {308.0, 31.5}}, label: 'Perkhidmatan sistem yang telah meminta akses ke lokasi anda akan kelihatan di sini.'
+Path to element:
+ →Application, 0x1048e0850, pid: 25268, label: 'Seting'
+Query chain:
+ →Find: Application 'com.apple.Preferences'
+  Output: {
+    Application, 0x102feeff0, pid: 25268, label: 'Seting'
+  }
