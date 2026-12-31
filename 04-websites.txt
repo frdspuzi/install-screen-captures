@@ -1,0 +1,62 @@
+Attributes: Application, 0x1062c73e0, pid: 31222, label: 'Settings'
+Element subtree:
+ →Application, 0x1062c73e0, pid: 31222, label: 'Settings'
+    Window (Main), 0x1062e7660, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1062c1010, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1062cb280, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x1062c9bb0, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x1062e6e20, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x1062f9540, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x1062e65e0, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x1062e7a80, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x1062e4500, {{0.0, 0.0}, {402.0, 874.0}}
+                      NavigationBar, 0x1062e5400, {{0.0, 62.0}, {402.0, 54.0}}, identifier: 'Safari Websites'
+                        Button, 0x1062e4fe0, {{16.0, 62.0}, {44.0, 44.0}}, identifier: 'BackButton', label: 'Location Services'
+                        StaticText, 0x1062e7ea0, {{139.0, 73.7}, {124.0, 20.7}}, label: 'Safari Websites'
+                      Other, 0x1062e6a00, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x1062e61c0, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x1062e40e0, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x1062c22d0, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x1062bc950, {{0.0, 116.0}, {402.0, 724.0}}
+                                Table, 0x1062e5820, {{0.0, 0.0}, {402.0, 874.0}}
+                                  Other, 0x11761b650, {{0.0, 116.0}, {402.0, 55.3}}, identifier: 'Allow Location Access'
+                                    Other, 0x1176186f0, {{20.0, 116.0}, {362.0, 55.3}}, label: 'Allow Location Access'
+                                  Cell, 0x117618b10, {{20.0, 171.3}, {362.0, 53.0}}, identifier: 'LOCATION_SERVICES_AUTH_NEVER', label: 'Never', Selected
+                                    Other, 0x11761c8c0, {{20.0, 171.3}, {318.0, 53.0}}
+                                      Other, 0x11761ac10, {{20.0, 171.3}, {318.0, 53.0}}
+                                        StaticText, 0x117619350, {{36.0, 187.7}, {45.3, 20.3}}, label: 'Never'
+                                    Other, 0x11761a7f0, {{20.0, 171.3}, {362.0, 53.0}}
+                                      Other, 0x117610af0, {{20.0, 171.3}, {362.0, 53.0}}
+                                    Other, 0x117618f30, {{36.0, 223.3}, {330.0, 1.0}}
+                                    Button, 0x117619770, {{340.5, 189.0}, {19.0, 17.3}}, label: 'checkmark', Disabled
+                                  Cell, 0x117619b90, {{20.0, 224.3}, {362.0, 53.0}}, identifier: 'LOCATION_SERVICES_AUTH_NOT_DETERMINED', label: 'Ask Next Time Or When I Share'
+                                    Other, 0x11761de90, {{20.0, 224.3}, {362.0, 53.0}}
+                                      Other, 0x117616c10, {{20.0, 224.3}, {362.0, 53.0}}
+                                        StaticText, 0x1176167f0, {{36.0, 240.7}, {238.7, 20.3}}, label: 'Ask Next Time Or When I Share'
+                                    Other, 0x117620bc0, {{20.0, 224.3}, {362.0, 53.0}}
+                                      Other, 0x117617870, {{20.0, 224.3}, {362.0, 53.0}}
+                                    Other, 0x1176083e0, {{36.0, 276.3}, {330.0, 1.0}}
+                                  Cell, 0x1176142a0, {{20.0, 277.3}, {362.0, 53.0}}, identifier: 'LOCATION_SERVICES_AUTH_WHEN_IN_USE', label: 'While Using the App'
+                                    Other, 0x117615140, {{20.0, 277.3}, {362.0, 53.0}}
+                                      Other, 0x117613a60, {{20.0, 277.3}, {362.0, 53.0}}
+                                        StaticText, 0x117614d20, {{36.0, 293.7}, {155.0, 20.3}}, label: 'While Using the App'
+                                    Other, 0x117614900, {{20.0, 277.3}, {362.0, 53.0}}
+                                      Other, 0x1176115b0, {{20.0, 277.3}, {362.0, 53.0}}
+                                    Other, 0x1176104b0, {{20.0, 329.3}, {362.0, 1.0}}
+                                  Other, 0x117617030, {{0.0, 330.3}, {402.0, 46.0}}, identifier: 'App explanation: “Websites you visit may request your location.”'
+                                    Other, 0x11762b360, {{20.0, 330.3}, {362.0, 46.0}}, label: 'App explanation: “Websites you visit may request your location.”'
+                                  Other, 0x11762b480, {{369.0, 116.0}, {30.0, 696.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                    Other, 0x11762b5a0, {{396.0, 562.7}, {3.0, 246.3}}
+                                  Other, 0x11762b6c0, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                    Other, 0x11762b7e0, {{65.0, 868.0}, {272.0, 3.0}}
+                      Other, 0x11762b900, {{0.0, 0.0}, {402.0, 874.0}}
+                        Other, 0x11762ba20, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x11762bb40, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x11762bc60, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x1062c73e0, pid: 31222, label: 'Settings'
+Query chain:
+ →Find: Application 'com.apple.Preferences'
+  Output: {
+    Application, 0x11762a8c0, pid: 31222, label: 'Settings'
+  }

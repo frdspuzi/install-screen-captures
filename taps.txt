@@ -1,0 +1,5 @@
+Privacy & Security | com.apple.settings.privacyAndSecurity | 16.0 418.3333333333333 370.0 52.0
+Location Services |  | 72.0 400.6666666666667 134.66666666666666 20.333333333333314
+Safari Websites | com.apple.mobilesafari | 20.0 389.33333015441895 362.0 52.0
+While Using the App | LOCATION_SERVICES_AUTH_WHEN_IN_USE | 20.0 277.3333320617676 362.0 53.0
+Try Again |  | 24.0 712.0 354.0 41.0
