@@ -1,0 +1,6 @@
+com.android.chrome:id/negative_button | 319 1694 681 1820
+com.android.chrome:id/menu_button | 954 136 1080 283
+Tambahkan kepada Skrin utama | 493 1792 1023 1918
+Pasang | 780 1451 1011 1577
+Tambahkan pada skrin utama | 459 2211 949 2254
+CariMakanHalal | 50 164 266 415

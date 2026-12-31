@@ -1,0 +1,6 @@
+    versionName=145.0.7632.218
+    versionName=145.0.7632.218
+17
+ms-MY
+Physical size: 1080x2400
+Physical density: 420
