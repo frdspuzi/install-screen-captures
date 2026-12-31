@@ -6,10 +6,12 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # Only the ones still missing, two tries each. For iOS 27 use major 27-2 on xcode-27: the 27.0 phone never settles.
-        language: [ms, en]
-        phone: [{ major: 26, image: macos-26 }]
-        mac: [a, b]
+        # Only the ones still missing. For iOS 27 use major 27-2 on xcode-27: the 27.0 phone never settles.
+        include:
+          - { language: ms, mac: c, phone: { major: 18, image: macos-15 } }
+          - { language: ms, mac: c, phone: { major: 27-2, image: xcode-27 } }
+          - { language: ms, mac: c, phone: { major: 26, image: macos-26 } }
+          - { language: ms, mac: d, phone: { major: 26, image: macos-26 } }
     runs-on: ${{ matrix.phone.image }}
     timeout-minutes: 240
     steps:
