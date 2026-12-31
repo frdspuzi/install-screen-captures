@@ -1,0 +1,78 @@
+++ dirname ios/run.sh
++ cd ios
++ LANG_=en
++ MAJOR=27
++ TEST=LocationTests
++ URL=https://carimakanhalal.com/
++ mkdir -p /tmp/shots
++ xcodebuild -version
++ xcrun simctl list devices available
+++ xcrun simctl list devices available -j
+++ python3 -c '
+import json,sys
+want=['\''iPhone 17'\'','\''iPhone 16'\'','\''iPhone 18 Pro'\'','\''iPhone 17 Pro'\'']
+all=[(r,d) for r,ds in json.load(sys.stdin)['\''devices'\''].items() if '\''iOS-27-'\'' in r for d in ds]
+all=[x for x in all if x[1]['\''name'\''] in want]
+all.sort(key=lambda x:(int(x[0].split('\''-'\'')[-1]), want.index(x[1]['\''name'\''])))  # the oldest of this iOS: 26.4 does not paint
+print(all[0][1]['\''udid'\''])'
++ UDID=67A19394-84B0-410F-B0E3-A58B4380B622
++ '[' en = ms ']'
++ LOCALE=en_MY
++ CODE=en-MY
++ xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
+Monitoring boot status for iPhone 17 (67A19394-84B0-410F-B0E3-A58B4380B622).
+Device already booted, nothing to do.
+
++ xcrun simctl spawn 67A19394-84B0-410F-B0E3-A58B4380B622 defaults write 'Apple Global Domain' AppleLanguages -array en-MY
++ xcrun simctl spawn 67A19394-84B0-410F-B0E3-A58B4380B622 defaults write 'Apple Global Domain' AppleLocale -string en_MY
++ xcrun simctl shutdown 67A19394-84B0-410F-B0E3-A58B4380B622
++ xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
+Monitoring boot status for iPhone 17 (67A19394-84B0-410F-B0E3-A58B4380B622).
+Device already booted, nothing to do.
+
++ xcrun simctl ui 67A19394-84B0-410F-B0E3-A58B4380B622 appearance light
++ xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ which xcodegen
++ brew install xcodegen
+[32m==>[0m [1mDownloading bottle manifests[0m
+✔︎ Bottle Manifest xcodegen (2.49.1)
+[32m==>[0m [1mFetching downloads for: [32mxcodegen[39m[0m
+✔︎ Bottle xcodegen (2.49.1)
+[34m==>[0m [1mPouring xcodegen--2.49.1.arm64_golden_gate.bottle.tar.gz[0m
+🍺  /opt/homebrew/Cellar/xcodegen/2.49.1: 38 files, 10MB
++ xcodegen generate
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/install-screen-captures/install-screen-captures/ios/Captures.xcodeproj
++ xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
++ tail -15
+    cd /Users/runner/work/install-screen-captures/install-screen-captures/ios
+    builtin-RegisterExecutionPolicyException /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest
+
+Touch /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest (in target 'UITests' from project 'Captures')
+    cd /Users/runner/work/install-screen-captures/install-screen-captures/ios
+    /usr/bin/touch -c /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest
+
+PruneExplicitPrecompiledModules /tmp/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/dd/SDKExplicitPrecompiledModules
+
+** TEST BUILD SUCCEEDED **
+
++ open_site
++ sleep 25
++ xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ for try in 1 2 3 4
++ sleep 3
++ xcrun simctl location 67A19394-84B0-410F-B0E3-A58B4380B622 set 3.1579,101.7116
++ rm -f '/tmp/shots/*.png' '/tmp/shots/0*.txt' '/tmp/shots/fail*' /tmp/shots/taps.txt
++ TEST_RUNNER_PAGE_LANG=en
++ xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/LocationTests -test-timeouts-enabled YES -default-test-execution-time-allowance 720 -maximum-test-execution-time-allowance 720 -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
++ grep -v 'Get all elements\|Checking existence'
++ tail -40
+2026-12-31 09:08:24.263 xcodebuild[7640:34082] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
