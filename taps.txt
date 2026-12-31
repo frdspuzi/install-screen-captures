@@ -1,0 +1,7 @@
+com.android.chrome:id/negative_button | 458 1684 689 1810
+EN | 939 325 1044 409
+com.android.chrome:id/menu_button | 954 136 1080 283
+Add to Home screen | 493 1792 917 1918
+Install | 780 1451 1011 1577
+Add to home screen | 616 2211 949 2254
+CariMakanHalal | 50 164 266 415
