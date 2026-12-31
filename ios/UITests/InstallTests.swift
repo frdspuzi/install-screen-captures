@@ -129,6 +129,7 @@ final class InstallTests: XCTestCase {
         let web = XCUIApplication(bundleIdentifier: "com.apple.webapp")
         chip = .zero; cross = .zero
         if web.state == .runningForeground { redrawMap(web); redrawMap(web) }  // once was not enough on iOS 26
+        sleep(120)  // the map behind the location question comes last
         shot("08-app", home)
     }
 }
