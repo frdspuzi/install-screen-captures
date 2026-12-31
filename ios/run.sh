@@ -18,10 +18,12 @@ all=[x for x in all if x[1]['name'] in want]
 all.sort(key=lambda x:(int(x[0].split('-')[-1]), want.index(x[1]['name'])))  # the oldest of this iOS: 26.4 does not paint
 print(all[0][1]['udid'])")
 [ "$LANG_" = ms ] && LOCALE=ms_MY CODE=ms-MY || LOCALE=en_MY CODE=en-MY
-xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID"
-xcrun simctl spawn "$UDID" defaults write "Apple Global Domain" AppleLanguages -array "$CODE"
-xcrun simctl spawn "$UDID" defaults write "Apple Global Domain" AppleLocale -string "$LOCALE"
-xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID"
+# The language goes in before the first start: every start keeps the iOS 27 Mac busy for many minutes.
+PREFS="$HOME/Library/Developer/CoreSimulator/Devices/$UDID/data/Library/Preferences"; mkdir -p "$PREFS"
+defaults write "$PREFS/.GlobalPreferences.plist" AppleLanguages -array "$CODE"
+defaults write "$PREFS/.GlobalPreferences.plist" AppleLocale -string "$LOCALE"
+limit 900 /usr/bin/xcrun simctl boot "$UDID"; limit 900 /usr/bin/xcrun simctl bootstatus "$UDID"
+xcrun simctl spawn "$UDID" defaults read "Apple Global Domain" AppleLanguages
 xcrun simctl ui "$UDID" appearance light
 xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ""
 which xcodegen || HOMEBREW_NO_AUTO_UPDATE=1 limit 300 brew install xcodegen || { curl -sL -o /tmp/xg.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip && unzip -q /tmp/xg.zip -d /tmp/xg && export PATH="/tmp/xg/xcodegen/bin:$PATH"; }
@@ -30,12 +32,14 @@ for build in 1 2 3; do
   limit 900 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination "id=$UDID" -derivedDataPath /tmp/dd | tail -15
   ls /tmp/dd/Build/Products/*.xctestrun && break
 done
+# Let the phone finish its first-start work, at most 20 minutes.
+for i in $(seq 40); do [ "$(sysctl -n vm.loadavg | awk '{print int($2)}')" -lt 25 ] && break; sleep 30; done; uptime
 open_site
 # Safari on the simulator quits or misses a tap now and then: start over until the installed app has opened.
 for try in 1 2 3 4; do
   xcrun simctl location "$UDID" set 3.1579,101.7116 & sleep 3
   rm -f /tmp/shots/*.png /tmp/shots/0*.txt /tmp/shots/fail* /tmp/shots/taps.txt
-  TEST_RUNNER_PAGE_LANG=$LANG_ limit 1200 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/$TEST -test-timeouts-enabled YES -default-test-execution-time-allowance 720 -maximum-test-execution-time-allowance 720 -destination "id=$UDID" -derivedDataPath /tmp/dd | grep -v "Get all elements\|Checking existence" | tail -40
+  TEST_RUNNER_PAGE_LANG=$LANG_ limit 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/$TEST -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination "id=$UDID" -derivedDataPath /tmp/dd | grep -v "Get all elements\|Checking existence" | tail -40
   ls /tmp/shots/08-*.png && break
   # Once Safari has crashed its pages stay blank: restart the phone.
   xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID"; sleep 20

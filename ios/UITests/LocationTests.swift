@@ -51,7 +51,7 @@ final class LocationTests: XCTestCase {
         _ = answer("no")
         t.shot("00-answered", safari)
         if let ok = t.find(safari, ["Close", "Tutup"], wait: 2), ok.frame.minY > 400 { ok.tap(); sleep(3) }
-        guard let verify = t.find(safari, words["verify"]!, wait: 20) else { t.shot("fail-verify", safari); return XCTFail("no verify button") }
+        guard let verify = t.find(safari, words["verify"]!, wait: 240) else { t.shot("fail-verify", safari); return XCTFail("no verify button") }
         verify.tap(); sleep(4)
         _ = answer("no")
         t.shot("00-sheet", safari)
