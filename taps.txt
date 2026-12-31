@@ -1,0 +1,4 @@
+Kongsi | ShareButton | 166.66666666666666 774.0 60.0 44.0
+Tambah ke Skrin Utama | actionGroupCell | 16.0 577.6666666666667 361.0 50.33333333333337
+Tambah |  | 313.6666666666667 75.0 71.33333333333331 44.0
+CariMakanHalal | CariMakanHalal | 191.0 176.0 101.0 90.0
