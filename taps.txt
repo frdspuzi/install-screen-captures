@@ -1,0 +1,15 @@
+com.android.chrome:id/negative_button | 449 1694 680 1820
+EN | 939 325 1044 409
+Never allow | 90 1496 990 1646
+com.android.chrome:id/menu_button | 954 136 1080 283
+Settings | 493 2073 682 2199
+Site settings | 42 2315 279 2337
+Location | 189 608 356 672
+https://carimakanhalal.com | 189 1488 699 1552
+Edit | 570 1336 981 1400
+Allow | 196 1191 299 1255
+Is this place halal-certified? | 212 2115 868 2275
+Try Again | 63 2230 1002 2338
+com.android.chrome:id/location_bar_status_icon | 137 178 200 241
+Permissions | 189 554 420 618
+com.android.chrome:id/switchWidget | 915 569 1024 695
