@@ -1,0 +1,17 @@
+    versionName=45.3.21-31 [0] [PR] 736181551
+            shortLabel=CariMakanHalal, resId=0[null]
+            longLabel=CariMakanHalal, resId=0[null]
+            disabledMessage=null, resId=0[null]
+            disabledReason=[Not disabled]
+            categories=null
+--
+            intents=[Intent { act=com.google.android.apps.chrome.webapps.WebappManager.ACTION_START_WEBAPP pkg=com.android.chrome }/PersistableBundle[{org.chromium.chrome.browser.is_icon_generated=false, org.chromium.chrome.browser.webapp_scope=https://carimakanhalal.com/, org.chromium.chrome.browser.theme_color=-15195610, org.chromium.chrome.browser.webapp_short_name=CariMakanHalal, org.chromium.chrome.browser.webapp_source=7, org.chromium.chrome.browser.webapp_shortcut_version=3, org.chromium.chrome.browser.webapp_id=e2a934a6-79f2-4488-a8da-ec0e9b4fbb93, org.chromium.chrome.browser.webapp_display_mode=3, org.chromium.chrome.browser.background_color=-13614004, org.chromium.chrome.browser.webapp_icon_adaptive=true, org.chromium.content_public.common.orientation=0, org.chromium.chrome.browser.webapp_icon=iVBORw0KGgoAAAANSUhEUgAAANoAAADaCAYAAADAHVzbAAAAAXNSR0IArs4c6QAAAARzQklUCAgI
+CHwIZIgAACAASURBVHic7L15vGVXVeD/XfucO7yx5qokVZWhEjKHEIJCE5kDCMgsk0Jshx/Qig0i
+Dq022tqtbTfaPz7+/Ng20tIIDtEGpJVBZtAgKSKEjCRkrFRS46uqN97h7L1+f+y9z9n3vPtqCLkv
+JP3WJ5V37z3n7LOHNa+115Ytv/QLyhqswRqMFMyj3YE1WIP/G2CN0NZgDVYB1ghtDdZgFWCN0NZg
+--
+, org.chromium.chrome.browser.webapp_name=CariMakanHalal, org.chromium.chrome.browser.webapp_mac=SJrTeX9728fOTq5WBE6GCCn6+UbqJNi59njR+kuEu3k=
+, org.chromium.chrome.browser.webapp_url=https://carimakanhalal.com/discover}]]
+            extras=null
+            iconRes=0[null], bitmapPath=/data/system_ce/0/shortcut_service/bitmaps/com.android.chrome/1798715164074.png, iconUri=null}
+            bitmap size=39464
