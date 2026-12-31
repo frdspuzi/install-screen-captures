@@ -1,0 +1,5 @@
+EN |  | 338.0 75.0 42.0 32.0
+Share | ShareButton | 166.66666666666666 774.0 60.0 44.0
+Add to Home Screen | actionGroupCell | 16.0 577.6666666666667 361.0 50.33333333333337
+Add |  | 345.0 75.0 40.0 44.0
+CariMakanHalal | CariMakanHalal | 191.0 176.0 101.0 90.0

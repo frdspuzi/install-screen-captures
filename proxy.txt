@@ -1,0 +1,4 @@
+moved /
+moved /apple-touch-icon-precomposed.png
+moved /apple-touch-icon.png
+moved /discover
