@@ -1,0 +1,392 @@
+++ 19:58:22 dirname ios/run.sh
++ 19:58:22 cd ios
++ 19:58:22 LANG_=ms
++ 19:58:22 MAJOR=27-2
++ 19:58:22 TEST=InstallTests
++ 19:58:22 URL=https://carimakanhalal.com/
++ 19:58:22 mkdir -p /tmp/shots
++ 19:58:22 xcodebuild -version
++ 19:58:22 xcrun simctl list devices available
++ 19:58:22 limit 240 /usr/bin/xcrun simctl list devices available
++ 19:58:22 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl list devices available
+++ 19:58:25 xcrun simctl list devices available -j
+++ 19:58:25 python3 -c '
+import json,sys
+want=['\''iPhone 17'\'','\''iPhone 16'\'','\''iPhone 18 Pro'\'','\''iPhone 17 Pro'\'','\''iPhone 17e'\'']
+all=[(r,d) for r,ds in json.load(sys.stdin)['\''devices'\''].items() if '\''iOS-27-2-'\'' in r+'\''-'\'' for d in ds]
+all=[x for x in all if x[1]['\''name'\''] in want]
+all.sort(key=lambda x:(int(x[0].split('\''-'\'')[-1]), want.index(x[1]['\''name'\''])))  # the oldest of this iOS: 26.4 does not paint
+print(all[0][1]['\''udid'\''])'
+++ 19:58:25 limit 240 /usr/bin/xcrun simctl list devices available -j
+++ 19:58:25 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl list devices available -j
++ 19:58:26 UDID=05C22DCA-6EC8-42A1-8643-809849D2E8EC
++ 19:58:26 '[' ms = ms ']'
++ 19:58:26 LOCALE=ms_MY
++ 19:58:26 CODE=ms-MY
++ 19:58:26 PREFS=/Users/runner/Library/Developer/CoreSimulator/Devices/05C22DCA-6EC8-42A1-8643-809849D2E8EC/data/Library/Preferences
++ 19:58:26 mkdir -p /Users/runner/Library/Developer/CoreSimulator/Devices/05C22DCA-6EC8-42A1-8643-809849D2E8EC/data/Library/Preferences
++ 19:58:26 defaults write /Users/runner/Library/Developer/CoreSimulator/Devices/05C22DCA-6EC8-42A1-8643-809849D2E8EC/data/Library/Preferences/.GlobalPreferences.plist AppleLanguages -array ms-MY
++ 19:58:26 defaults write /Users/runner/Library/Developer/CoreSimulator/Devices/05C22DCA-6EC8-42A1-8643-809849D2E8EC/data/Library/Preferences/.GlobalPreferences.plist AppleLocale -string ms_MY
++ 19:58:26 HOMEBREW_NO_AUTO_UPDATE=1
++ 19:58:26 limit 600 brew install mitmproxy
++ 19:58:26 perl -e 'alarm shift; exec @ARGV or die' 600 brew install mitmproxy
+[32m==>[0m [1mFetching downloads for: [32mmitmproxy[39m[0m
+✔︎ Cask mitmproxy (12.3.1)
+[32m==>[0m [1mInstalling Cask [32mmitmproxy[39m[0m
+[34m==>[0m [1mLinking Binary 'mitmdump' to '/opt/homebrew/bin/mitmdump'[0m
+[34m==>[0m [1mLinking Binary 'mitmproxy' to '/opt/homebrew/bin/mitmproxy'[0m
+[34m==>[0m [1mLinking Binary 'mitmweb' to '/opt/homebrew/bin/mitmweb'[0m
+🍺  mitmproxy was successfully installed!
++ 19:58:34 mitmdump -q -p 8080 --allow-hosts '^carimakanhalal\.com' -s /Users/runner/work/install-screen-captures/install-screen-captures/ios/head.py
+++ 19:58:34 seq 30
++ 19:58:34 for i in '$(seq 30)'
++ 19:58:34 '[' -f /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem ']'
++ 19:58:34 sleep 2
++ 19:58:36 for i in '$(seq 30)'
++ 19:58:36 '[' -f /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem ']'
++ 19:58:36 nc -z 127.0.0.1 8080
+Connection to 127.0.0.1 port 8080 [tcp/http-alt] succeeded!
++ 19:58:36 break
+++ 19:58:36 networksetup -listnetworkserviceorder
+++ 19:58:36 head -1
+++ 19:58:36 sed 's/^([0-9]*) //'
++++ 19:58:36 route -n get default
++++ 19:58:36 awk '/interface:/{print $2}'
+++ 19:58:36 grep -B1 'Device: en0)'
++ 19:58:36 NET=Ethernet
++ 19:58:36 sudo networksetup -setwebproxy Ethernet 127.0.0.1 8080
++ 19:58:36 sudo networksetup -setsecurewebproxy Ethernet 127.0.0.1 8080
++ 19:58:36 limit 900 /usr/bin/xcrun simctl boot 05C22DCA-6EC8-42A1-8643-809849D2E8EC
++ 19:58:37 perl -e 'alarm shift; exec @ARGV or die' 900 /usr/bin/xcrun simctl boot 05C22DCA-6EC8-42A1-8643-809849D2E8EC
++ 19:58:42 limit 900 /usr/bin/xcrun simctl bootstatus 05C22DCA-6EC8-42A1-8643-809849D2E8EC
++ 19:58:42 perl -e 'alarm shift; exec @ARGV or die' 900 /usr/bin/xcrun simctl bootstatus 05C22DCA-6EC8-42A1-8643-809849D2E8EC
+Monitoring boot status for iPhone 17 (05C22DCA-6EC8-42A1-8643-809849D2E8EC).
+Device already booted, nothing to do.
+
++ 20:01:46 xcrun simctl keychain 05C22DCA-6EC8-42A1-8643-809849D2E8EC add-root-cert /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem
++ 20:01:48 limit 240 /usr/bin/xcrun simctl keychain 05C22DCA-6EC8-42A1-8643-809849D2E8EC add-root-cert /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem
++ 20:01:51 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl keychain 05C22DCA-6EC8-42A1-8643-809849D2E8EC add-root-cert /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem
++ 20:02:53 xcrun simctl spawn 05C22DCA-6EC8-42A1-8643-809849D2E8EC defaults read 'Apple Global Domain' AppleLanguages
++ 20:02:54 limit 240 /usr/bin/xcrun simctl spawn 05C22DCA-6EC8-42A1-8643-809849D2E8EC defaults read 'Apple Global Domain' AppleLanguages
++ 20:02:54 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl spawn 05C22DCA-6EC8-42A1-8643-809849D2E8EC defaults read 'Apple Global Domain' AppleLanguages
+(
+    "en-US"
+)
++ 20:03:00 xcrun simctl ui 05C22DCA-6EC8-42A1-8643-809849D2E8EC appearance light
++ 20:03:00 limit 240 /usr/bin/xcrun simctl ui 05C22DCA-6EC8-42A1-8643-809849D2E8EC appearance light
++ 20:03:00 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl ui 05C22DCA-6EC8-42A1-8643-809849D2E8EC appearance light
++ 20:03:00 xcrun simctl status_bar 05C22DCA-6EC8-42A1-8643-809849D2E8EC override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 20:03:01 limit 240 /usr/bin/xcrun simctl status_bar 05C22DCA-6EC8-42A1-8643-809849D2E8EC override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 20:03:01 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl status_bar 05C22DCA-6EC8-42A1-8643-809849D2E8EC override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 20:03:02 which xcodegen
++ 20:03:02 HOMEBREW_NO_AUTO_UPDATE=1
++ 20:03:02 limit 300 brew install xcodegen
++ 20:03:02 perl -e 'alarm shift; exec @ARGV or die' 300 brew install xcodegen
+[32m==>[0m [1mDownloading bottle manifests[0m
+✔︎ Bottle Manifest xcodegen (2.49.1)
+[32m==>[0m [1mFetching downloads for: [32mxcodegen[39m[0m
+✔︎ Bottle xcodegen (2.49.1)
+[34m==>[0m [1mPouring xcodegen--2.49.1.arm64_golden_gate.bottle.tar.gz[0m
+🍺  /opt/homebrew/Cellar/xcodegen/2.49.1: 38 files, 10MB
++ 20:03:37 xcodegen generate
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/install-screen-captures/install-screen-captures/ios/Captures.xcodeproj
++ 20:03:37 for build in 1 2 3
++ 20:03:37 limit 900 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=05C22DCA-6EC8-42A1-8643-809849D2E8EC -derivedDataPath /tmp/dd
++ 20:03:37 tail -15
++ 20:03:38 perl -e 'alarm shift; exec @ARGV or die' 900 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=05C22DCA-6EC8-42A1-8643-809849D2E8EC -derivedDataPath /tmp/dd
+    cd /Users/runner/work/install-screen-captures/install-screen-captures/ios
+    builtin-RegisterExecutionPolicyException /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest
+
+Touch /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest (in target 'UITests' from project 'Captures')
+    cd /Users/runner/work/install-screen-captures/install-screen-captures/ios
+    /usr/bin/touch -c /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest
+
+PruneExplicitPrecompiledModules /tmp/dd/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/dd/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/dd/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+** TEST BUILD SUCCEEDED **
+
++ 20:05:54 ls /tmp/dd/Build/Products/UITests_iphonesimulator27.1-arm64.xctestrun
+/tmp/dd/Build/Products/UITests_iphonesimulator27.1-arm64.xctestrun
++ 20:05:54 break
+++ 20:05:54 seq 40
++ 20:05:54 for i in '$(seq 40)'
+++ 20:05:54 sysctl -n vm.loadavg
+++ 20:05:54 awk '{print int($2)}'
++ 20:05:54 '[' 388 -lt 25 ']'
++ 20:05:54 sleep 30
++ 20:06:24 for i in '$(seq 40)'
+++ 20:06:24 sysctl -n vm.loadavg
+++ 20:06:24 awk '{print int($2)}'
++ 20:06:24 '[' 374 -lt 25 ']'
++ 20:06:25 sleep 30
++ 20:06:55 for i in '$(seq 40)'
+++ 20:06:55 sysctl -n vm.loadavg
+++ 20:06:55 awk '{print int($2)}'
++ 20:06:55 '[' 336 -lt 25 ']'
++ 20:06:55 sleep 30
++ 20:07:25 for i in '$(seq 40)'
+++ 20:07:25 awk '{print int($2)}'
+++ 20:07:25 sysctl -n vm.loadavg
++ 20:07:25 '[' 334 -lt 25 ']'
++ 20:07:25 sleep 30
++ 20:07:55 for i in '$(seq 40)'
+++ 20:07:55 sysctl -n vm.loadavg
+++ 20:07:55 awk '{print int($2)}'
++ 20:07:56 '[' 325 -lt 25 ']'
++ 20:07:56 sleep 30
++ 20:08:27 for i in '$(seq 40)'
+++ 20:08:28 awk '{print int($2)}'
+++ 20:08:28 sysctl -n vm.loadavg
++ 20:08:29 '[' 359 -lt 25 ']'
++ 20:08:30 sleep 30
++ 20:09:03 for i in '$(seq 40)'
+++ 20:09:06 sysctl -n vm.loadavg
+++ 20:09:06 awk '{print int($2)}'
++ 20:09:08 '[' 438 -lt 25 ']'
++ 20:09:10 sleep 30
++ 20:09:41 for i in '$(seq 40)'
+++ 20:09:41 sysctl -n vm.loadavg
+++ 20:09:41 awk '{print int($2)}'
++ 20:09:41 '[' 476 -lt 25 ']'
++ 20:09:41 sleep 30
++ 20:10:13 for i in '$(seq 40)'
+++ 20:10:15 sysctl -n vm.loadavg
+++ 20:10:15 awk '{print int($2)}'
++ 20:10:16 '[' 483 -lt 25 ']'
++ 20:10:17 sleep 30
++ 20:10:48 for i in '$(seq 40)'
+++ 20:10:48 sysctl -n vm.loadavg
+++ 20:10:48 awk '{print int($2)}'
++ 20:10:48 '[' 534 -lt 25 ']'
++ 20:10:48 sleep 30
++ 20:11:18 for i in '$(seq 40)'
+++ 20:11:18 sysctl -n vm.loadavg
+++ 20:11:18 awk '{print int($2)}'
++ 20:11:18 '[' 575 -lt 25 ']'
++ 20:11:18 sleep 30
++ 20:11:48 for i in '$(seq 40)'
+++ 20:11:48 sysctl -n vm.loadavg
+++ 20:11:48 awk '{print int($2)}'
++ 20:11:48 '[' 570 -lt 25 ']'
++ 20:11:48 sleep 30
++ 20:12:18 for i in '$(seq 40)'
+++ 20:12:18 sysctl -n vm.loadavg
+++ 20:12:18 awk '{print int($2)}'
++ 20:12:18 '[' 569 -lt 25 ']'
++ 20:12:18 sleep 30
++ 20:12:48 for i in '$(seq 40)'
+++ 20:12:48 sysctl -n vm.loadavg
+++ 20:12:48 awk '{print int($2)}'
++ 20:12:48 '[' 557 -lt 25 ']'
++ 20:12:48 sleep 30
++ 20:13:18 for i in '$(seq 40)'
+++ 20:13:19 awk '{print int($2)}'
+++ 20:13:19 sysctl -n vm.loadavg
++ 20:13:19 '[' 514 -lt 25 ']'
++ 20:13:19 sleep 30
++ 20:13:49 for i in '$(seq 40)'
+++ 20:13:49 sysctl -n vm.loadavg
+++ 20:13:49 awk '{print int($2)}'
++ 20:13:49 '[' 503 -lt 25 ']'
++ 20:13:49 sleep 30
++ 20:14:19 for i in '$(seq 40)'
+++ 20:14:19 awk '{print int($2)}'
+++ 20:14:19 sysctl -n vm.loadavg
++ 20:14:19 '[' 482 -lt 25 ']'
++ 20:14:19 sleep 30
++ 20:14:49 for i in '$(seq 40)'
+++ 20:14:49 sysctl -n vm.loadavg
+++ 20:14:49 awk '{print int($2)}'
++ 20:14:49 '[' 445 -lt 25 ']'
++ 20:14:49 sleep 30
++ 20:15:19 for i in '$(seq 40)'
+++ 20:15:19 awk '{print int($2)}'
+++ 20:15:19 sysctl -n vm.loadavg
++ 20:15:19 '[' 413 -lt 25 ']'
++ 20:15:20 sleep 30
++ 20:15:50 for i in '$(seq 40)'
+++ 20:15:50 sysctl -n vm.loadavg
+++ 20:15:50 awk '{print int($2)}'
++ 20:15:50 '[' 380 -lt 25 ']'
++ 20:15:50 sleep 30
++ 20:16:20 for i in '$(seq 40)'
+++ 20:16:20 sysctl -n vm.loadavg
+++ 20:16:20 awk '{print int($2)}'
++ 20:16:20 '[' 331 -lt 25 ']'
++ 20:16:20 sleep 30
++ 20:16:50 for i in '$(seq 40)'
+++ 20:16:50 sysctl -n vm.loadavg
+++ 20:16:50 awk '{print int($2)}'
++ 20:16:50 '[' 274 -lt 25 ']'
++ 20:16:50 sleep 30
++ 20:17:20 for i in '$(seq 40)'
+++ 20:17:20 sysctl -n vm.loadavg
+++ 20:17:20 awk '{print int($2)}'
++ 20:17:20 '[' 228 -lt 25 ']'
++ 20:17:20 sleep 30
++ 20:17:51 for i in '$(seq 40)'
+++ 20:17:51 sysctl -n vm.loadavg
+++ 20:17:51 awk '{print int($2)}'
++ 20:17:51 '[' 151 -lt 25 ']'
++ 20:17:51 sleep 30
++ 20:18:21 for i in '$(seq 40)'
+++ 20:18:21 sysctl -n vm.loadavg
+++ 20:18:21 awk '{print int($2)}'
++ 20:18:21 '[' 101 -lt 25 ']'
++ 20:18:21 sleep 30
++ 20:18:51 for i in '$(seq 40)'
+++ 20:18:51 sysctl -n vm.loadavg
+++ 20:18:51 awk '{print int($2)}'
++ 20:18:51 '[' 78 -lt 25 ']'
++ 20:18:51 sleep 30
++ 20:19:21 for i in '$(seq 40)'
+++ 20:19:21 sysctl -n vm.loadavg
+++ 20:19:21 awk '{print int($2)}'
++ 20:19:21 '[' 56 -lt 25 ']'
++ 20:19:21 sleep 30
++ 20:19:51 for i in '$(seq 40)'
+++ 20:19:51 sysctl -n vm.loadavg
+++ 20:19:51 awk '{print int($2)}'
++ 20:19:51 '[' 49 -lt 25 ']'
++ 20:19:51 sleep 30
++ 20:20:21 for i in '$(seq 40)'
+++ 20:20:22 sysctl -n vm.loadavg
+++ 20:20:22 awk '{print int($2)}'
++ 20:20:22 '[' 37 -lt 25 ']'
++ 20:20:22 sleep 30
++ 20:20:52 for i in '$(seq 40)'
+++ 20:20:52 sysctl -n vm.loadavg
+++ 20:20:52 awk '{print int($2)}'
++ 20:20:52 '[' 28 -lt 25 ']'
++ 20:20:52 sleep 30
++ 20:21:22 for i in '$(seq 40)'
+++ 20:21:22 sysctl -n vm.loadavg
+++ 20:21:22 awk '{print int($2)}'
++ 20:21:22 '[' 28 -lt 25 ']'
++ 20:21:22 sleep 30
++ 20:21:52 for i in '$(seq 40)'
+++ 20:21:52 sysctl -n vm.loadavg
+++ 20:21:52 awk '{print int($2)}'
++ 20:21:52 '[' 27 -lt 25 ']'
++ 20:21:52 sleep 30
++ 20:22:22 for i in '$(seq 40)'
+++ 20:22:23 sysctl -n vm.loadavg
+++ 20:22:23 awk '{print int($2)}'
++ 20:22:23 '[' 39 -lt 25 ']'
++ 20:22:23 sleep 30
++ 20:22:53 for i in '$(seq 40)'
+++ 20:22:53 sysctl -n vm.loadavg
+++ 20:22:53 awk '{print int($2)}'
++ 20:22:53 '[' 44 -lt 25 ']'
++ 20:22:53 sleep 30
++ 20:23:23 for i in '$(seq 40)'
+++ 20:23:23 awk '{print int($2)}'
+++ 20:23:23 sysctl -n vm.loadavg
++ 20:23:23 '[' 39 -lt 25 ']'
++ 20:23:23 sleep 30
++ 20:23:53 for i in '$(seq 40)'
+++ 20:23:53 awk '{print int($2)}'
+++ 20:23:53 sysctl -n vm.loadavg
++ 20:23:53 '[' 34 -lt 25 ']'
++ 20:23:53 sleep 30
++ 20:24:24 for i in '$(seq 40)'
+++ 20:24:24 sysctl -n vm.loadavg
+++ 20:24:24 awk '{print int($2)}'
++ 20:24:24 '[' 37 -lt 25 ']'
++ 20:24:24 sleep 30
++ 20:24:54 for i in '$(seq 40)'
+++ 20:24:54 sysctl -n vm.loadavg
+++ 20:24:54 awk '{print int($2)}'
++ 20:24:54 '[' 33 -lt 25 ']'
++ 20:24:54 sleep 30
++ 20:25:24 for i in '$(seq 40)'
+++ 20:25:24 sysctl -n vm.loadavg
+++ 20:25:24 awk '{print int($2)}'
++ 20:25:24 '[' 27 -lt 25 ']'
++ 20:25:24 sleep 30
++ 20:25:54 for i in '$(seq 40)'
+++ 20:25:54 sysctl -n vm.loadavg
+++ 20:25:54 awk '{print int($2)}'
++ 20:25:54 '[' 17 -lt 25 ']'
++ 20:25:54 break
++ 20:25:54 uptime
+20:25  up 29 mins, 1 user, load averages: 17.20 90.80 182.01
++ 20:25:54 open_site
++ 20:25:55 sleep 25
++ 20:25:54 xcrun simctl openurl 05C22DCA-6EC8-42A1-8643-809849D2E8EC https://carimakanhalal.com/
++ 20:25:55 limit 240 /usr/bin/xcrun simctl openurl 05C22DCA-6EC8-42A1-8643-809849D2E8EC https://carimakanhalal.com/
++ 20:25:55 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl openurl 05C22DCA-6EC8-42A1-8643-809849D2E8EC https://carimakanhalal.com/
++ 20:26:22 for try in 1 2 3 4
++ 20:26:23 sleep 3
++ 20:26:23 xcrun simctl location 05C22DCA-6EC8-42A1-8643-809849D2E8EC set 3.1579,101.7116
++ 20:26:23 limit 240 /usr/bin/xcrun simctl location 05C22DCA-6EC8-42A1-8643-809849D2E8EC set 3.1579,101.7116
++ 20:26:23 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl location 05C22DCA-6EC8-42A1-8643-809849D2E8EC set 3.1579,101.7116
++ 20:26:27 rm -f '/tmp/shots/*.png' '/tmp/shots/0*.txt' '/tmp/shots/fail*' /tmp/shots/taps.txt
++ 20:26:27 TEST_RUNNER_PAGE_LANG=ms
++ 20:26:27 tail -40
++ 20:26:27 grep -v 'Get all elements\|Checking existence'
++ 20:26:27 limit 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=05C22DCA-6EC8-42A1-8643-809849D2E8EC -derivedDataPath /tmp/dd
++ 20:26:27 perl -e 'alarm shift; exec @ARGV or die' 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=05C22DCA-6EC8-42A1-8643-809849D2E8EC -derivedDataPath /tmp/dd
+2026-12-31 20:26:59.449 xcodebuild[56891:147336] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 20:31:17.794 xcodebuild[56891:147336] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 20:31:17.829 xcodebuild[56891:147336] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 20:31:18.517 xcodebuild[56891:147336] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 20:31:19.424 xcodebuild[56891:147336] [MT] IDETestOperationsObserverDebug: 266.828 elapsed -- Testing started completed.
+2026-12-31 20:31:19.424 xcodebuild[56891:147336] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-31 20:31:19.424 xcodebuild[56891:147336] [MT] IDETestOperationsObserverDebug: 266.828 sec, +266.828 sec -- end
+    t =   137.07s Requesting snapshot of accessibility hierarchy for app with pid 56757
+    t =   138.02s Find the Button (Element at index 0)
+    t =   138.33s Find the "AddToHomeScreenAddButton" Button
+    t =   138.61s Find the "AddToHomeScreenAddButton" Button
+    t =   138.84s Find the "AddToHomeScreenAddButton" Button
+    t =   139.13s Tap "AddToHomeScreenAddButton" Button
+    t =   139.13s     Wait for com.apple.mobilesafari to idle
+    t =   139.14s     Find the "AddToHomeScreenAddButton" Button
+    t =   139.37s     Check for interrupting elements affecting "AddToHomeScreenAddButton" Button
+    t =   139.60s     Synthesize event
+    t =   139.99s     Wait for com.apple.mobilesafari to idle
+    t =   172.38s Requesting snapshot of accessibility hierarchy for app with pid 1672
+    t =   173.42s Requesting snapshot of accessibility hierarchy for app with pid 1672
+    t =   173.89s Find the Icon (Element at index 0)
+    t =   174.03s Find the "CariMakanHalal" Icon
+    t =   174.11s Find the "CariMakanHalal" Icon
+    t =   174.21s Find the "CariMakanHalal" Icon
+    t =   174.28s Tap "CariMakanHalal" Icon
+    t =   174.28s     Wait for com.apple.springboard to idle
+    t =   174.28s     Find the "CariMakanHalal" Icon
+    t =   174.35s     Check for interrupting elements affecting "CariMakanHalal" Icon
+    t =   174.40s     Synthesize event
+    t =   175.24s     Wait for com.apple.springboard to idle
+    t =   210.84s Requesting snapshot of accessibility hierarchy for app with pid 1672
+    t =   212.96s Requesting snapshot of accessibility hierarchy for app with pid 1672
+    t =   213.25s Tear Down
+Test Case '-[UITests.InstallTests testInstall]' passed (217.699 seconds).
+Test Suite 'InstallTests' passed at 2026-12-31 20:31:14.074.
+	 Executed 1 test, with 0 failures (0 unexpected) in 217.699 (217.706) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-31 20:31:14.087.
+	 Executed 1 test, with 0 failures (0 unexpected) in 217.699 (217.720) seconds
+Test Suite 'Selected tests' passed at 2026-12-31 20:31:14.093.
+	 Executed 1 test, with 0 failures (0 unexpected) in 217.699 (217.731) seconds
+
+Test session results, code coverage, and logs:
+	/tmp/dd/Logs/Test/Test-UITests-2026.12.31_20-26-51-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
++ 20:31:21 ls /tmp/shots/08-app.png
+/tmp/shots/08-app.png
++ 20:31:22 break
++ 20:31:22 xcrun simctl io 05C22DCA-6EC8-42A1-8643-809849D2E8EC screenshot /tmp/shots/zz-end.png
++ 20:31:22 limit 240 /usr/bin/xcrun simctl io 05C22DCA-6EC8-42A1-8643-809849D2E8EC screenshot /tmp/shots/zz-end.png
++ 20:31:22 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl io 05C22DCA-6EC8-42A1-8643-809849D2E8EC screenshot /tmp/shots/zz-end.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 8A0E1854-F7C3-4F97-B5F4-613D57F50E73 (screenID: 1, name: LCD)
+Wrote screenshot to: /tmp/shots/zz-end.png
