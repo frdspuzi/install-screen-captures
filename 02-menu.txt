@@ -1,0 +1,187 @@
+Attributes: Application, 0x1029dcda0, pid: 38620, label: 'Safari'
+Element subtree:
+ →Application, 0x1029dcda0, pid: 38620, label: 'Safari'
+    Window (Main), 0x102965ba0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x101687e40, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x10296c650, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10295dcc0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x10296e1f0, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x10296de60, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x10295f120, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x102956eb0, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x1029537d0, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x10295fb30, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x10296b890, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=202342CF-C5EC-497F-9E7D-E8AB4F7F1A68&UsingLoweredBar=true&IsSecure=true&IsTabBarAvailable=false'
+                        Other, 0x10295a5d0, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x102958a20, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x1029681c0, {{0.0, 0.0}, {402.0, 49.0}}
+                              Other, 0x10294e470, {{0.0, 0.0}, {402.0, 49.0}}
+                              Other, 0x102965490, {{0.0, 0.0}, {402.0, 49.0}}
+                            Other, 0x10296a720, {{0.0, 0.0}, {402.0, 62.0}}
+                            ScrollView, 0x10294cfd0, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x102968be0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=6FD5948C-AF7F-41D4-B976-5C58DCE28CA1&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=38682'
+                                WebView, 0x102963210, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'WebView'
+                                  WebView, 0x10296ae30, {{0.0, 0.0}, {402.0, 874.0}}
+                                    Other, 0x102968510, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x102954950, {{0.0, 0.0}, {402.0, 874.0}}
+                                      Other, 0x10295d950, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x10295a930, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x102965130, {{0.0, 62.0}, {402.0, 874.0}}
+                                            Other, 0x10295cb60, {{0.0, 62.0}, {402.0, 714.0}}, label: 'CariMakanHalal: makan halal berdekatan', Focused
+                                              Other, 0x1029646e0, {{0.0, 62.0}, {402.0, 714.0}}, label: 'main', Focused
+                                                Other, 0x102930370, {{0.0, 62.0}, {402.0, 714.0}}, Focused
+                                                Link, 0x10294da20, {{28.0, 86.0}, {47.0, 16.0}}, label: 'Tentang', Focused
+                                                  StaticText, 0x10295f7d0, {{28.0, 86.0}, {47.0, 16.0}}, label: 'Tentang', value: Tentang, Focused
+                                                Other, 0x102959820, {{301.0, 76.0}, {89.0, 36.0}}, label: 'MS/EN', Focused
+                                                  Switch, 0x102940210, {{303.0, 78.0}, {43.0, 32.0}}, label: 'MS', value: 1, Focused
+                                                  Switch, 0x10296a3c0, {{347.0, 78.0}, {42.0, 32.0}}, label: 'EN', value: 0, Focused
+                                                Other, 0x102945a30, {{24.0, 142.0}, {354.0, 49.0}}, label: 'CariMakanHalal', value: 1, Focused
+                                                  Image, 0x102959ef0, {{24.0, 142.0}, {354.0, 49.0}}, label: 'CariMakanHalal', value: 1, Focused
+                                                Other, 0x102968870, {{24.0, 202.0}, {354.0, 73.0}}, Focused
+                                                  StaticText, 0x102960590, {{45.0, 204.0}, {312.0, 69.0}}, label: 'Tempat makan disahkan halal JAKIM, di atas peta: terokai yang berhampiran anda, atau sahkan restoran di mana anda berada.', value: Tempat makan disah..., Focused
+                                                Button, 0x1029545e0, {{75.0, 286.0}, {253.0, 49.0}}, label: 'Lihat 14,349 tempat di peta', Focused
+                                                Link, 0x102959130, {{163.0, 357.0}, {128.0, 19.0}}, label: '400 tempat baharu', Focused
+                                                  StaticText, 0x102962ec0, {{163.0, 357.0}, {128.0, 19.0}}, label: '400 tempat baharu', value: 400 tempat baharu, Focused
+                                                Other, 0x102946890, {{24.0, 398.0}, {354.0, 324.0}}, label: 'Cari ikut negeri, navigation', Focused
+                                                  Other, 0x102943e40, {{40.0, 408.0}, {322.0, 21.0}}, Focused
+                                                    StaticText, 0x10296b1b0, {{149.0, 409.0}, {104.0, 19.0}}, label: 'Cari ikut negeri', value: Cari ikut negeri, Focused
+                                                  Other, 0x10294a2a0, {{40.0, 434.0}, {322.0, 166.0}}, Focused
+                                                    Other, 0x102944c40, {{40.0, 434.0}, {322.0, 166.0}}, Focused
+                                                  Other, 0x10294baf0, {{74.0, 654.0}, {146.0, 21.0}}, Focused
+                                                    StaticText, 0x10296f2e0, {{74.0, 655.0}, {146.0, 19.0}}, label: 'Ketik negeri pada peta', value: Ketik negeri pada ..., Focused
+                                                  Other, 0x10296fd00, {{39.0, 710.0}, {1.0, 2.0}}, Focused
+                                                    Other, 0x102963c60, {{39.0, 710.0}, {49.0, 25.0}}, Focused
+                                                      Link, 0x10294a9b0, {{55.0, 715.0}, {33.0, 16.0}}, label: 'Johor', Focused
+                                                        StaticText, 0x10294cc50, {{55.0, 715.0}, {33.0, 16.0}}, label: 'Johor', value: Johor, Focused
+                                                    Other, 0x102945d80, {{43.0, 710.0}, {52.0, 25.0}}, Focused
+                                                      Link, 0x102961d50, {{59.0, 715.0}, {36.0, 16.0}}, label: 'Kedah', Focused
+                                                        StaticText, 0x10296e560, {{59.0, 715.0}, {36.0, 16.0}}, label: 'Kedah', value: Kedah, Focused
+                                                    Other, 0x10296ec20, {{39.0, 738.0}, {65.0, 25.0}}, Focused
+                                                      Link, 0x10296e8d0, {{55.0, 743.0}, {49.0, 16.0}}, label: 'Kelantan', Focused
+                                                        StaticText, 0x10296f650, {{55.0, 743.0}, {49.0, 16.0}}, label: 'Kelantan', value: Kelantan, Focused
+                                                    Other, 0x10296efa0, {{43.0, 738.0}, {94.0, 25.0}}, Focused
+                                                      Link, 0x10296f9a0, {{59.0, 743.0}, {78.0, 16.0}}, label: 'Kuala Lumpur', Focused
+                                                        StaticText, 0x1029703e0, {{59.0, 743.0}, {78.0, 16.0}}, label: 'Kuala Lumpur', value: Kuala Lumpur, Focused
+                                                    Other, 0x102970090, {{39.0, 766.0}, {58.0, 25.0}}, Focused
+                                                      Link, 0x102970760, {{55.0, 771.0}, {42.0, 16.0}}, label: 'Labuan', Focused
+                                                        StaticText, 0x102970e10, {{55.0, 771.0}, {42.0, 16.0}}, label: 'Labuan', value: Labuan, Focused
+                                                    Other, 0x102970ab0, {{43.0, 766.0}, {56.0, 25.0}}, Focused
+                                                      Link, 0x1029714a0, {{59.0, 771.0}, {40.0, 16.0}}, label: 'Melaka', Focused
+                                                        StaticText, 0x102971160, {{59.0, 771.0}, {40.0, 16.0}}, label: 'Melaka', value: Melaka, Focused
+                                                    Other, 0x102971810, {{39.0, 794.0}, {109.0, 25.0}}, Focused
+                                                      Link, 0x102971ed0, {{55.0, 799.0}, {93.0, 16.0}}, label: 'Negeri Sembilan', Focused
+                                                        StaticText, 0x102972230, {{55.0, 799.0}, {93.0, 16.0}}, label: 'Negeri Sembilan', value: Negeri Sembilan, Focused
+                                                    Other, 0x102972580, {{43.0, 794.0}, {58.0, 25.0}}, Focused
+                                                      Link, 0x1029728e0, {{59.0, 799.0}, {43.0, 16.0}}, label: 'Pahang', Focused
+                                                        StaticText, 0x102972c30, {{59.0, 799.0}, {43.0, 16.0}}, label: 'Pahang', value: Pahang, Focused
+                                                    Other, 0x102971b80, {{39.0, 822.0}, {48.0, 25.0}}, Focused
+                                                      Link, 0x102973310, {{55.0, 827.0}, {33.0, 16.0}}, label: 'Perak', Focused
+                                                        StaticText, 0x102972fb0, {{55.0, 827.0}, {33.0, 16.0}}, label: 'Perak', value: Perak, Focused
+                                                    Other, 0x1029739e0, {{43.0, 822.0}, {47.0, 25.0}}, Focused
+                                                      Link, 0x102973680, {{59.0, 827.0}, {32.0, 16.0}}, label: 'Perlis', Focused
+                                                        StaticText, 0x102973d50, {{59.0, 827.0}, {32.0, 16.0}}, label: 'Perlis', value: Perlis, Focused
+                                                    Other, 0x102974440, {{39.0, 850.0}, {90.0, 25.0}}, Focused
+                                                      Link, 0x1029740b0, {{55.0, 855.0}, {74.0, 16.0}}, label: 'Pulau Pinang', Focused
+                                                        StaticText, 0x102974b40, {{55.0, 855.0}, {74.0, 16.0}}, label: 'Pulau Pinang', value: Pulau Pinang, Focused
+                                                    Other, 0x1029747d0, {{43.0, 850.0}, {69.0, 25.0}}, Focused
+                                                      Link, 0x102974e90, {{59.0, 855.0}, {53.0, 16.0}}, label: 'Putrajaya', Focused
+                                                        StaticText, 0x102975590, {{59.0, 855.0}, {53.0, 16.0}}, label: 'Putrajaya', value: Putrajaya, Focused
+                                                    Other, 0x102975230, {{39.0, 878.0}, {52.0, 25.0}}, Focused
+                                                      Link, 0x102975c80, {{55.0, 883.0}, {36.0, 16.0}}, label: 'Sabah', Focused
+                                                        StaticText, 0x102975fe0, {{55.0, 883.0}, {36.0, 16.0}}, label: 'Sabah', value: Sabah, Focused
+                                                    Other, 0x102975910, {{43.0, 878.0}, {64.0, 25.0}}, Focused
+                                                      Link, 0x1029766b0, {{59.0, 883.0}, {48.0, 16.0}}, label: 'Sarawak', Focused
+                                                        StaticText, 0x102976a10, {{59.0, 883.0}, {48.0, 16.0}}, label: 'Sarawak', value: Sarawak, Focused
+                                                    Other, 0x102976360, {{39.0, 906.0}, {66.0, 25.0}}, Focused
+                                                      Link, 0x102976d70, {{55.0, 911.0}, {51.0, 16.0}}, label: 'Selangor', Focused
+                                                        StaticText, 0x102977450, {{55.0, 911.0}, {51.0, 16.0}}, label: 'Selangor', value: Selangor, Focused
+                                                    Other, 0x1029770e0, {{43.0, 906.0}, {83.0, 25.0}}, Focused
+                                                      Link, 0x102977b20, {{59.0, 911.0}, {67.0, 16.0}}, label: 'Terengganu', Focused
+                                                        StaticText, 0x1029777b0, {{59.0, 911.0}, {67.0, 16.0}}, label: 'Terengganu', value: Terengganu, Focused
+                                                Other, 0x1029785a0, {{40.0, 733.0}, {321.0, 24.0}}, Focused
+                                                  StaticText, 0x102977eb0, {{52.0, 737.0}, {223.0, 16.0}}, label: 'Boleh dipasang pada skrin utama anda.', value: Boleh dipasang pad..., Focused
+                                                  Link, 0x102978230, {{278.0, 737.0}, {72.0, 16.0}}, label: 'Cara pasang', Focused
+                                                    StaticText, 0x102978900, {{278.0, 737.0}, {72.0, 16.0}}, label: 'Cara pasang', value: Cara pasang, Focused
+                                                Button, 0x101687a00, {{0.0, 433.0}, {402.0, 343.0}}, label: 'Open map preview', Focused
+                                              Other, 0x101685440, {{0.0, 775.0}, {1.0, 1.0}}, label: 'alert', Focused
+                                    Other, 0x102978c90, {{0.0, 0.0}, {402.0, 874.0}}
+                                    Other, 0x102978fe0, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                      Other, 0x1029796c0, {{396.0, 65.0}, {3.0, 744.0}}
+                                    Other, 0x101688240, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                      Other, 0x101685860, {{65.0, 868.0}, {272.0, 3.0}}
+                                    Other, 0x1016860a0, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                      Other, 0x101685c80, {{396.0, 65.0}, {3.0, 744.0}}
+                                    Other, 0x101688880, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                      Other, 0x1016889a0, {{65.0, 868.0}, {272.0, 3.0}}
+                              Other, 0x101688ac0, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                Other, 0x101688be0, {{59.0, 868.0}, {284.0, 3.0}}
+                              Other, 0x101688d00, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                Other, 0x101688e20, {{59.0, 868.0}, {284.0, 3.0}}
+                        Other, 0x101688f40, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'CapsuleViewController'
+                          Other, 0x101689060, {{0.0, 0.0}, {402.0, 62.0}}
+                            Other, 0x101689180, {{0.0, 0.0}, {402.0, 62.0}}
+                          Other, 0x1016892a0, {{0.0, 776.0}, {402.0, 98.0}}
+                            Other, 0x1016893c0, {{0.0, 776.0}, {402.0, 98.0}}
+                            Other, 0x1016894e0, {{320.0, 792.0}, {48.0, 48.0}}
+                              Other, 0x101689600, {{320.0, 792.0}, {48.0, 48.0}}
+                                Button, 0x101689720, {{320.0, 792.0}, {48.0, 48.0}}, label: 'More'
+                  Other, 0x101689840, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x101689960, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x101689a80, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x101689ba0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x101689cc0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x102979a30, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x10297a0f0, {{118.0, 511.0}, {250.0, 329.0}}
+            Other, 0x102979350, {{118.0, 511.0}, {250.0, 329.0}}
+              Other, 0x10297a440, {{118.0, 511.0}, {250.0, 329.0}}
+                Other, 0x102979db0, {{118.0, 511.0}, {250.0, 329.0}}
+                CollectionView, 0x10297ab10, {{118.0, 511.0}, {250.0, 874.0}}
+                  Cell, 0x10297b200, {{118.0, 521.0}, {250.0, 42.0}}
+                    Button, 0x10297a7b0, {{118.0, 521.0}, {250.0, 42.0}}, label: 'Share'
+                      Image, 0x101689de0, {{144.7, 530.0}, {19.0, 22.0}}, identifier: 'square.and.arrow.up', label: 'Share'
+                  Cell, 0x10297b560, {{118.0, 563.0}, {250.0, 42.0}}
+                    Button, 0x10297ae80, {{118.0, 563.0}, {250.0, 42.0}}, label: 'Add to Bookmarks'
+                      Image, 0x102865ee0, {{145.3, 574.3}, {17.3, 20.0}}, identifier: 'bookmark', label: 'bookmark'
+                  Cell, 0x10297bc20, {{118.0, 605.0}, {250.0, 42.0}}
+                    Button, 0x10285bb60, {{118.0, 605.0}, {250.0, 42.0}}, label: 'Add Bookmark to…'
+                      Image, 0x102856bb0, {{142.7, 617.3}, {22.7, 17.7}}, identifier: 'book', label: 'bookmark'
+                  Other, 0x102856ef0, {{142.0, 657.0}, {202.0, 1.0}}
+                  Cell, 0x102843d50, {{118.0, 668.0}, {250.0, 42.0}}
+                    Button, 0x102855f50, {{118.0, 668.0}, {250.0, 42.0}}, label: 'New Tab'
+                      Image, 0x1028444d0, {{145.0, 681.3}, {18.0, 16.0}}, identifier: 'plus', label: 'add'
+                  Cell, 0x102852eb0, {{118.0, 710.0}, {250.0, 42.0}}
+                    Button, 0x102858650, {{118.0, 710.0}, {250.0, 42.0}}, label: 'New Private Tab'
+                      Image, 0x10285b740, {{144.0, 720.7}, {20.3, 20.3}}, identifier: 'hand.raised', label: 'block'
+                  Cell, 0x10284e090, {{126.0, 763.0}, {117.0, 77.0}}
+                    Button, 0x102850220, {{126.0, 763.0}, {117.0, 77.0}}, label: 'Bookmarks'
+                      Image, 0x101689f00, {{173.0, 782.7}, {23.3, 17.3}}, identifier: 'book.fill', label: 'bookmark'
+                  Other, 0x10168a020, {{142.0, 762.0}, {202.0, 1.0}}
+                  Cell, 0x10168a140, {{243.0, 763.0}, {117.0, 77.0}}
+                    Button, 0x10168a260, {{243.0, 763.0}, {117.0, 77.0}}, label: 'All Tabs'
+                      Image, 0x10168a380, {{290.7, 781.7}, {22.0, 20.7}}, identifier: 'square.fill.on.square.fill', label: 'square.fill.on.square.fill'
+                  Other, 0x10168a4a0, {{335.0, 541.0}, {30.0, 269.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                    Other, 0x10297bf70, {{362.0, 544.0}, {3.0, 263.0}}
+                  Other, 0x10286a980, {{180.0, 777.0}, {188.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x10285b1a0, {{183.0, 804.0}, {182.0, 3.0}}
+                  Other, 0x102844eb0, {{335.0, 541.0}, {30.0, 269.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                    Other, 0x102866e80, {{362.0, 544.0}, {3.0, 263.0}}
+                  Other, 0x1028672a0, {{180.0, 777.0}, {188.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x102866a60, {{183.0, 804.0}, {182.0, 3.0}}
+              Other, 0x10284b090, {{118.0, 511.0}, {250.0, 329.0}}
+                Other, 0x102857230, {{118.0, 511.0}, {250.0, 329.0}}
+                  Other, 0x10286ada0, {{118.0, 511.0}, {250.0, 329.0}}
+                    Other, 0x10297c300, {{118.0, 511.0}, {250.0, 329.0}}
+                      Other, 0x102844a90, {{118.0, 511.0}, {250.0, 329.0}}
+                        Other, 0x1028550d0, {{118.0, 511.0}, {250.0, 44.0}}
+                    Other, 0x10286a560, {{118.0, 511.0}, {250.0, 329.0}}
+                      Other, 0x1028676c0, {{118.0, 511.0}, {250.0, 44.0}}
+    Window, 0x10284d230, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1028604c0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x10284ce10, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x1029dcda0, pid: 38620, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x101658e10, pid: 38620, label: 'Safari'
+  }
