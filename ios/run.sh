@@ -5,6 +5,7 @@ PS4='+ $(date +%T) '; set -x
 limit() { perl -e 'alarm shift; exec @ARGV or die' "$@"; }
 xcrun() { limit 240 /usr/bin/xcrun "$@"; }
 cd "$(dirname "$0")"
+sudo mdutil -a -i off  # the Mac's own search indexing competes with the phone
 # On iOS 27 openurl sometimes never returns: do not wait for it.
 open_site() { xcrun simctl openurl "$UDID" "$URL" & sleep 25; }
 LANG_=$1; MAJOR=$2; TEST=${3:-InstallTests}; URL=${4:-https://carimakanhalal.com/}; mkdir -p /tmp/shots
@@ -32,8 +33,8 @@ for build in 1 2 3; do
   limit 900 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination "id=$UDID" -derivedDataPath /tmp/dd | tail -15
   ls /tmp/dd/Build/Products/*.xctestrun && break
 done
-# Let the phone finish its first-start work, at most 20 minutes.
-for i in $(seq 40); do [ "$(sysctl -n vm.loadavg | awk '{print int($2)}')" -lt 25 ] && break; sleep 30; done; uptime
+# Let the phone finish its first-start work, at most 45 minutes, and note what keeps the Mac busy.
+for i in $(seq 90); do [ "$(sysctl -n vm.loadavg | awk '{print int($2)}')" -lt 25 ] && break; [ $((i % 10)) = 1 ] && { uptime; ps -Aro %cpu,comm | head -12; }; sleep 30; done; uptime
 open_site
 # Safari on the simulator quits or misses a tap now and then: start over until the installed app has opened.
 for try in 1 2 3 4; do

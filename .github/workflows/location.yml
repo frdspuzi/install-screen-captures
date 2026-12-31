@@ -11,7 +11,7 @@ jobs:
         phone: [{ major: 27, image: xcode-27 }]
         mac: [a, b]  # two Macs each: now and then one hangs
     runs-on: ${{ matrix.phone.image }}
-    timeout-minutes: 110
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - run: mkdir -p /tmp/shots; bash ios/run.sh ${{ matrix.language }} ${{ matrix.phone.major }} LocationTests 2>&1 | tee /tmp/shots/log.txt
