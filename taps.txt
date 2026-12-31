@@ -1,0 +1,6 @@
+Menu Halaman | MoreMenuButton | 90.0 792.0 48.0 48.0
+Kongsi | ShareButton | 90.0 330.0 250.0 42.0
+Lihat Lagi | actionGroupCell | 291.6666666666667 714.6666666666665 82.0 134.33333333333337
+Tambah ke Skrin Utama | actionGroupCell | 16.0 628.0 370.0 50.33333333333337
+Tambah | AddToHomeScreenAddButton | 294.66666666666663 82.0 87.33333333333331 36.0
+CariMakanHalal | CariMakanHalal | 9.666666666666629 288.6666666666667 105.0 94.0
