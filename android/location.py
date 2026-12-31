@@ -14,15 +14,21 @@ def sh(c): return adb('shell', c)
 
 
 def screen():
-    sh('uiautomator dump /sdcard/u.xml')
-    x = sh('cat /sdcard/u.xml')
+    for _ in range(4):
+        sh('uiautomator dump /sdcard/u.xml')
+        x = sh('cat /sdcard/u.xml')
+        wait = re.search(r'resource-id="android:id/aerr_wait"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"', x)
+        if not wait: break
+        a, b, c, d = map(int, wait.groups())  # "Pixel Launcher isn't responding": wait
+        sh(f'input tap {(a + c) // 2} {(b + d) // 2}'); time.sleep(3)
     return x[x.find('<?xml'):]
 
 
 def shot(name):
     time.sleep(2)
+    x = screen()  # first, so an error on top is gone from the picture
     open(f'{OUT}/{name}.png', 'wb').write(adb('exec-out', 'screencap', '-p', raw=True))
-    open(f'{OUT}/{name}.xml', 'w').write(screen())
+    open(f'{OUT}/{name}.xml', 'w').write(x)
 
 
 def tap(*words, wait=15, begins=True):
@@ -78,11 +84,11 @@ def open_page():
 for p in ('FINE', 'COARSE'): sh(f'pm grant com.android.chrome android.permission.ACCESS_{p}_LOCATION')
 adb('emu', 'geo', 'fix', '101.7116', '3.1579')
 sh('am start -a android.intent.action.VIEW -d https://carimakanhalal.com/ com.android.chrome'); time.sleep(30)
-if tap('com.android.chrome:id/negative_button', 'No thanks', 'Tidak', wait=3): time.sleep(2)
+if tap('com.android.chrome:id/negative_button', 'No thanks', 'Tidak', wait=8): time.sleep(2)
 if LANG == 'en': tap('EN', wait=5, begins=False); time.sleep(3)
 open_page(); time.sleep(35)
 shot('00-first')
-if tap('com.android.chrome:id/negative_button', 'Never allow', "Don't allow", 'Jangan benarkan', 'Block', 'Sekat', wait=8): time.sleep(3)
+if tap('com.android.chrome:id/negative_button', 'Never allow', "Don't allow", 'Jangan sekali-kali benarkan', 'Jangan benarkan', 'Block', 'Sekat', wait=8): time.sleep(3)
 shot('00-answered')
 tap('Is this place halal-certified?', 'Tempat ini ada sijil halal?', wait=15); time.sleep(5)
 shot('00-sheet')

@@ -13,7 +13,8 @@ final class LocationTests: XCTestCase {
         "privacy": ["Privacy & Security", "Privasi & Keselamatan"],
         "services": ["Location Services", "Perkhidmatan Lokasi"],
         "websites": ["Safari Websites", "Tapak Web Safari"],
-        "using": ["While Using the App", "Semasa Menggunakan App"],
+        "using": ["While Using the App", "LOCATION_SERVICES_AUTH_WHEN_IN_USE", "Semasa Guna App", "Semasa Menggunakan App"],
+        "never": ["Never", "LOCATION_SERVICES_AUTH_NEVER", "Jangan"],
     ]
 
     /// Into the middle of the screen, scrolling until it can be pressed.
@@ -43,7 +44,7 @@ final class LocationTests: XCTestCase {
         if safari.state != .runningForeground { safari.activate() }
         sleep(20)
         if ProcessInfo.processInfo.environment["PAGE_LANG"] == "en", let en = t.find(safari, ["EN"], wait: 5) { en.tap(); sleep(4) }
-        guard let map = t.find(safari, words["map"]!, wait: 15) else { t.shot("fail-map", safari); return XCTFail("no way to the map") }
+        guard let map = t.find(safari, words["map"]!, wait: 90) else { t.shot("fail-map", safari); return XCTFail("no way to the map") }
         map.tap(); sleep(10)
         t.shot("00-first", safari)
         _ = answer("no")
@@ -54,6 +55,13 @@ final class LocationTests: XCTestCase {
         _ = answer("no")
         t.shot("00-sheet", safari)
 
+        // Start from "Never", whatever the simulator remembered.
+        settings.terminate(); settings.launch(); sleep(5)
+        for key in ["privacy", "services", "websites", "never"] {
+            guard let row = reach(settings, key) else { t.shot("fail-first-\(key)", settings); return XCTFail("no \(key)") }
+            row.tap(); sleep(2)
+        }
+        safari.activate(); sleep(3)
         settings.terminate(); settings.launch(); sleep(5)
         for (key, name) in [("privacy", "01-settings"), ("services", "02-privacy"), ("websites", "03-services"), ("using", "04-websites")] {
             guard let row = reach(settings, key) else { t.shot("fail-\(key)", settings); return XCTFail("no \(key)") }
