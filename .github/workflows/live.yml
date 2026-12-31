@@ -6,12 +6,12 @@ jobs:
   ios:
     if: contains(github.event.head_commit.message, 'live')
     runs-on: xcode-27
-    timeout-minutes: 110
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
       - run: |
           mkdir -p /tmp/shots
-          (while sleep 180; do { date; uptime; ps -Aro pcpu,etime,comm | head -12; } >> /tmp/shots/load.txt; bash save.sh live-ios27-en; done) > /dev/null 2>&1 &
-          bash ios/run.sh en 27 LocationTests 2>&1 | tee /tmp/shots/log.txt; kill %1
+          (while sleep 180; do { date; uptime; ps -Aro pcpu,etime,comm | head -12 | sed 's#/Library.*/##'; } >> /tmp/shots/load.txt; bash save.sh live-ios27-en; done) > /dev/null 2>&1 &
+          bash ios/run.sh en 27-2 LocationTests 2>&1 | tee /tmp/shots/log.txt; kill %1
       - if: always()
         run: bash save.sh last-ios27-en
