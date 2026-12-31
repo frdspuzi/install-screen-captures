@@ -1,0 +1,113 @@
+Attributes: Application, 0x1143446b0, pid: 26751, label: 'Safari'
+Element subtree:
+ →Application, 0x1143446b0, pid: 26751, label: 'Safari'
+    Window (Main), 0x11432e830, {{0.0, 0.0}, {393.0, 852.0}}
+      Other, 0x114329ad0, {{0.0, 0.0}, {393.0, 852.0}}
+        Other, 0x11432ab50, {{0.0, 0.0}, {393.0, 852.0}}
+          Other, 0x114343ea0, {{0.0, 0.0}, {393.0, 852.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=37D62E17-DAAE-4AA4-B720-818213AD108A&UsingLoweredBar=true&IsSecure=true'
+            Other, 0x114338fc0, {{0.0, 0.0}, {393.0, 852.0}}
+              Other, 0x114336b60, {{0.0, 0.0}, {393.0, 852.0}}
+                Other, 0x114336740, {{0.0, 0.0}, {393.0, 59.0}}
+                  Other, 0x11432a310, {{0.0, 0.0}, {393.0, 59.0}}
+                    Other, 0x1143379e0, {{0.0, 0.0}, {393.0, 59.0}}
+                Other, 0x11433cf50, {{0.0, 0.0}, {393.0, 59.0}}
+                ScrollView, 0x114623310, {{0.0, 0.0}, {393.0, 852.0}}
+                  Other, 0x11464e3c0, {{0.0, 0.0}, {393.0, 852.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=3A2B3918-95A5-42CA-8024-0BF9F20A7374&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=26759'
+                    WebView, 0x11464dfa0, {{0.0, 0.0}, {393.0, 852.0}}, identifier: 'WebView'
+                      WebView, 0x11464fd20, {{0.0, 0.0}, {393.0, 852.0}}
+                        WebView, 0x11464fe40, {{0.0, 0.0}, {393.0, 852.0}}
+                        Other, 0x11464ff60, {{360.0, 59.0}, {30.0, 659.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                          Other, 0x114650080, {{387.0, 62.0}, {3.0, 653.0}}
+                        Other, 0x1146501a0, {{0.0, 685.0}, {393.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                          Other, 0x1146502c0, {{3.0, 712.0}, {387.0, 3.0}}
+                        Other, 0x1146503e0, {{360.0, 59.0}, {30.0, 659.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                          Other, 0x114650500, {{387.0, 62.0}, {3.0, 653.0}}
+                        Other, 0x114650620, {{0.0, 685.0}, {393.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                          Other, 0x114650740, {{3.0, 712.0}, {387.0, 3.0}}
+                  Other, 0x114650860, {{49.3, 819.0}, {294.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x114650980, {{333.7, 846.0}, {7.0, 3.0}}
+                  Other, 0x114650aa0, {{49.3, 819.0}, {294.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x114650bc0, {{333.7, 846.0}, {7.0, 3.0}}
+            Other, 0x114650ce0, {{0.0, 0.0}, {393.0, 852.0}}, identifier: 'CapsuleViewController'
+              Other, 0x114650e00, {{0.0, 0.0}, {393.0, 852.0}}
+                Other, 0x114650f20, {{0.0, 0.0}, {393.0, 852.0}}
+                  Image, 0x114651040, {{-375.0, 667.0}, {453.0, 163.0}}
+                  Image, 0x114651160, {{-30.0, 667.0}, {453.0, 163.0}}
+                  Other, 0x114651280, {{0.0, 718.0}, {393.0, 134.0}}
+                    Other, 0x1146513a0, {{0.0, 718.0}, {393.0, 134.0}}
+                    Other, 0x1146514c0, {{0.0, 718.0}, {393.0, 134.0}}
+                      Other, 0x1146515e0, {{0.0, 718.0}, {393.0, 0.3}}
+                  Other, 0x114651700, {{28.0, 726.0}, {337.0, 45.0}}
+                    Other, 0x114651820, {{28.0, 726.0}, {337.0, 45.0}}
+                      Other, 0x114651940, {{28.0, 726.0}, {337.0, 45.0}}
+                      Other, 0x114651a60, {{28.0, 726.0}, {337.0, 45.0}}
+                      Other, 0x114651b80, {{28.0, 726.0}, {337.0, 45.0}}
+                    Other, 0x114651ca0, {{28.0, 726.0}, {337.0, 45.0}}
+                      Other, 0x114651dc0, {{28.0, 726.0}, {337.0, 45.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                        Button, 0x114651ee0, {{28.0, 726.0}, {50.3, 45.0}}, identifier: 'PageFormatMenuButton', label: 'Page Menu'
+                          StaticText, 0x114652000, {{28.0, 726.0}, {0.0, 0.0}}
+                        TextField, 0x114652120, {{121.0, 738.3}, {151.0, 20.3}}, identifier: 'TabBarItemTitle', label: 'Address', value: ‎carimakanhalal.com
+                        Button, 0x11433c710, {{334.3, 738.3}, {17.3, 20.3}}, identifier: 'ReloadButton', label: 'refresh'
+                  Toolbar, 0x114652240, {{0.0, 774.0}, {393.0, 44.0}}, identifier: 'BottomBrowserToolbar', label: 'Toolbar'
+                    Other, 0x114338560, {{0.0, 774.0}, {393.0, 44.0}}
+                      Other, 0x1143375c0, {{0.0, 774.0}, {393.0, 44.0}}
+                        Button, 0x1143449f0, {{0.0, 774.0}, {60.0, 44.0}}, identifier: 'BackButton', label: 'Back'
+                        Button, 0x114344b10, {{83.3, 774.0}, {60.0, 44.0}}, identifier: 'ForwardButton', label: 'Forward', Disabled
+                        Button, 0x114344c30, {{166.7, 774.0}, {60.0, 44.0}}, identifier: 'ShareButton', label: 'Share'
+                        Button, 0x114652360, {{249.3, 774.0}, {61.0, 44.0}}, identifier: 'SidebarButton', label: 'Show Bookmarks'
+                        Button, 0x114652480, {{333.0, 774.0}, {60.0, 44.0}}, identifier: 'TabOverviewButton', label: 'Tabs'
+                Other, 0x1146525a0, {{0.0, 726.0}, {393.0, 126.0}}
+      Other, 0x114344d50, {{0.0, 0.0}, {393.0, 852.0}}
+        Other, 0x114344e70, {{0.0, 0.0}, {393.0, 852.0}}
+        Other, 0x114344f90, {{0.0, 0.0}, {393.0, 852.0}}
+        Alert, 0x1143450b0, {{61.7, 341.3}, {270.0, 194.3}}, label: '“carimakanhalal.com” Would Like to Use Your Location'
+          Other, 0x114783020, {{61.7, 341.3}, {270.0, 194.3}}
+            Other, 0x114781d20, {{61.7, 341.3}, {270.0, 194.3}}
+              Other, 0x104d82e70, {{61.7, 341.3}, {270.0, 194.3}}
+                Other, 0x11477f920, {{61.7, 341.3}, {270.0, 194.3}}
+                  Other, 0x1147814e0, {{61.7, 341.3}, {270.0, 194.3}}
+                  Other, 0x114781900, {{61.7, 341.3}, {270.0, 194.3}}
+              Other, 0x1143451d0, {{61.7, 341.3}, {270.0, 194.3}}
+                ScrollView, 0x1143452f0, {{61.7, 341.3}, {270.0, 150.0}}
+                  Other, 0x114345410, {{61.7, 341.3}, {270.0, 150.0}}
+                    StaticText, 0x114345530, {{77.7, 361.0}, {238.0, 42.3}}, label: '“carimakanhalal.com” Would Like to Use Your Location'
+                    StaticText, 0x114345650, {{77.7, 407.0}, {238.0, 63.7}}, label: 'Safari currently has access to your precise location. Would you like to allow “carimakanhalal.com” to also have access to your location?'
+                  Other, 0x1143458a0, {{298.7, 341.3}, {30.0, 150.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                    Other, 0x1143459c0, {{325.7, 302.3}, {3.0, 36.0}}
+                  Other, 0x114345ae0, {{61.7, 458.3}, {270.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x114345c00, {{22.7, 485.3}, {36.0, 3.0}}
+                  Other, 0x114345d20, {{298.7, 341.3}, {30.0, 150.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                    Other, 0x114345e40, {{325.7, 302.3}, {3.0, 36.0}}
+                  Other, 0x114345f60, {{61.7, 458.3}, {270.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x114346080, {{22.7, 485.3}, {36.0, 3.0}}
+                Other, 0x1143461a0, {{61.7, 491.3}, {270.0, 0.3}}
+                  Other, 0x1143462c0, {{61.7, 491.3}, {270.0, 0.3}}
+                    Other, 0x1143463e0, {{61.7, 491.3}, {270.0, 0.3}}
+                ScrollView, 0x1147810c0, {{61.7, 491.7}, {270.0, 44.0}}
+                  Other, 0x1147693c0, {{61.7, 491.7}, {270.0, 44.0}}
+                    Other, 0x11477fbf0, {{61.7, 491.7}, {270.0, 44.0}}
+                      Other, 0x11477fd10, {{61.7, 491.7}, {135.0, 44.0}}
+                        Button, 0x11477fe30, {{61.7, 491.7}, {135.0, 44.0}}, label: 'Don’t Allow'
+                      Other, 0x11477ff50, {{196.7, 491.7}, {0.3, 44.0}}
+                        Other, 0x114780070, {{196.7, 491.7}, {0.3, 44.0}}
+                          Other, 0x114780190, {{196.7, 491.7}, {0.3, 44.0}}
+                      Other, 0x1147802b0, {{197.0, 491.7}, {134.7, 44.0}}
+                        Button, 0x1147803d0, {{197.0, 491.7}, {134.7, 44.0}}, label: 'Allow'
+                  Other, 0x1147804f0, {{298.7, 491.7}, {30.0, 44.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                    Other, 0x114781f80, {{325.7, 581.7}, {3.0, 7.0}}
+                  Other, 0x1147820a0, {{61.7, 510.7}, {270.0, 22.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x1147821c0, {{151.7, 529.7}, {7.0, 3.0}}
+                  Other, 0x1147822e0, {{298.7, 491.7}, {30.0, 44.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                    Other, 0x114782400, {{325.7, 581.7}, {3.0, 7.0}}
+                  Other, 0x114782520, {{61.7, 510.7}, {270.0, 22.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x114783380, {{151.7, 529.7}, {7.0, 3.0}}
+    Window, 0x1147834a0, {{0.0, 0.0}, {393.0, 852.0}}
+      Other, 0x1147835c0, {{0.0, 0.0}, {393.0, 852.0}}
+        Other, 0x1147836e0, {{0.0, 0.0}, {393.0, 852.0}}
+Path to element:
+ →Application, 0x1143446b0, pid: 26751, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x114614310, pid: 26751, label: 'Safari'
+  }

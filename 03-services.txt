@@ -1,0 +1,83 @@
+Attributes: Application, 0x104fc1e50, pid: 32169, label: 'Settings'
+Element subtree:
+ →Application, 0x104fc1e50, pid: 32169, label: 'Settings'
+    Window (Main), 0x104fbadf0, {{0.0, 0.0}, {393.0, 852.0}}
+      Other, 0x104fd3350, {{0.0, 0.0}, {393.0, 852.0}}
+        Other, 0x104fd3770, {{0.0, 0.0}, {393.0, 852.0}}
+          Other, 0x104fbe2d0, {{0.0, 0.0}, {393.0, 852.0}}
+            Other, 0x104fbd850, {{0.0, 0.0}, {393.0, 852.0}}
+              Other, 0x104fcc360, {{0.0, 0.0}, {393.0, 852.0}}
+                Other, 0x104fcbd20, {{0.0, 0.0}, {393.0, 852.0}}
+                  Other, 0x104fcb4c0, {{0.0, 0.0}, {393.0, 852.0}}
+                    NavigationBar, 0x104fd8f40, {{0.0, 53.7}, {393.0, 44.0}}, identifier: 'Location Services'
+                      Button, 0x104fd9060, {{0.0, 53.7}, {68.0, 44.0}}, label: 'Back'
+                      StaticText, 0x104fd9180, {{126.0, 65.3}, {141.0, 20.3}}, label: 'Location Services'
+                    Other, 0x104fd92a0, {{0.0, 0.0}, {393.0, 852.0}}
+                      Other, 0x104fd93c0, {{0.0, 0.0}, {393.0, 852.0}}
+                        Other, 0x104fd94e0, {{0.0, 0.0}, {393.0, 852.0}}
+                          Other, 0x104fd9600, {{0.0, 0.0}, {393.0, 852.0}}
+                            Other, 0x104fd9720, {{0.0, 0.0}, {393.0, 852.0}}
+                              Table, 0x104fd9840, {{0.0, 0.0}, {393.0, 852.0}}
+                                Other, 0x104fd9960, {{0.0, 97.7}, {393.0, 17.7}}
+                                Cell, 0x104fd9a80, {{16.0, 115.3}, {361.0, 44.0}}, label: 'Location Services', value: 1
+                                  StaticText, 0x104fd9ba0, {{36.0, 127.3}, {134.7, 20.3}}, identifier: 'Location Services', label: 'Location Services'
+                                  Switch, 0x104fd9cc0, {{306.0, 122.0}, {51.0, 31.0}}, label: 'Location Services', value: 1
+                                Cell, 0x104fd9de0, {{16.0, 159.3}, {361.0, 44.0}}, label: 'Location Alerts'
+                                  Other, 0x104fd9f00, {{16.0, 203.0}, {361.0, 0.3}}
+                                  StaticText, 0x104fda020, {{36.0, 171.3}, {114.0, 20.3}}, identifier: 'LOCATION_SERVICES_MASTER', label: 'Location Alerts'
+                                  Button, 0x104fda140, {{346.7, 174.3}, {10.3, 14.0}}, label: 'chevron', Disabled
+                                Other, 0x104fda260, {{0.0, 203.3}, {393.0, 80.0}}
+                                  TextView, 0x104fda380, {{36.0, 211.3}, {321.0, 64.0}}, value: Location Services ...
+                                    TextView, 0x104fda610, {{36.0, 211.3}, {320.0, 64.0}}, label: 'Location Services uses GPS, Bluetooth, and crowd-sourced Wi-Fi hotspot and mobile phone mast locations to determine your location. About Location Services & Privacy…'
+                                      Link, 0x104fda8a0, {{36.0, 243.3}, {320.0, 32.0}}, label: 'About Location Services & Privacy…'
+                                    Other, 0x104fda9c0, {{36.0, 242.3}, {321.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                      Other, 0x104fdaae0, {{-3.0, 269.3}, {36.0, 3.0}}
+                                Other, 0x104fdac00, {{0.0, 283.3}, {393.0, 17.7}}
+                                Cell, 0x104fdad20, {{16.0, 301.0}, {361.0, 44.0}}, label: 'App Clips', value: 0
+                                  Image, 0x104fdae40, {{36.0, 308.3}, {29.0, 29.0}}
+                                  StaticText, 0x104fdaf60, {{80.0, 313.0}, {73.3, 20.3}}, identifier: 'APP_CLIPS', label: 'App Clips'
+                                  Other, 0x104fdb080, {{80.0, 344.7}, {297.0, 0.3}}
+                                  StaticText, 0x104fdb1a0, {{328.3, 313.0}, {10.3, 20.3}}, label: '0'
+                                  Button, 0x104fdb2c0, {{346.7, 316.0}, {10.3, 14.0}}, label: 'chevron', Disabled
+                                Cell, 0x104fdb3e0, {{16.0, 345.0}, {361.0, 44.0}}, label: 'Safari Websites', value: Never
+                                  Image, 0x104fdb500, {{36.0, 352.3}, {29.0, 29.0}}
+                                  StaticText, 0x104fdb620, {{80.0, 357.0}, {118.3, 20.3}}, identifier: 'com.apple.mobilesafari', label: 'Safari Websites'
+                                  Other, 0x104fdb740, {{80.0, 388.7}, {297.0, 0.3}}
+                                  StaticText, 0x104fdb860, {{293.3, 357.0}, {45.3, 20.3}}, label: 'Never'
+                                  Button, 0x104fdb980, {{346.7, 360.0}, {10.3, 14.0}}, label: 'chevron', Disabled
+                                Cell, 0x104fdbaa0, {{16.0, 389.0}, {361.0, 44.0}}, label: 'Share My Location', value: When Shared
+                                  Image, 0x104fdbbc0, {{36.0, 396.3}, {29.0, 29.0}}
+                                  StaticText, 0x104fdbce0, {{80.0, 401.0}, {141.0, 20.3}}, identifier: '/System/Library/PrivateFrameworks/FMF.framework', label: 'Share My Location'
+                                  Other, 0x104fdbe00, {{80.0, 432.7}, {297.0, 0.3}}
+                                  StaticText, 0x104fdbf20, {{235.7, 401.0}, {103.0, 20.3}}, label: 'When Shared'
+                                  Button, 0x104fdc040, {{346.7, 404.0}, {10.3, 14.0}}, label: 'chevron', Disabled
+                                Cell, 0x104fdc160, {{16.0, 433.0}, {361.0, 44.0}}, label: 'Siri', value: When Shared
+                                  Image, 0x104fdc280, {{36.0, 440.3}, {29.0, 29.0}}
+                                  StaticText, 0x104fdc3a0, {{80.0, 445.0}, {24.0, 20.3}}, identifier: '/Library/Developer/CoreSimulator/Volumes/iOS_22F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 18.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/AssistantServices.framework', label: 'Siri'
+                                  Other, 0x104fdc4c0, {{80.0, 476.7}, {297.0, 0.3}}
+                                  StaticText, 0x104fdc5e0, {{235.7, 445.0}, {103.0, 20.3}}, label: 'When Shared'
+                                  Button, 0x104fdc700, {{346.7, 448.0}, {10.3, 14.0}}, label: 'chevron', Disabled
+                                Cell, 0x104fdc820, {{16.0, 477.0}, {361.0, 44.0}}, label: 'System Services, Requested your location within the last 24 hours'
+                                  Other, 0x104fdc940, {{16.0, 520.7}, {361.0, 0.3}}
+                                  Image, 0x104fdca60, {{36.0, 484.3}, {29.0, 29.0}}
+                                  StaticText, 0x104fdcb80, {{80.0, 489.0}, {126.3, 20.3}}, identifier: 'SYSTEM_SERVICES', label: 'System Services'
+                                  Image, 0x1068ee160, {{312.7, 489.7}, {20.0, 18.7}}, identifier: 'location.fill', label: 'location services'
+                                  Button, 0x1068eb400, {{346.7, 492.0}, {10.3, 14.0}}, label: 'chevron', Disabled
+                                Other, 0x1068e31a0, {{0.0, 521.0}, {393.0, 154.8}}, identifier: 'System services that have requested access to your location will appear here.'
+                                  StaticText, 0x1068c6000, {{32.0, 533.0}, {318.6, 31.5}}, label: 'System services that have requested access to your location will appear here.'
+                                  StaticText, 0x1068cc670, {{58.0, 580.7}, {303.6, 31.5}}, label: 'A purple arrow indicates that an item has recently used your location.'
+                                  StaticText, 0x1068ccba0, {{58.0, 620.3}, {302.4, 31.5}}, label: 'A grey arrow indicates that an item has used your location in the last 24 hours.'
+                                Other, 0x1068ce320, {{360.0, 97.7}, {30.0, 705.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                                  Other, 0x1068d0ad0, {{387.0, 222.7}, {3.0, 577.0}}
+                                Other, 0x1068cd6c0, {{49.3, 819.0}, {294.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                                  Other, 0x1068c4320, {{52.3, 846.0}, {288.3, 3.0}}
+                                StaticText, 0x1068c7ce0, {{58.0, 580.7}, {303.6, 31.5}}, label: 'A purple arrow indicates that an item has recently used your location.'
+                                StaticText, 0x1068c36c0, {{58.0, 620.3}, {302.4, 31.5}}, label: 'A grey arrow indicates that an item has used your location in the last 24 hours.'
+                                StaticText, 0x1068f7a10, {{32.0, 533.0}, {318.6, 31.5}}, label: 'System services that have requested access to your location will appear here.'
+Path to element:
+ →Application, 0x104fc1e50, pid: 32169, label: 'Settings'
+Query chain:
+ →Find: Application 'com.apple.Preferences'
+  Output: {
+    Application, 0x104dffa30, pid: 32169, label: 'Settings'
+  }

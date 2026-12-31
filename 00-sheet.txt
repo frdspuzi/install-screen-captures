@@ -1,0 +1,104 @@
+Attributes: Application, 0x104f6a8e0, pid: 26751, label: 'Safari'
+Element subtree:
+ →Application, 0x104f6a8e0, pid: 26751, label: 'Safari'
+    Window (Main), 0x104f6ab70, {{0.0, 0.0}, {393.0, 852.0}}
+      Other, 0x104f4a940, {{0.0, 0.0}, {393.0, 852.0}}
+        Other, 0x104f4c960, {{0.0, 0.0}, {393.0, 852.0}}
+          Other, 0x104f8d2b0, {{0.0, 0.0}, {393.0, 852.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=37D62E17-DAAE-4AA4-B720-818213AD108A&UsingLoweredBar=true&IsSecure=true'
+            Other, 0x104f5f360, {{0.0, 0.0}, {393.0, 852.0}}
+              Other, 0x104f57320, {{0.0, 0.0}, {393.0, 852.0}}
+                Other, 0x104f56f00, {{0.0, 0.0}, {393.0, 59.0}}
+                  Other, 0x104f57740, {{0.0, 0.0}, {393.0, 59.0}}
+                    Other, 0x104f53b80, {{0.0, 0.0}, {393.0, 59.0}}
+                Other, 0x104f551a0, {{0.0, 0.0}, {393.0, 59.0}}
+                ScrollView, 0x104f55af0, {{0.0, 0.0}, {393.0, 852.0}}
+                  Other, 0x104d674c0, {{0.0, 0.0}, {393.0, 852.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=3A2B3918-95A5-42CA-8024-0BF9F20A7374&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=26759'
+                    WebView, 0x104d68600, {{0.0, 0.0}, {393.0, 852.0}}, identifier: 'WebView'
+                      WebView, 0x104d68290, {{0.0, 0.0}, {393.0, 852.0}}
+                        WebView, 0x104f56750, {{0.0, 0.0}, {393.0, 852.0}}
+                          Other, 0x104f556d0, {{0.0, 0.0}, {393.0, 852.0}}
+                            Other, 0x104f57b60, {{0.0, 0.0}, {393.0, 852.0}}
+                              Other, 0x104f56330, {{0.0, 59.0}, {393.0, 852.0}}
+                                Other, 0x104f55f10, {{0.0, 59.0}, {393.0, 659.0}}, label: 'Peta restoran halal JAKIM | CariMakanHalal'
+                                  Other, 0x106870400, {{0.0, 59.0}, {393.0, 659.0}}
+                                    Other, 0x106883cc0, {{0.0, 59.0}, {393.0, 659.0}}
+                                      Other, 0x1068117d0, {{0.0, 0.0}, {0.0, 0.0}}
+                                        Other, 0x1068717a0, {{0.0, 0.0}, {0.0, 0.0}}
+                                          Other, 0x106871fe0, {{0.0, 387.0}, {2.0, 2.0}}
+                                  Other, 0x106868380, {{0.0, 199.0}, {393.0, 519.0}}, label: 'Location blocked, web dialogue', Focused
+                                    Other, 0x106870cc0, {{24.0, 234.0}, {247.0, 29.0}}, label: 'Location blocked', value: 2, Focused
+                                      StaticText, 0x106870880, {{24.0, 236.0}, {144.0, 24.0}}, label: 'Location blocked', value: Location blocked, Focused
+                                    Other, 0x10687d500, {{24.0, 270.0}, {247.0, 61.0}}, Focused
+                                      StaticText, 0x10687d0e0, {{24.0, 271.0}, {227.0, 59.0}}, label: 'Your phone blocks location for this site, so it won't ask again. The map still works without location.', value: Your phone blocks ..., Focused
+                                    Button, 0x1068614c0, {{286.0, 342.0}, {84.0, 33.0}}, label: 'Pause', Focused
+                                    Other, 0x1068573e0, {{24.0, 382.0}, {345.0, 1278.0}}, Focused
+                                      Other, 0x10687ccc0, {{24.0, 382.0}, {345.0, 243.0}}, Focused
+                                        StaticText, 0x1068a25c0, {{35.0, 388.0}, {6.0, 16.0}}, label: '1', value: 1, Focused
+                                        StaticText, 0x10686f040, {{64.0, 387.0}, {179.0, 39.0}}, label: 'Open the Settings app, then tap Privacy & Security.', value: Open the Settings ..., Focused
+                                      Other, 0x10686f160, {{24.0, 640.0}, {345.0, 244.0}}, Focused
+                                        StaticText, 0x10686f280, {{34.0, 646.0}, {8.0, 16.0}}, label: '2', value: 2, Focused
+                                        StaticText, 0x104f5ed40, {{64.0, 645.0}, {146.0, 19.0}}, label: 'Tap Location Services.', value: Tap Location Servi..., Focused
+                                      Other, 0x104f6c870, {{24.0, 899.0}, {345.0, 244.0}}, Focused
+                                        StaticText, 0x104f76130, {{34.0, 905.0}, {8.0, 16.0}}, label: '3', value: 3, Focused
+                                        StaticText, 0x104f76250, {{64.0, 904.0}, {151.0, 59.0}}, label: 'Make sure Location Services is on, then tap Safari Websites.', value: Make sure Location..., Focused
+                                      Other, 0x10686f3a0, {{24.0, 1158.0}, {345.0, 243.0}}, Focused
+                                        StaticText, 0x10686f4c0, {{33.0, 1164.0}, {10.0, 16.0}}, label: '4', value: 4, Focused
+                                        StaticText, 0x10686f5e0, {{64.0, 1163.0}, {155.0, 39.0}}, label: 'Choose While Using the App.', value: Choose While Using..., Focused
+                                      Other, 0x10686f700, {{24.0, 1416.0}, {345.0, 244.0}}, Focused
+                                        StaticText, 0x10686f820, {{34.0, 1422.0}, {8.0, 16.0}}, label: '5', value: 5, Focused
+                                        StaticText, 0x10686f940, {{64.0, 1421.0}, {164.0, 39.0}}, label: 'Go back to Safari and tap Try Again.', value: Go back to Safari ..., Focused
+                                    Other, 0x10686fa60, {{24.0, 1675.0}, {345.0, 41.0}}, Focused
+                                      StaticText, 0x10686fb80, {{24.0, 1676.0}, {313.0, 39.0}}, label: 'Still not asking? Open Settings > Apps > Safari > Location, and choose Ask or Allow.', value: Still not asking? ..., Focused
+                                    Button, 0x10686fca0, {{24.0, 1731.0}, {345.0, 41.0}}, label: 'Try Again', Focused
+                                    Button, 0x10686fdc0, {{0.0, 199.0}, {393.0, 10.0}}, label: 'Close', Focused
+                        Other, 0x10686fee0, {{360.0, 59.0}, {30.0, 659.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                          Other, 0x106870000, {{387.0, 708.0}, {3.0, 7.0}}
+                        Other, 0x10686d140, {{0.0, 685.0}, {393.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                          Other, 0x10686d260, {{383.0, 712.0}, {7.0, 3.0}}
+                        Other, 0x10686d380, {{360.0, 59.0}, {30.0, 659.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                          Other, 0x106872cc0, {{387.0, 708.0}, {3.0, 7.0}}
+                        Other, 0x106872de0, {{0.0, 685.0}, {393.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                          Other, 0x104d62680, {{383.0, 712.0}, {7.0, 3.0}}
+                  Other, 0x106872f00, {{49.3, 819.0}, {294.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x106873020, {{333.7, 846.0}, {7.0, 3.0}}
+                  Other, 0x106873140, {{49.3, 819.0}, {294.3, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Other, 0x104f76370, {{333.7, 846.0}, {7.0, 3.0}}
+            Other, 0x104f76490, {{0.0, 0.0}, {393.0, 852.0}}, identifier: 'CapsuleViewController'
+              Other, 0x104f765b0, {{0.0, 0.0}, {393.0, 852.0}}
+                Other, 0x104f766d0, {{0.0, 0.0}, {393.0, 852.0}}
+                  Image, 0x104f767f0, {{-375.0, 667.0}, {453.0, 163.0}}
+                  Image, 0x104f76910, {{-30.0, 667.0}, {453.0, 163.0}}
+                  Other, 0x104f76a30, {{0.0, 718.0}, {393.0, 134.0}}
+                    Other, 0x104f76b50, {{0.0, 718.0}, {393.0, 134.0}}
+                    Other, 0x104f76c70, {{0.0, 718.0}, {393.0, 134.0}}
+                      Other, 0x104f76d90, {{0.0, 718.0}, {393.0, 0.3}}
+                  Other, 0x104f76eb0, {{28.0, 726.0}, {337.0, 45.0}}
+                    Other, 0x104f76fd0, {{28.0, 726.0}, {337.0, 45.0}}
+                      Other, 0x104f770f0, {{28.0, 726.0}, {337.0, 45.0}}
+                      Other, 0x104f77210, {{28.0, 726.0}, {337.0, 45.0}}
+                      Other, 0x104f77330, {{28.0, 726.0}, {337.0, 45.0}}
+                    Other, 0x104f77450, {{28.0, 726.0}, {337.0, 45.0}}
+                      Other, 0x104f77570, {{28.0, 726.0}, {337.0, 45.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                        Button, 0x104d67bb0, {{28.0, 726.0}, {50.3, 45.0}}, identifier: 'PageFormatMenuButton', label: 'Page Menu'
+                          StaticText, 0x104d67810, {{28.0, 726.0}, {0.0, 0.0}}
+                        TextField, 0x104d67f10, {{121.0, 738.3}, {151.0, 20.3}}, identifier: 'TabBarItemTitle', label: 'Address', value: ‎carimakanhalal.com
+                        Button, 0x104d68ce0, {{334.3, 738.3}, {17.3, 20.3}}, identifier: 'ReloadButton', label: 'refresh'
+                  Toolbar, 0x104f77690, {{0.0, 774.0}, {393.0, 44.0}}, identifier: 'BottomBrowserToolbar', label: 'Toolbar'
+                    Other, 0x104f777b0, {{0.0, 774.0}, {393.0, 44.0}}
+                      Other, 0x104f778d0, {{0.0, 774.0}, {393.0, 44.0}}
+                        Button, 0x104f779f0, {{0.0, 774.0}, {60.0, 44.0}}, identifier: 'BackButton', label: 'Back'
+                        Button, 0x104f77b10, {{83.3, 774.0}, {60.0, 44.0}}, identifier: 'ForwardButton', label: 'Forward', Disabled
+                        Button, 0x104f77c30, {{166.7, 774.0}, {60.0, 44.0}}, identifier: 'ShareButton', label: 'Share'
+                        Button, 0x104f77d50, {{249.3, 774.0}, {61.0, 44.0}}, identifier: 'SidebarButton', label: 'Show Bookmarks'
+                        Button, 0x104f77e70, {{333.0, 774.0}, {60.0, 44.0}}, identifier: 'TabOverviewButton', label: 'Tabs'
+                Other, 0x104f77f90, {{0.0, 726.0}, {393.0, 126.0}}
+    Window, 0x104f780b0, {{0.0, 0.0}, {393.0, 852.0}}
+      Other, 0x104f781d0, {{0.0, 0.0}, {393.0, 852.0}}
+        Other, 0x104f782f0, {{0.0, 0.0}, {393.0, 852.0}}
+Path to element:
+ →Application, 0x104f6a8e0, pid: 26751, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x104d64bb0, pid: 26751, label: 'Safari'
+  }
