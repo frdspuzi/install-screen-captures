@@ -63,7 +63,7 @@ sh('cmd uimode night no; settings put global window_animation_scale 1')
 sh('settings put global sysui_demo_allowed 1')
 for c in ('enter', 'clock -e hhmm 0941', 'battery -e level 100 -e plugged false', 'network -e wifi show -e level 4 -e fully true', 'notifications -e visible false'):
     sh(f'am broadcast -a com.android.systemui.demo -e command {c}')
-sh("echo 'chrome --disable-fre --no-default-browser-check --no-first-run' > /data/local/tmp/chrome-command-line; am set-debug-app --persistent com.android.chrome")
+sh("echo 'chrome --disable-fre --no-default-browser-check --no-first-run --disable-features=Translate,TranslateUI' > /data/local/tmp/chrome-command-line; am set-debug-app --persistent com.android.chrome")
 open(f'{OUT}/versions.txt', 'w').write(sh('dumpsys package com.android.chrome | grep versionName; getprop ro.build.version.release; getprop persist.sys.locale; wm size; wm density'))
 
 LOC = ('Location', 'Lokasi')
@@ -77,60 +77,66 @@ def scroll_to(*words, turns=6):
         sh('input swipe 500 1500 500 800 400'); time.sleep(1)
 
 
-def open_page():
-    sh('am start -a android.intent.action.VIEW -d https://carimakanhalal.com/discover com.android.chrome')
+def open_page(path='discover', wait=35):
+    """In the same tab each time, so Chrome has nothing to say about many tabs."""
+    sh(f'am start -a android.intent.action.VIEW -d https://carimakanhalal.com/{path} --es com.android.browser.application_id com.android.chrome com.android.chrome')
+    time.sleep(wait)
+
+
+VERIFY = ('Is this place halal-certified?', 'Tempat ini ada sijil halal?')
+RETRY = ('Cuba Lagi', 'Try Again')
+
+
+def to_retry():
+    tap(*VERIFY, wait=20); time.sleep(6)
+    for _ in range(9):
+        if any(w in screen() for w in RETRY): return
+        sh('input swipe 500 1900 500 1200 400'); time.sleep(1)
 
 
 for p in ('FINE', 'COARSE'): sh(f'pm grant com.android.chrome android.permission.ACCESS_{p}_LOCATION')
 adb('emu', 'geo', 'fix', '101.7116', '3.1579')
-sh('am start -a android.intent.action.VIEW -d https://carimakanhalal.com/ com.android.chrome'); time.sleep(30)
+open_page('')
 if tap('com.android.chrome:id/negative_button', 'No thanks', 'Tidak', wait=8): time.sleep(2)
 if LANG == 'en': tap('EN', wait=5, begins=False); time.sleep(3)
-open_page(); time.sleep(35)
+open_page()
+tap('Never allow', 'Jangan sekali-kali benarkan', wait=15); time.sleep(3)
 shot('00-first')
-if tap('com.android.chrome:id/negative_button', 'Never allow', "Don't allow", 'Jangan sekali-kali benarkan', 'Jangan benarkan', 'Block', 'Sekat', wait=8): time.sleep(3)
-shot('00-answered')
-tap('Is this place halal-certified?', 'Tempat ini ada sijil halal?', wait=15); time.sleep(5)
-shot('00-sheet')
-sh('input keyevent BACK'); time.sleep(3)
+if any(w in screen() for w in ('Data dan Sumber', 'Data and Sources')):
+    sh('input tap 540 850'); time.sleep(3)  # beside the sheet: closes it
+shot('00-closed')
 
-# Chrome's own settings: how the installed app is let in again (looked at only, nothing changed).
-sh('am start -a android.intent.action.VIEW -d https://carimakanhalal.com/ com.android.chrome'); time.sleep(25)
-shot('11-page')
+# Chrome's own settings: how the installed app is let in again (looked at only, nothing changed yet).
 tap(MENU); time.sleep(2)
 scroll_to('Settings', 'Tetapan')
 shot('12-menu')
 tap('Settings', 'Tetapan', begins=False); time.sleep(3)
-scroll_to('Site settings', 'Tetapan laman', 'Tetapan tapak')
+scroll_to('Site settings', 'Tetapan tapak')
 shot('13-settings')
-tap('Site settings', 'Tetapan laman', 'Tetapan tapak'); time.sleep(3)
+tap('Site settings', 'Tetapan tapak'); time.sleep(3)
 scroll_to(*LOC)
 shot('14-site-settings')
 tap(*LOC); time.sleep(3)
-scroll_to('carimakanhalal.com', 'https://carimakanhalal.com')
 shot('15-location')
-tap('carimakanhalal.com', 'https://carimakanhalal.com'); time.sleep(3)
+tap('https://carimakanhalal.com', 'carimakanhalal.com'); time.sleep(3)
 shot('16-site')
-for _ in range(5): sh('input keyevent BACK'); time.sleep(1)
+tap('Edit', begins=False); time.sleep(3)
+shot('17-edit')
+sh('am force-stop com.android.chrome'); time.sleep(4)
 
 # In the tab: the icon left of the address.
-open_page(); time.sleep(30)
-tap('Is this place halal-certified?', 'Tempat ini ada sijil halal?', wait=15); time.sleep(5)
-sh('input keyevent BACK'); time.sleep(3)
-shot('01-page')
-tap('com.android.chrome:id/location_bar_status_icon', 'com.android.chrome:id/location_bar_status', 'com.android.chrome:id/location_bar_status_icon_view', wait=6); time.sleep(3)
-shot('02-info')
-tap('Permissions', 'Kebenaran', wait=4); time.sleep(3)
-shot('03-permissions')
-tap(*LOC, wait=4); time.sleep(3)
-shot('04-location')
-for _ in range(3):
-    if 'page_info' in screen(): sh('input keyevent BACK'); time.sleep(2)
-shot('05-back')
-tap('Is this place halal-certified?', 'Tempat ini ada sijil halal?', wait=8); time.sleep(6)
-for _ in range(6):
-    if 'Cuba Lagi' in screen() or 'Try Again' in screen(): break
-    sh('input swipe 500 1700 500 900 400'); time.sleep(1)
+open_page(wait=45)
+to_retry()
 shot('06-retry')
-tap('Cuba Lagi', 'Try Again', wait=5); time.sleep(15)
+tap(*RETRY, wait=2)  # only for its place: the page loads again, still blocked
+open_page(wait=45)
+shot('01-page')
+tap('com.android.chrome:id/location_bar_status_icon', 'com.android.chrome:id/location_bar_status', wait=8); time.sleep(3)
+shot('02-info')
+tap('Permissions', 'Kebenaran', *LOC, wait=4); time.sleep(3)
+shot('03-permissions')
+if not tap('android:id/switch_widget', 'com.android.chrome:id/switchWidget', *LOC, wait=4): print('no switch')
+time.sleep(3)
+shot('04-location')
+open_page(wait=45)
 shot('07-after')

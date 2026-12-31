@@ -44,6 +44,7 @@ final class LocationTests: XCTestCase {
         if safari.state != .runningForeground { safari.activate() }
         sleep(20)
         if ProcessInfo.processInfo.environment["PAGE_LANG"] == "en", let en = t.find(safari, ["EN"], wait: 5) { en.tap(); sleep(4) }
+        if t.find(safari, words["map"]!, wait: 45) == nil { safari.open(URL(string: "https://carimakanhalal.com/")!); sleep(20) }
         guard let map = t.find(safari, words["map"]!, wait: 90) else { t.shot("fail-map", safari); return XCTFail("no way to the map") }
         map.tap(); sleep(10)
         t.shot("00-first", safari)
