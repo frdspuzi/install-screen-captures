@@ -89,9 +89,7 @@ RETRY = ('Cuba Lagi', 'Try Again')
 
 def to_retry():
     tap(*VERIFY, wait=20); time.sleep(6)
-    for _ in range(9):
-        if any(w in screen() for w in RETRY): return
-        sh('input swipe 500 1900 500 1200 400'); time.sleep(1)
+    for _ in range(7): sh('input swipe 500 2000 500 1300 300'); time.sleep(1)  # to the end, where the button is
 
 
 for p in ('FINE', 'COARSE'): sh(f'pm grant com.android.chrome android.permission.ACCESS_{p}_LOCATION')
@@ -102,8 +100,9 @@ if LANG == 'en': tap('EN', wait=5, begins=False); time.sleep(3)
 open_page()
 tap('Never allow', 'Jangan sekali-kali benarkan', wait=15); time.sleep(3)
 shot('00-first')
-if any(w in screen() for w in ('Data dan Sumber', 'Data and Sources')):
-    sh('input tap 540 850'); time.sleep(3)  # beside the sheet: closes it
+for _ in range(4):
+    if not any(w in screen() for w in ('Data dan Sumber', 'Data and Sources')): break
+    sh('input tap 540 850'); time.sleep(4)  # beside the sheet: closes it
 shot('00-closed')
 
 # Chrome's own settings: how the installed app is let in again (looked at only, nothing changed yet).
@@ -122,6 +121,8 @@ tap('https://carimakanhalal.com', 'carimakanhalal.com'); time.sleep(3)
 shot('16-site')
 tap('Edit', begins=False); time.sleep(3)
 shot('17-edit')
+tap('Allow', 'Benarkan', begins=False); time.sleep(2)  # chosen, not confirmed
+shot('18-allowed')
 sh('am force-stop com.android.chrome'); time.sleep(4)
 
 # In the tab: the icon left of the address.
