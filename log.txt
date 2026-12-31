@@ -1,0 +1,335 @@
+++ dirname ios/run.sh
++ cd ios
++ LANG_=ms
++ MAJOR=26
++ TEST=LocationTests
++ URL=https://carimakanhalal.com/
++ mkdir -p /tmp/shots
++ xcodebuild -version
++ xcrun simctl list devices available
+++ xcrun simctl list devices available -j
+++ python3 -c '
+import json,sys
+want=['\''iPhone 17'\'','\''iPhone 16'\'','\''iPhone 18 Pro'\'','\''iPhone 17 Pro'\'']
+all=[(r,d) for r,ds in json.load(sys.stdin)['\''devices'\''].items() if '\''iOS-26-'\'' in r for d in ds]
+all=[x for x in all if x[1]['\''name'\''] in want]
+all.sort(key=lambda x:(int(x[0].split('\''-'\'')[-1]), want.index(x[1]['\''name'\''])))  # the oldest of this iOS: 26.4 does not paint
+print(all[0][1]['\''udid'\''])'
++ UDID=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ '[' ms = ms ']'
++ LOCALE=ms_MY
++ CODE=ms-MY
++ xcrun simctl boot 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ xcrun simctl bootstatus 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
+Monitoring boot status for iPhone 17 (8AE78EEB-4FA1-45F8-B224-9DD122CDDA18).
+[2026-12-31 07:05:09 +0000] Status=2, isTerminal=NO, Elapsed=01:04.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:59 seconds
+
+[2026-12-31 07:05:09 +0000] Status=2, isTerminal=NO, Elapsed=01:05.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:01:00 seconds
+
+[2026-12-31 07:05:10 +0000] Status=2, isTerminal=NO, Elapsed=01:05.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:01:01 seconds
+
+[2026-12-31 07:05:15 +0000] Status=2, isTerminal=NO, Elapsed=01:10.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.securityd.KeychainMigrator (KeychainMigrator.migrator, user-agnostic)
+		Migration Elapsed:01:03 seconds
+
+[2026-12-31 07:05:18 +0000] Status=2, isTerminal=NO, Elapsed=01:13.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.addressbook.migrator (AddressBookLegacy.migrator)
+		Migration Elapsed:01:05 seconds
+
+[2026-12-31 07:05:20 +0000] Status=2, isTerminal=NO, Elapsed=01:15.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.PreferencesMigrator (PreferencesMigrator.migrator)
+		Migration Elapsed:01:08 seconds
+
+[2026-12-31 07:05:22 +0000] Status=4, isTerminal=NO, Elapsed=01:17.
+	Waiting on System App
+
+[2026-12-31 07:05:23 +0000] Status=4, isTerminal=NO, Elapsed=01:18.
+	Waiting on System App
+
+[2026-12-31 07:05:24 +0000] Status=4, isTerminal=NO, Elapsed=01:19.
+	Waiting on System App
+
+[2026-12-31 07:05:25 +0000] Status=4, isTerminal=NO, Elapsed=01:20.
+	Waiting on System App
+
+[2026-12-31 07:05:25 +0000] Status=4, isTerminal=NO, Elapsed=01:20.
+	Waiting on System App
+
+[2026-12-31 07:05:26 +0000] Status=4, isTerminal=NO, Elapsed=01:21.
+	Waiting on System App
+
+[2026-12-31 07:05:28 +0000] Status=4, isTerminal=NO, Elapsed=01:23.
+	Waiting on System App
+
+[2026-12-31 07:05:28 +0000] Status=4, isTerminal=NO, Elapsed=01:23.
+	Waiting on System App
+
+[2026-12-31 07:05:28 +0000] Status=4, isTerminal=NO, Elapsed=01:23.
+	Waiting on System App
+
+[2026-12-31 07:05:29 +0000] Status=4, isTerminal=NO, Elapsed=01:24.
+	Waiting on System App
+
+[2026-12-31 07:05:39 +0000] Status=4294967295, isTerminal=YES, Elapsed=01:34.
+	Finished
+
++ xcrun simctl spawn 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 defaults write 'Apple Global Domain' AppleLanguages -array ms-MY
++ xcrun simctl spawn 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 defaults write 'Apple Global Domain' AppleLocale -string ms_MY
++ xcrun simctl shutdown 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ xcrun simctl boot 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ xcrun simctl bootstatus 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
+Monitoring boot status for iPhone 17 (8AE78EEB-4FA1-45F8-B224-9DD122CDDA18).
+Device already booted, nothing to do.
+
++ xcrun simctl ui 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 appearance light
++ xcrun simctl status_bar 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ which xcodegen
++ brew install xcodegen
+[32m==>[0m [1mDownloading bottle manifests[0m
+✔︎ Bottle Manifest xcodegen (2.49.1)
+[32m==>[0m [1mFetching downloads for: [32mxcodegen[39m[0m
+✔︎ Bottle xcodegen (2.49.1)
+[34m==>[0m [1mPouring xcodegen--2.49.1.arm64_tahoe.bottle.tar.gz[0m
+🍺  /opt/homebrew/Cellar/xcodegen/2.49.1: 38 files, 10MB
++ xcodegen generate
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/install-screen-captures/install-screen-captures/ios/Captures.xcodeproj
++ xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 -derivedDataPath /tmp/dd
++ tail -15
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks/Testing.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'UITests' from project 'Captures')
+    cd /Users/runner/work/install-screen-captures/install-screen-captures/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks
+
+RegisterExecutionPolicyException /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest (in target 'UITests' from project 'Captures')
+    cd /Users/runner/work/install-screen-captures/install-screen-captures/ios
+    builtin-RegisterExecutionPolicyException /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest
+
+Touch /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest (in target 'UITests' from project 'Captures')
+    cd /Users/runner/work/install-screen-captures/install-screen-captures/ios
+    /usr/bin/touch -c /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest
+
+** TEST BUILD SUCCEEDED **
+
++ xcrun simctl openurl 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 https://carimakanhalal.com/
++ sleep 15
++ for try in 1 2 3 4
++ xcrun simctl privacy 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 reset location
++ xcrun simctl location 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 set 3.1579,101.7116
++ rm -f '/tmp/shots/*.png' '/tmp/shots/0*.txt' '/tmp/shots/fail*' /tmp/shots/taps.txt
++ TEST_RUNNER_PAGE_LANG=ms
++ xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/LocationTests -destination id=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 -derivedDataPath /tmp/dd
++ grep -v 'Get all elements\|Checking existence'
++ tail -40
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+2026-12-31 07:14:47.713 xcodebuild[8260:32320] [MT] IDETestOperationsObserverDebug: 170.946 elapsed -- Testing started completed.
+2026-12-31 07:14:47.714 xcodebuild[8260:32320] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-31 07:14:47.714 xcodebuild[8260:32320] [MT] IDETestOperationsObserverDebug: 170.946 sec, +170.946 sec -- end
+Failing tests:
+	LocationTests.testLocation()
+
+** TEST EXECUTE FAILED **
+
+    t =    41.50s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    41.60s         Capturing element debug description
+    t =    42.55s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    42.64s         Capturing element debug description
+    t =    43.49s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    43.55s         Capturing element debug description
+    t =    44.49s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    44.56s         Capturing element debug description
+    t =    45.46s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    45.52s         Capturing element debug description
+    t =    45.60s Collecting debug information to assist test failure triage
+    t =    45.60s     Requesting snapshot of accessibility hierarchy for app with pid 3589
+    t =    46.26s Waiting 6.0s for Alert (First Match) to exist
+    t =    47.31s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    47.31s         Capturing element debug description
+    t =    48.27s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    48.27s         Capturing element debug description
+    t =    49.31s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    49.32s         Capturing element debug description
+    t =    50.27s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    50.27s         Capturing element debug description
+    t =    51.28s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    51.29s         Capturing element debug description
+    t =    52.28s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    52.28s         Capturing element debug description
+    t =    54.30s Collecting debug information to assist test failure triage
+<unknown>:0: error: -[UITests.LocationTests testLocation] : Failed to resolve query: Application com.apple.mobilesafari is not running
+    t =    56.87s Tear Down
+Test Case '-[UITests.LocationTests testLocation]' failed (57.347 seconds).
+Test Suite 'LocationTests' failed at 2026-12-31 07:14:10.836.
+	 Executed 1 test, with 1 failure (0 unexpected) in 57.347 (57.351) seconds
+Test Suite 'UITests.xctest' failed at 2026-12-31 07:14:10.838.
+	 Executed 1 test, with 1 failure (0 unexpected) in 57.347 (57.354) seconds
+Test Suite 'Selected tests' failed at 2026-12-31 07:14:10.839.
+	 Executed 1 test, with 1 failure (0 unexpected) in 57.347 (57.358) seconds
+
+Test session results, code coverage, and logs:
+	/tmp/dd/Logs/Test/Test-UITests-2026.12.31_07-11-34-+0000.xcresult
+
+Testing started
++ ls '/tmp/shots/08-*.png'
+ls: /tmp/shots/08-*.png: No such file or directory
++ xcrun simctl shutdown 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ xcrun simctl boot 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ xcrun simctl bootstatus 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
+Monitoring boot status for iPhone 17 (8AE78EEB-4FA1-45F8-B224-9DD122CDDA18).
+Device already booted, nothing to do.
+
++ sleep 20
++ xcrun simctl status_bar 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ xcrun simctl openurl 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 https://carimakanhalal.com/
++ sleep 15
++ for try in 1 2 3 4
++ xcrun simctl privacy 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 reset location
++ xcrun simctl location 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 set 3.1579,101.7116
++ rm -f /tmp/shots/00-answered.png /tmp/shots/00-first.png /tmp/shots/00-answered.txt /tmp/shots/00-first.txt '/tmp/shots/fail*' /tmp/shots/taps.txt
++ TEST_RUNNER_PAGE_LANG=ms
++ xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/LocationTests -destination id=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 -derivedDataPath /tmp/dd
++ grep -v 'Get all elements\|Checking existence'
++ tail -40
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+2026-12-31 07:19:36.826 xcodebuild[18020:61904] [MT] IDETestOperationsObserverDebug: 146.015 elapsed -- Testing started completed.
+2026-12-31 07:19:36.826 xcodebuild[18020:61904] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-31 07:19:36.827 xcodebuild[18020:61904] [MT] IDETestOperationsObserverDebug: 146.015 sec, +146.015 sec -- end
+Failing tests:
+	LocationTests.testLocation()
+
+** TEST EXECUTE FAILED **
+
+Test Suite 'UITests.xctest' started at 2026-12-31 07:17:52.390.
+Test Suite 'LocationTests' started at 2026-12-31 07:17:52.390.
+Test Case '-[UITests.LocationTests testLocation]' started.
+    t =     0.00s Start Test at 2026-12-31 07:17:52.392
+    t =     1.37s Set Up
+    t =    22.94s Find the Button (Element at index 0)
+    t =    23.08s Tap "Lihat 14,349 tempat di peta" Button
+    t =    23.08s     Wait for com.apple.mobilesafari to idle
+    t =    23.09s     Find the "Lihat 14,349 tempat di peta" Button
+    t =    23.22s     Check for interrupting elements affecting "Lihat 14,349 tempat di peta" Button
+    t =    23.33s     Synthesize event
+    t =    23.80s     Wait for com.apple.mobilesafari to idle
+    t =    36.26s Requesting snapshot of accessibility hierarchy for app with pid 16836
+    t =    37.98s Requesting snapshot of accessibility hierarchy for app with pid 16836
+    t =    38.17s Waiting 6.0s for Alert (First Match) to exist
+    t =    39.25s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =    39.97s Tap "Jangan Benarkan" Button
+    t =    39.97s     Wait for com.apple.springboard to idle
+    t =    39.98s     Find the "Jangan Benarkan" Button
+    t =    40.05s     Check for interrupting elements affecting "Jangan Benarkan" Button
+    t =    40.20s     Synthesize event
+    t =    40.53s     Wait for com.apple.springboard to idle
+    t =    46.04s Requesting snapshot of accessibility hierarchy for app with pid 16836
+    t =    46.90s Requesting snapshot of accessibility hierarchy for app with pid 16836
+    t =    73.67s Requesting snapshot of accessibility hierarchy for app with pid 16836
+    t =    74.50s Requesting snapshot of accessibility hierarchy for app with pid 16836
+/Users/runner/work/install-screen-captures/install-screen-captures/ios/UITests/LocationTests.swift:53: error: -[UITests.LocationTests testLocation] : failed - no verify button
+    t =    74.72s Tear Down
+Test Case '-[UITests.LocationTests testLocation]' failed (75.225 seconds).
+Test Suite 'LocationTests' failed at 2026-12-31 07:19:07.618.
+	 Executed 1 test, with 1 failure (0 unexpected) in 75.225 (75.228) seconds
+Test Suite 'UITests.xctest' failed at 2026-12-31 07:19:07.620.
+	 Executed 1 test, with 1 failure (0 unexpected) in 75.225 (75.230) seconds
+Test Suite 'Selected tests' failed at 2026-12-31 07:19:07.620.
+	 Executed 1 test, with 1 failure (0 unexpected) in 75.225 (75.232) seconds
+
+Test session results, code coverage, and logs:
+	/tmp/dd/Logs/Test/Test-UITests-2026.12.31_07-17-04-+0000.xcresult
+
+Testing started
++ ls '/tmp/shots/08-*.png'
+ls: /tmp/shots/08-*.png: No such file or directory
++ xcrun simctl shutdown 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ xcrun simctl boot 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ xcrun simctl bootstatus 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
+Monitoring boot status for iPhone 17 (8AE78EEB-4FA1-45F8-B224-9DD122CDDA18).
+Device already booted, nothing to do.
+
++ sleep 20
++ xcrun simctl status_bar 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ xcrun simctl openurl 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 https://carimakanhalal.com/
++ sleep 15
++ for try in 1 2 3 4
++ xcrun simctl privacy 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 reset location
++ xcrun simctl location 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 set 3.1579,101.7116
++ rm -f /tmp/shots/00-answered.png /tmp/shots/00-first.png /tmp/shots/fail-verify.png /tmp/shots/00-answered.txt /tmp/shots/00-first.txt /tmp/shots/fail-verify.png /tmp/shots/fail-verify.txt /tmp/shots/taps.txt
++ TEST_RUNNER_PAGE_LANG=ms
++ xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/LocationTests -destination id=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 -derivedDataPath /tmp/dd
++ grep -v 'Get all elements\|Checking existence'
++ tail -40
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+2026-12-31 07:29:37.630 xcodebuild[26829:88560] [MT] IDETestOperationsObserverDebug: 455.525 elapsed -- Testing started completed.
+2026-12-31 07:29:37.630 xcodebuild[26829:88560] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-31 07:29:37.630 xcodebuild[26829:88560] [MT] IDETestOperationsObserverDebug: 455.525 sec, +455.525 sec -- end
+    t =   263.15s Waiting 6.0s for Alert (First Match) to exist
+    t =   264.16s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =   264.36s         Capturing element debug description
+    t =   265.17s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =   265.27s         Capturing element debug description
+    t =   266.20s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =   266.31s         Capturing element debug description
+    t =   267.16s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =   267.23s         Capturing element debug description
+    t =   268.16s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =   268.30s         Capturing element debug description
+    t =   269.16s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =   269.26s         Capturing element debug description
+    t =   269.40s Collecting debug information to assist test failure triage
+    t =   269.40s     Requesting snapshot of accessibility hierarchy for app with pid 24392
+    t =   275.34s Waiting 6.0s for Alert (First Match) to exist
+    t =   276.41s     Checking `Expect predicate `existsNoRetry == 1` for object Alert (First Match)`
+    t =   276.59s Tap "Benarkan" Button
+    t =   276.59s     Wait for com.apple.mobilesafari to idle
+    t =   276.60s     Find the "Benarkan" Button
+    t =   276.64s     Check for interrupting elements affecting "Benarkan" Button
+    t =   276.84s     Synthesize event
+    t =   277.53s     Wait for com.apple.mobilesafari to idle
+    t =   293.45s Requesting snapshot of accessibility hierarchy for app with pid 25072
+    t =   393.81s Requesting snapshot of accessibility hierarchy for app with pid 25072
+    t =   394.48s Tear Down
+Test Case '-[UITests.LocationTests testLocation]' passed (395.453 seconds).
+Test Suite 'LocationTests' passed at 2026-12-31 07:29:35.777.
+	 Executed 1 test, with 0 failures (0 unexpected) in 395.453 (395.470) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-31 07:29:35.779.
+	 Executed 1 test, with 0 failures (0 unexpected) in 395.453 (395.472) seconds
+Test Suite 'Selected tests' passed at 2026-12-31 07:29:35.779.
+	 Executed 1 test, with 0 failures (0 unexpected) in 395.453 (395.476) seconds
+
+Test session results, code coverage, and logs:
+	/tmp/dd/Logs/Test/Test-UITests-2026.12.31_07-21-57-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
++ ls /tmp/shots/08-end.png
+/tmp/shots/08-end.png
++ break
++ xcrun simctl io 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 screenshot /tmp/shots/zz-end.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: FA5DE86B-00E5-45DB-A803-CF336BE75447 (screenID: 1, name: LCD)
+Wrote screenshot to: /tmp/shots/zz-end.png

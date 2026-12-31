@@ -1,0 +1,114 @@
+Attributes: Application, 0x103a62b20, pid: 25072, label: 'Safari'
+Element subtree:
+ →Application, 0x103a62b20, pid: 25072, label: 'Safari'
+    Window (Main), 0x114e3b630, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x114e1fe50, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x114e40fb0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x114e5f5f0, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x114e55a70, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x114e5ac40, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x114e5edb0, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x114e59c80, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x114e59020, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x114e5f1d0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=49C09286-8DA6-43BA-8218-04E91563C2BF&UsingLoweredBar=true&IsSecure=true&IsTabBarAvailable=false'
+                        Other, 0x114e59440, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x114e5f930, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x114e66ba0, {{0.0, 0.0}, {402.0, 49.0}}
+                              Other, 0x114e66cc0, {{0.0, 0.0}, {402.0, 49.0}}
+                              Other, 0x114e66de0, {{0.0, 0.0}, {402.0, 49.0}}
+                            Other, 0x114e66f00, {{0.0, 0.0}, {402.0, 62.0}}
+                            ScrollView, 0x114e67020, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x114e67140, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=5EFB0E99-3006-4484-B795-753D4C5EB4B3&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=25087'
+                                WebView, 0x114e67260, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'WebView'
+                                  WebView, 0x114e67380, {{0.0, 0.0}, {402.0, 874.0}}
+                                    Other, 0x114e674a0, {{0.0, 0.0}, {402.0, 62.0}}
+                                    Other, 0x114e675c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x114e676e0, {{0.0, 0.0}, {402.0, 874.0}}
+                                      Other, 0x114e67800, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x114e67920, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x114e67a40, {{0.0, 62.0}, {402.0, 874.0}}
+                                            Other, 0x114e67b60, {{0.0, 62.0}, {402.0, 714.0}}, label: 'Peta restoran halal JAKIM | CariMakanHalal'
+                                              Other, 0x114e67c80, {{0.0, 62.0}, {402.0, 714.0}}
+                                                Other, 0x114e67da0, {{0.0, 62.0}, {402.0, 714.0}}
+                                                  Other, 0x114e67ec0, {{0.0, 62.0}, {402.0, 10.0}}
+                                                    Other, 0x114f68d40, {{0.0, 62.0}, {402.0, 10.0}}
+                                                      Other, 0x114f85d70, {{0.0, 418.0}, {1.0, 1.0}}
+                                              Other, 0x114f85530, {{0.0, 248.0}, {402.0, 528.0}}, label: 'Lokasi disekat, dialog web', Focused
+                                                Other, 0x114f55140, {{24.0, -805.0}, {254.0, 29.0}}, label: 'Lokasi disekat', value: 2, Focused
+                                                  StaticText, 0x114f785f0, {{24.0, -803.0}, {120.0, 24.0}}, label: 'Lokasi disekat', value: Lokasi disekat, Focused
+                                                Other, 0x114f78a10, {{24.0, -769.0}, {254.0, 81.0}}, Focused
+                                                  StaticText, 0x114f7baa0, {{24.0, -768.0}, {241.0, 79.0}}, label: 'Telefon anda menyekat lokasi untuk laman ini, jadi ia tidak akan bertanya lagi. Peta masih boleh diterokai tanpa lokasi.', value: Telefon anda menye..., Focused
+                                                Button, 0x114f6de50, {{302.0, -677.0}, {77.0, 33.0}}, label: 'Jeda', Focused
+                                                Other, 0x114f70640, {{24.0, -637.0}, {354.0, 1278.0}}, Focused
+                                                  Other, 0x114f781d0, {{24.0, -637.0}, {354.0, 243.0}}, Focused
+                                                    StaticText, 0x114f6c350, {{35.0, -631.0}, {6.0, 16.0}}, label: '1', value: 1, Focused
+                                                    StaticText, 0x114f77390, {{64.0, -632.0}, {181.0, 39.0}}, label: 'Buka app Seting, kemudian ketik Privasi & Keselamatan.', value: Buka app Seting, k..., Focused
+                                                  Other, 0x114f71050, {{24.0, -379.0}, {354.0, 244.0}}, Focused
+                                                    StaticText, 0x114f70000, {{34.0, -372.0}, {8.0, 16.0}}, label: '2', value: 2, Focused
+                                                    StaticText, 0x114f842b0, {{64.0, -374.0}, {174.0, 19.0}}, label: 'Ketik Perkhidmatan Lokasi.', value: Ketik Perkhidmatan..., Focused
+                                                  Other, 0x114f846d0, {{24.0, -120.0}, {354.0, 244.0}}, Focused
+                                                    StaticText, 0x114f827d0, {{34.0, -113.0}, {8.0, 16.0}}, label: '3', value: 3, Focused
+                                                    StaticText, 0x114f81f90, {{64.0, -115.0}, {178.0, 59.0}}, label: 'Pastikan Perkhidmatan Lokasi diaktifkan, kemudian ketik Tapak Web Safari.', value: Pastikan Perkhidma..., Focused
+                                                  Other, 0x114f81b70, {{24.0, 139.0}, {354.0, 243.0}}, Focused
+                                                    StaticText, 0x114f812d0, {{33.0, 145.0}, {10.0, 16.0}}, label: '4', value: 4, Focused
+                                                    StaticText, 0x114f813f0, {{64.0, 144.0}, {177.0, 39.0}}, label: 'Pilih Semasa Menggunakan App.', value: Pilih Semasa Mengg..., Focused
+                                                  Other, 0x114f83120, {{24.0, 397.0}, {354.0, 244.0}}, Focused
+                                                    StaticText, 0x114f83240, {{34.0, 404.0}, {8.0, 16.0}}, label: '5', value: 5, Focused
+                                                    StaticText, 0x114f83360, {{64.0, 402.0}, {174.0, 39.0}}, label: 'Kembali ke Safari dan ketik Cuba Lagi.', value: Kembali ke Safari ..., Focused
+                                                Other, 0x114f89250, {{24.0, 656.0}, {354.0, 41.0}}, Focused
+                                                  StaticText, 0x114f89370, {{24.0, 657.0}, {331.0, 39.0}}, label: 'Masih tidak bertanya? Buka Seting > App > Safari > Lokasi, dan pilih Tanya atau Benarkan.', value: Masih tidak bertan..., Focused
+                                                Button, 0x114f89490, {{24.0, 712.0}, {354.0, 41.0}}, label: 'Cuba Lagi', Focused
+                                    Other, 0x114f895b0, {{0.0, 0.0}, {402.0, 874.0}}
+                                    Other, 0x114f896d0, {{0.0, 776.0}, {402.0, 98.0}}
+                                    Other, 0x114f897f0, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Bar skrol menegak, 1 halaman', value: 0%
+                                      Other, 0x114f89910, {{396.0, 65.0}, {3.0, 744.0}}
+                                    Other, 0x114f89a30, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                      Other, 0x114f89b50, {{65.0, 868.0}, {272.0, 3.0}}
+                                    Other, 0x114f89c70, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Bar skrol menegak, 1 halaman', value: 0%
+                                      Other, 0x114f89d90, {{396.0, 65.0}, {3.0, 744.0}}
+                                    Other, 0x114f89eb0, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                      Other, 0x114f89fd0, {{65.0, 868.0}, {272.0, 3.0}}
+                              Other, 0x114f8a0f0, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                Other, 0x114f8a210, {{65.0, 868.0}, {272.0, 3.0}}
+                              Other, 0x114f8a330, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                Other, 0x114f8a450, {{65.0, 868.0}, {272.0, 3.0}}
+                        Other, 0x114f8a570, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'CapsuleViewController'
+                          Other, 0x114f8a690, {{0.0, 0.0}, {402.0, 62.0}}
+                            Other, 0x114f8a7b0, {{0.0, 0.0}, {402.0, 62.0}}
+                          Other, 0x114f8a8d0, {{0.0, 776.0}, {402.0, 98.0}}
+                            Other, 0x114f8a9f0, {{0.0, 776.0}, {402.0, 98.0}}
+                              Other, 0x114f8ab10, {{0.0, 776.0}, {402.0, 98.0}}
+                                Other, 0x114f8ac30, {{0.0, 776.0}, {402.0, 98.0}}
+                                  Other, 0x114f8ad50, {{0.0, 776.0}, {402.0, 98.0}}
+                                    Other, 0x114f8ae70, {{0.0, 776.0}, {402.0, 98.0}}
+                                      Other, 0x114f8af90, {{0.0, 776.0}, {402.0, 98.0}}
+                                  Other, 0x114e67fe0, {{0.0, 776.0}, {402.0, 98.0}}
+                                    Other, 0x114e68100, {{0.0, 776.0}, {402.0, 98.0}}
+                            Other, 0x114e68220, {{34.0, 792.0}, {48.0, 48.0}}
+                              Other, 0x114e68340, {{34.0, 792.0}, {48.0, 48.0}}
+                                Button, 0x114e68460, {{34.0, 792.0}, {48.0, 48.0}}, label: 'Balik'
+                            Other, 0x114e68580, {{90.0, 792.0}, {222.0, 48.0}}
+                              Other, 0x114e686a0, {{90.0, 792.0}, {222.0, 48.0}}
+                                Other, 0x114e687c0, {{90.0, 792.0}, {222.0, 48.0}}
+                                  Other, 0x114e688e0, {{90.0, 792.0}, {222.0, 48.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                                    Button, 0x114e68a00, {{94.0, 796.0}, {40.0, 40.0}}, identifier: 'PageFormatMenuButton', label: 'Menu Halaman'
+                                      StaticText, 0x114e68b20, {{94.0, 796.0}, {0.0, 0.0}}
+                                    TextField, 0x114e68c40, {{136.0, 806.0}, {132.3, 20.3}}, identifier: 'TabBarItemTitle', label: 'Alamat', value: ‎carimakanhalal.com
+                                    Button, 0x114e68d60, {{281.3, 805.7}, {17.7, 21.0}}, identifier: 'ReloadButton', label: 'segar semula'
+                            Other, 0x114e68e80, {{320.0, 792.0}, {48.0, 48.0}}
+                              Other, 0x114e68fa0, {{320.0, 792.0}, {48.0, 48.0}}
+                                Button, 0x114e690c0, {{320.0, 792.0}, {48.0, 48.0}}, label: 'Lagi'
+                  Other, 0x114e691e0, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x114e69300, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x114e69420, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x114e69540, {{0.0, 0.0}, {402.0, 874.0}}
+    Window, 0x114e69660, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x114e69780, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x114e698a0, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x103a62b20, pid: 25072, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x1083a4850, pid: 25072, label: 'Safari'
+  }

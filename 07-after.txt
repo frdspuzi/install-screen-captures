@@ -1,0 +1,120 @@
+Attributes: Application, 0x108346a40, pid: 25072, label: 'Safari'
+Element subtree:
+ →Application, 0x108346a40, pid: 25072, label: 'Safari'
+    Window (Main), 0x108347280, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x108337690, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x108343f50, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x108348b40, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x108347ee0, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x108306f40, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x1083453f0, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x108346e60, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x108348300, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x103cd9e40, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=49C09286-8DA6-43BA-8218-04E91563C2BF&UsingLoweredBar=true&IsSecure=true&IsTabBarAvailable=false'
+                        Other, 0x1083b24d0, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x1083b25f0, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x1083b2710, {{0.0, 0.0}, {402.0, 49.0}}
+                              Other, 0x1083b2830, {{0.0, 0.0}, {402.0, 49.0}}
+                              Other, 0x114f559a0, {{0.0, 0.0}, {402.0, 49.0}}
+                            Other, 0x114f6eed0, {{0.0, 0.0}, {402.0, 62.0}}
+                            ScrollView, 0x114f6c770, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x114f74c30, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=5EFB0E99-3006-4484-B795-753D4C5EB4B3&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=25087'
+                                WebView, 0x114f8efe0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'WebView'
+                                  WebView, 0x114f683c0, {{0.0, 0.0}, {402.0, 874.0}}
+                                    Other, 0x114f94340, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x1083b2950, {{0.0, 0.0}, {402.0, 874.0}}
+                                    Other, 0x1083b2a70, {{0.0, 0.0}, {402.0, 874.0}}
+                                    Other, 0x1083b2b90, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Bar skrol menegak, 1 halaman', value: 0%
+                                      Other, 0x1083b2cb0, {{396.0, 65.0}, {3.0, 744.0}}
+                                    Other, 0x1083b2dd0, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                      Other, 0x1083b2ef0, {{65.0, 868.0}, {272.0, 3.0}}
+                                    Other, 0x1083b3010, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Bar skrol menegak, 1 halaman', value: 0%
+                                      Other, 0x1083b3130, {{396.0, 65.0}, {3.0, 744.0}}
+                                    Other, 0x1083b3250, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                      Other, 0x1083b3370, {{65.0, 868.0}, {272.0, 3.0}}
+                              Other, 0x1083b3490, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                Other, 0x1083b35b0, {{65.0, 868.0}, {272.0, 3.0}}
+                              Other, 0x1083b36d0, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                Other, 0x1083b37f0, {{65.0, 868.0}, {272.0, 3.0}}
+                        Other, 0x1083b3910, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'CapsuleViewController'
+                          Other, 0x1083b3a30, {{0.0, 0.0}, {402.0, 62.0}}
+                            Other, 0x1083b3b50, {{0.0, 0.0}, {402.0, 62.0}}
+                          Other, 0x1083b3c70, {{0.0, 776.0}, {402.0, 98.0}}
+                            Other, 0x1083b3d90, {{0.0, 776.0}, {402.0, 98.0}}
+                              Other, 0x1083b3eb0, {{0.0, 776.0}, {402.0, 98.0}}
+                                Other, 0x1083b3fd0, {{0.0, 776.0}, {402.0, 98.0}}
+                                  Other, 0x1083b40f0, {{0.0, 776.0}, {402.0, 98.0}}
+                                    Other, 0x1083b5100, {{0.0, 776.0}, {402.0, 98.0}}
+                                      Other, 0x1083b5220, {{0.0, 776.0}, {402.0, 98.0}}
+                                  Other, 0x1083b5340, {{0.0, 776.0}, {402.0, 98.0}}
+                                    Other, 0x1083b5460, {{0.0, 776.0}, {402.0, 98.0}}
+                            Other, 0x1083b5580, {{34.0, 792.0}, {48.0, 48.0}}
+                              Other, 0x1083b56a0, {{34.0, 792.0}, {48.0, 48.0}}
+                                Button, 0x1083b57c0, {{34.0, 792.0}, {48.0, 48.0}}, label: 'Balik'
+                            Other, 0x1083b58e0, {{90.0, 792.0}, {222.0, 48.0}}
+                              Other, 0x1083b5a00, {{90.0, 792.0}, {222.0, 48.0}}
+                                Other, 0x1083b5b20, {{90.0, 792.0}, {222.0, 48.0}}
+                                  Other, 0x1083b5c40, {{90.0, 792.0}, {222.0, 48.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                                    Button, 0x1083b5d60, {{94.0, 796.0}, {40.0, 40.0}}, identifier: 'PageFormatMenuButton', label: 'Menu Halaman'
+                                      StaticText, 0x1083b5e80, {{94.0, 796.0}, {0.0, 0.0}}
+                                    TextField, 0x1083b5fa0, {{136.0, 806.0}, {132.3, 20.3}}, identifier: 'TabBarItemTitle', label: 'Alamat', value: ‎carimakanhalal.com
+                                    Button, 0x1083b60c0, {{281.3, 805.7}, {17.7, 21.0}}, identifier: 'ReloadButton', label: 'segar semula'
+                            Other, 0x1083b61e0, {{320.0, 792.0}, {48.0, 48.0}}
+                              Other, 0x1083b6300, {{320.0, 792.0}, {48.0, 48.0}}
+                                Button, 0x1083b6420, {{320.0, 792.0}, {48.0, 48.0}}, label: 'Lagi'
+                  Other, 0x1083b6540, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x1083b6660, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x1083b6780, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x1083b68a0, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x1083b69c0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1083b6ae0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x1083b6c00, {{0.0, 0.0}, {402.0, 874.0}}
+        Alert, 0x1083b6d20, {{41.0, 296.0}, {320.0, 310.0}}, label: '“carimakanhalal.com” Mahu Menggunakan Lokasi Anda'
+          Other, 0x1083b6e40, {{41.0, 296.0}, {320.0, 310.0}}
+            Other, 0x1083b6f60, {{41.0, 296.0}, {320.0, 310.0}}
+              Other, 0x1083b7080, {{41.0, 296.0}, {320.0, 310.0}}
+              Other, 0x1083b71a0, {{41.0, 296.0}, {320.0, 310.0}}
+                ScrollView, 0x1083b72c0, {{41.0, 296.0}, {320.0, 174.0}}
+                  Other, 0x1083b73e0, {{41.0, 296.0}, {320.0, 174.0}}
+                    StaticText, 0x1083b7500, {{71.0, 318.0}, {260.0, 42.3}}, label: '“carimakanhalal.com” Mahu Menggunakan Lokasi Anda'
+                    StaticText, 0x1083b7620, {{71.0, 367.7}, {260.0, 98.0}}, label: '“Safari” mempunyai akses ke lokasi tepat anda pada masa ini. Adakah anda mahu membenarkan “carimakanhalal.com” turut mempunyai akses ke lokasi anda?'
+                  Other, 0x1083b7880, {{41.0, 468.0}, {320.0, 2.0}}
+                  Other, 0x1083b79a0, {{328.0, 296.0}, {30.0, 174.0}}, label: 'Bar skrol menegak, 2 halaman', value: 0%
+                    Other, 0x1083b7ac0, {{355.0, 257.0}, {3.0, 36.0}}
+                  Other, 0x1083b7be0, {{41.0, 437.0}, {320.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                    Other, 0x1083b7d00, {{2.0, 464.0}, {36.0, 3.0}}
+                  Other, 0x1083b7e20, {{328.0, 296.0}, {30.0, 174.0}}, label: 'Bar skrol menegak, 2 halaman', value: 0%
+                    Other, 0x1083b7f40, {{355.0, 257.0}, {3.0, 36.0}}
+                  Other, 0x1083b8060, {{41.0, 437.0}, {320.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                    Other, 0x1083b8180, {{2.0, 464.0}, {36.0, 3.0}}
+                ScrollView, 0x1083b82a0, {{41.0, 470.0}, {320.0, 136.0}}
+                  Other, 0x1083b83c0, {{41.0, 470.0}, {320.0, 136.0}}
+                    Other, 0x1083b84e0, {{57.0, 486.0}, {288.0, 104.0}}
+                      Button, 0x1083b8600, {{57.0, 486.0}, {288.0, 48.0}}, label: 'Jangan Benarkan'
+                      Button, 0x1083b8720, {{57.0, 542.0}, {288.0, 48.0}}, label: 'Benarkan'
+                  Other, 0x1083b8840, {{328.0, 470.0}, {30.0, 136.0}}, label: 'Bar skrol menegak, 1 halaman', value: 0%
+                    Other, 0x1083b8960, {{355.0, 560.0}, {3.0, 7.0}}
+                  Other, 0x1083b8a80, {{41.0, 573.0}, {320.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                    Other, 0x1083b8ba0, {{131.0, 600.0}, {7.0, 3.0}}
+                  Other, 0x1083b8cc0, {{328.0, 470.0}, {30.0, 136.0}}, label: 'Bar skrol menegak, 1 halaman', value: 0%
+                    Other, 0x1083b8de0, {{355.0, 560.0}, {3.0, 7.0}}
+                  Other, 0x1083b8f00, {{41.0, 573.0}, {320.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                    Other, 0x1083b9020, {{131.0, 600.0}, {7.0, 3.0}}
+          Other, 0x1083b9140, {{41.0, 296.0}, {320.0, 310.0}}
+            Other, 0x114effe30, {{41.0, 296.0}, {320.0, 310.0}}
+              Other, 0x114effb20, {{41.0, 296.0}, {320.0, 310.0}}
+                Other, 0x114e562c0, {{41.0, 296.0}, {320.0, 310.0}}
+                  Other, 0x114e4f160, {{41.0, 296.0}, {320.0, 310.0}}
+                    Other, 0x114e309b0, {{41.0, 296.0}, {402.0, 874.0}}
+                Other, 0x114e71230, {{41.0, 296.0}, {320.0, 310.0}}
+                  Other, 0x114e412f0, {{41.0, 296.0}, {402.0, 874.0}}
+    Window, 0x114e51240, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x114e566e0, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x114e4ed40, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x108346a40, pid: 25072, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x114fc4300, pid: 25072, label: 'Safari'
+  }

@@ -1,0 +1,277 @@
+Attributes: Application, 0x1083b4fd0, pid: 25072, label: 'Safari'
+Element subtree:
+ →Application, 0x1083b4fd0, pid: 25072, label: 'Safari'
+    Window (Main), 0x1083c2300, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x103cd7880, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x103cd7ca0, {{0.0, 0.0}, {402.0, 874.0}}
+          Other, 0x103cb5c80, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x103cd74a0, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x103cd82e0, {{0.0, 0.0}, {402.0, 874.0}}
+                Other, 0x103cf8d30, {{0.0, 0.0}, {402.0, 874.0}}
+                  Other, 0x103cbe8a0, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x1083c9870, {{0.0, 0.0}, {402.0, 874.0}}
+                      Other, 0x108344fd0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SafariWindow?View=Narrow&BarsKeptMinimized=false&UUID=49C09286-8DA6-43BA-8218-04E91563C2BF&UsingLoweredBar=true&IsSecure=true&IsTabBarAvailable=false'
+                        Other, 0x108335970, {{0.0, 0.0}, {402.0, 874.0}}
+                          Other, 0x1083c9c90, {{0.0, 0.0}, {402.0, 874.0}}
+                            Other, 0x1083c1e60, {{0.0, 0.0}, {402.0, 49.0}}
+                              Other, 0x108312190, {{0.0, 0.0}, {402.0, 49.0}}
+                              Other, 0x1083c26a0, {{0.0, 0.0}, {402.0, 49.0}}
+                            Other, 0x108344bb0, {{0.0, 0.0}, {402.0, 62.0}}
+                            ScrollView, 0x1083c9030, {{0.0, 0.0}, {402.0, 874.0}}
+                              Other, 0x108343b30, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'TabDocument?IsLoadedUsingDesktopUserAgent=false&InReaderMode=false&UUID=5EFB0E99-3006-4484-B795-753D4C5EB4B3&IsPrivate=false&IsPageLoaded=true&WebViewProcessID=25087'
+                                WebView, 0x1083c9450, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'WebView'
+                                  WebView, 0x1083101f0, {{0.0, 0.0}, {402.0, 874.0}}
+                                    Other, 0x108310310, {{0.0, 0.0}, {402.0, 874.0}}
+                                    WebView, 0x108310430, {{0.0, 0.0}, {402.0, 874.0}}
+                                      Other, 0x108310550, {{0.0, 0.0}, {402.0, 874.0}}
+                                        Other, 0x108310670, {{0.0, 0.0}, {402.0, 874.0}}
+                                          Other, 0x108310790, {{0.0, 62.0}, {402.0, 874.0}}
+                                            Other, 0x1083108b0, {{0.0, 62.0}, {402.0, 714.0}}, label: 'Peta restoran halal JAKIM | CariMakanHalal'
+                                              Other, 0x1083109d0, {{21.0, 83.0}, {40.0, 40.0}}, label: 'Menu aplikasi'
+                                              Other, 0x108310af0, {{61.0, 83.0}, {320.0, 40.0}}, label: 'carian'
+                                                Button, 0x108310c10, {{61.0, 81.0}, {44.0, 44.0}}, label: 'Cari'
+                                                SearchField, 0x108310d30, {{61.0, 83.0}, {320.0, 40.0}}, label: 'Cari...', placeholderValue: 'Cari...', value: Cari...
+                                                  Other, 0x108310e50, {{101.0, 93.0}, {232.0, 20.0}}
+                                                    StaticText, 0x108310f70, {{101.0, 93.0}, {43.0, 20.0}}, label: 'Cari...', value: Cari...
+                                                  StaticText, 0x108311090, {{101.0, 93.0}, {43.0, 20.0}}, label: 'Cari...', value: Cari...
+                                                Button, 0x1083111b0, {{335.0, 81.0}, {44.0, 44.0}}, label: 'Kosongkan'
+                                              Other, 0x1083112d0, {{53.0, 149.0}, {186.0, 38.0}}
+                                                StaticText, 0x1083113f0, {{53.0, 149.0}, {180.0, 37.0}}, label: 'Lokasi disekat. Kami tidak dapat mencari anda di peta.', value: Lokasi disekat. Ka...
+                                              Button, 0x108311510, {{246.0, 152.0}, {93.0, 32.0}}, label: 'Tunjuk cara'
+                                              Button, 0x108311630, {{347.0, 150.0}, {36.0, 36.0}}, label: 'Tutup'
+                                              Other, 0x108311750, {{70.0, 692.0}, {262.0, 61.0}}
+                                                Button, 0x108311870, {{70.0, 692.0}, {262.0, 61.0}}, label: 'Benarkan lokasi untuk menyemak'
+                                              Button, 0x103a82450, {{12.0, 704.0}, {48.0, 48.0}}, label: 'Lokasi disekat. Tunjuk cara membenarkannya'
+                                              Other, 0x103a8c550, {{0.0, 62.0}, {402.0, 10.0}}
+                                              Other, 0x103a8e850, {{0.0, 62.0}, {402.0, 714.0}}, label: 'Peta'
+                                              Other, 0x103a8dbf0, {{0.0, 62.0}, {402.0, 714.0}}
+                                                Other, 0x103a76cf0, {{0.0, 62.0}, {402.0, 714.0}}
+                                                  Other, 0x108311990, {{0.0, 62.0}, {402.0, 10.0}}
+                                                    Other, 0x108311ab0, {{0.0, 62.0}, {402.0, 10.0}}
+                                                      Other, 0x108311bd0, {{0.0, 62.0}, {402.0, 10.0}}
+                                                        Other, 0x108311cf0, {{0.0, 62.0}, {402.0, 10.0}}
+                                                          Other, 0x108311e10, {{72.0, 460.0}, {256.0, 256.0}}
+                                                          Other, 0x1083b9260, {{0.0, 460.0}, {256.0, 256.0}}
+                                                          Other, 0x1083b9380, {{0.0, 204.0}, {256.0, 256.0}}
+                                                          Other, 0x1083b94a0, {{72.0, 204.0}, {256.0, 256.0}}
+                                                          Other, 0x1083b95c0, {{328.0, 204.0}, {256.0, 256.0}}
+                                                          Other, 0x1083b96e0, {{328.0, 460.0}, {256.0, 256.0}}
+                                                          Other, 0x1083b9800, {{328.0, 716.0}, {256.0, 256.0}}
+                                                          Other, 0x1083b9920, {{72.0, 716.0}, {256.0, 256.0}}
+                                                          Other, 0x1083b9a40, {{0.0, 716.0}, {256.0, 256.0}}
+                                                          Other, 0x1083b9b60, {{0.0, -52.0}, {256.0, 256.0}}
+                                                          Other, 0x1083b9c80, {{72.0, -52.0}, {256.0, 256.0}}
+                                                          Other, 0x1083b9da0, {{328.0, -52.0}, {256.0, 256.0}}
+                                                    Other, 0x1083b9ec0, {{0.0, 62.0}, {402.0, 10.0}}
+                                                      Other, 0x1083b9fe0, {{0.0, 62.0}, {402.0, 10.0}}
+                                                        Other, 0x1083ba100, {{0.0, 62.0}, {402.0, 10.0}}
+                                                          Other, 0x1083ba220, {{72.0, 460.0}, {256.0, 256.0}}
+                                                          Other, 0x1083ba340, {{0.0, 460.0}, {256.0, 256.0}}
+                                                          Other, 0x1083ba460, {{0.0, 204.0}, {256.0, 256.0}}
+                                                          Other, 0x1083ba580, {{72.0, 204.0}, {256.0, 256.0}}
+                                                            Other, 0x1083ba6a0, {{72.0, 204.0}, {256.0, 256.0}}
+                                                          Other, 0x1083ba7c0, {{328.0, 204.0}, {256.0, 256.0}}
+                                                          Other, 0x1083ba8e0, {{328.0, 460.0}, {256.0, 256.0}}
+                                                          Other, 0x1083baa00, {{328.0, 716.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bab20, {{72.0, 716.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bac40, {{0.0, 716.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bad60, {{0.0, -52.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bae80, {{72.0, -52.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bafa0, {{328.0, -52.0}, {256.0, 256.0}}
+                                                    Other, 0x1083bb0c0, {{0.0, 62.0}, {402.0, 10.0}}
+                                                    Other, 0x1083bb1e0, {{0.0, 62.0}, {402.0, 10.0}}
+                                                      Other, 0x1083bb300, {{0.0, 62.0}, {402.0, 10.0}}
+                                                        Other, 0x1083bb420, {{0.0, 62.0}, {402.0, 10.0}}
+                                                          Other, 0x1083bb540, {{72.0, 460.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bb660, {{0.0, 460.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bb780, {{0.0, 204.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bb8a0, {{72.0, 204.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bb9c0, {{328.0, 204.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bbae0, {{328.0, 460.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bbc00, {{328.0, 716.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bbd20, {{72.0, 716.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bbe40, {{0.0, 716.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bbf60, {{0.0, -52.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bc080, {{72.0, -52.0}, {256.0, 256.0}}
+                                                          Other, 0x1083bc1a0, {{328.0, -52.0}, {256.0, 256.0}}
+                                                      Other, 0x1083bc2c0, {{45.0, 266.0}, {79.0, 73.0}}
+                                                      Other, 0x1083bc3e0, {{68.0, 259.0}, {79.0, 53.0}}
+                                                      Other, 0x1083bc500, {{61.0, 233.0}, {79.0, 65.0}}
+                                                      Other, 0x1083bc620, {{117.0, 262.0}, {42.0, 79.0}}
+                                                      Other, 0x1083bc740, {{216.0, 261.0}, {53.0, 79.0}}
+                                                      Other, 0x1083bc860, {{132.0, 197.0}, {45.0, 79.0}}
+                                                      Other, 0x1083bc980, {{172.0, 168.0}, {59.0, 79.0}}
+                                                      Other, 0x1083bcaa0, {{16.0, 299.0}, {82.0, 73.0}}
+                                                      Other, 0x1083bcbc0, {{376.0, -148.0}, {82.0, 73.0}}
+                                                      Other, 0x1083bcce0, {{386.0, 154.0}, {82.0, 73.0}}
+                                                      Other, 0x1083bce00, {{393.0, 54.0}, {74.0, 65.0}}
+                                                      Other, 0x1083bcf20, {{418.0, 327.0}, {74.0, 65.0}}
+                                                      Other, 0x1083bd040, {{442.0, 807.0}, {74.0, 65.0}}
+                                                      Other, 0x1083bd160, {{442.0, 738.0}, {56.0, 47.0}}
+                                                      Other, 0x1083bd280, {{449.0, -72.0}, {56.0, 47.0}}
+                                                      Other, 0x1083bd3a0, {{169.0, 649.0}, {68.0, 59.0}}
+                                                      Other, 0x1083bd4c0, {{73.0, 226.0}, {82.0, 73.0}}
+                                                      Other, 0x1083bd5e0, {{116.0, 605.0}, {68.0, 59.0}}
+                                                      Other, 0x1083bd700, {{160.0, 489.0}, {74.0, 65.0}}
+                                                      Other, 0x1083bd820, {{96.0, 58.0}, {68.0, 59.0}}
+                                                      Other, 0x1083bd940, {{128.0, 788.0}, {68.0, 59.0}}
+                                                      Other, 0x1083bda60, {{40.0, -102.0}, {68.0, 59.0}}
+                                                      Other, 0x1083bdb80, {{26.0, 569.0}, {74.0, 65.0}}
+                                                      Other, 0x1083bdca0, {{200.0, 442.0}, {45.0, 54.0}}
+                                                      Other, 0x1083bddc0, {{260.0, 413.0}, {68.0, 59.0}}
+                                                      Other, 0x1083bdee0, {{316.0, 134.0}, {74.0, 65.0}}
+                                                      Other, 0x1083be150, {{275.0, -48.0}, {68.0, 59.0}}
+                                                      Other, 0x1083be270, {{298.0, 621.0}, {74.0, 65.0}}
+                                                      Other, 0x1083be390, {{323.0, -88.0}, {82.0, 73.0}}
+                                                      Other, 0x1083be4b0, {{332.0, 802.0}, {68.0, 59.0}}
+                                                      Other, 0x1083be5d0, {{337.0, 57.0}, {68.0, 59.0}}
+                                                      Other, 0x1083be6f0, {{337.0, 556.0}, {74.0, 65.0}}
+                                                      Other, 0x1083be810, {{0.0, 743.0}, {56.0, 47.0}}
+                                                      Other, 0x1083be930, {{0.0, 779.0}, {82.0, 73.0}}
+                                                      Other, 0x1083bea50, {{0.0, 81.0}, {74.0, 65.0}}
+                                                      Other, 0x1083beb70, {{0.0, 426.0}, {82.0, 73.0}}
+                                                      Other, 0x1083bec90, {{0.0, 242.0}, {74.0, 65.0}}
+                                                      Other, 0x1083bedb0, {{0.0, 667.0}, {45.0, 54.0}}
+                                                      Other, 0x1083beed0, {{0.0, 595.0}, {74.0, 65.0}}
+                                                      Other, 0x1083beff0, {{0.0, 390.0}, {82.0, 73.0}}
+                                                      Other, 0x1083bf110, {{16.0, 504.0}, {68.0, 59.0}}
+                                                      Other, 0x1083bf230, {{168.0, 238.0}, {82.0, 73.0}}
+                                                      Other, 0x1083be000, {{195.0, -106.0}, {82.0, 73.0}}
+                                                      Other, 0x1083bf570, {{235.0, 321.0}, {82.0, 73.0}}
+                                                      Other, 0x1083bf690, {{172.0, 162.0}, {82.0, 73.0}}
+                                                      Other, 0x1083bf7b0, {{77.0, 129.0}, {82.0, 73.0}}
+                                                    Other, 0x1083bfad0, {{0.0, 62.0}, {402.0, 10.0}}
+                                                  Other, 0x1083bfbf0, {{0.0, 62.0}, {402.0, 714.0}}
+                                                    Other, 0x1083bfd10, {{0.0, 62.0}, {402.0, 10.0}}
+                                                      Other, 0x1083bfe30, {{0.0, 62.0}, {402.0, 10.0}}
+                                                      Other, 0x1083bff50, {{0.0, 62.0}, {402.0, 10.0}}
+                                                      Other, 0x1083c0070, {{0.0, 62.0}, {402.0, 10.0}}
+                                                        Other, 0x1083c0190, {{0.0, 418.0}, {1.0, 1.0}}
+                                                        Button, 0x1083c02b0, {{37.0, 258.0}, {95.0, 89.0}}
+                                                        Button, 0x1083c03d0, {{60.0, 251.0}, {95.0, 69.0}}
+                                                        Button, 0x1083c04f0, {{53.0, 225.0}, {95.0, 81.0}}
+                                                        Button, 0x1083c0610, {{109.0, 254.0}, {58.0, 95.0}}
+                                                        Button, 0x1083c0730, {{208.0, 253.0}, {69.0, 95.0}}
+                                                        Button, 0x1083c0850, {{124.0, 189.0}, {61.0, 95.0}}
+                                                        Button, 0x1083c0970, {{164.0, 160.0}, {75.0, 95.0}}
+                                                        Button, 0x1083c0a90, {{8.0, 291.0}, {98.0, 89.0}}, label: '74 premis'
+                                                        Button, 0x1083c0bb0, {{368.0, -156.0}, {98.0, 89.0}}, label: '49 premis'
+                                                        Button, 0x1083c0cd0, {{378.0, 146.0}, {98.0, 89.0}}, label: '42 premis'
+                                                        Button, 0x103a8f4b0, {{385.0, 46.0}, {90.0, 81.0}}, label: '26 premis'
+                                                        Button, 0x103a77110, {{410.0, 319.0}, {90.0, 81.0}}, label: '18 premis'
+                                                        Button, 0x103a83930, {{434.0, 799.0}, {90.0, 81.0}}, label: '25 premis'
+                                                        Button, 0x103a8f090, {{434.0, 730.0}, {72.0, 63.0}}, label: '4 premis'
+                                                        Button, 0x103a7e120, {{441.0, -80.0}, {72.0, 63.0}}, label: '3 premis'
+                                                        Button, 0x103a8c130, {{161.0, 641.0}, {84.0, 75.0}}, label: '10 premis'
+                                                        Button, 0x103a856b0, {{65.0, 218.0}, {98.0, 89.0}}, label: '46 premis'
+                                                        Button, 0x103a7ce50, {{108.0, 597.0}, {84.0, 75.0}}, label: '10 premis'
+                                                        Button, 0x103a764b0, {{152.0, 481.0}, {90.0, 81.0}}, label: '36 premis'
+                                                        Button, 0x103a8e430, {{88.0, 50.0}, {84.0, 75.0}}, label: '5 premis'
+                                                        Button, 0x103a82c90, {{120.0, 780.0}, {84.0, 75.0}}, label: '11 premis'
+                                                        Button, 0x103a8ec70, {{32.0, -110.0}, {84.0, 75.0}}, label: '14 premis'
+                                                        Button, 0x103a8b0b0, {{18.0, 561.0}, {90.0, 81.0}}, label: '17 premis'
+                                                        Button, 0x103a768d0, {{192.0, 434.0}, {61.0, 70.0}}, label: 'Premis bersijil JAKIM'
+                                                        Button, 0x103a8d1b0, {{252.0, 405.0}, {84.0, 75.0}}, label: '5 premis'
+                                                        Button, 0x103a77530, {{308.0, 126.0}, {90.0, 81.0}}, label: '26 premis'
+                                                        Button, 0x114e7d260, {{267.0, -56.0}, {84.0, 75.0}}, label: '9 premis'
+                                                        Button, 0x114e62780, {{290.0, 613.0}, {90.0, 81.0}}, label: '16 premis'
+                                                        Button, 0x114e400c0, {{315.0, -96.0}, {98.0, 89.0}}, label: '79 premis'
+                                                        Button, 0x114e61b20, {{324.0, 794.0}, {84.0, 75.0}}, label: '6 premis'
+                                                        Button, 0x114e62360, {{329.0, 49.0}, {84.0, 75.0}}, label: '13 premis'
+                                                        Button, 0x114ea6340, {{329.0, 548.0}, {90.0, 81.0}}, label: '31 premis'
+                                                        Button, 0x114e5f930, {{0.0, 735.0}, {72.0, 63.0}}, label: '3 premis'
+                                                        Button, 0x114e85c50, {{0.0, 771.0}, {98.0, 89.0}}, label: '58 premis'
+                                                        Button, 0x114e85410, {{0.0, 73.0}, {90.0, 81.0}}, label: '35 premis'
+                                                        Button, 0x114e3fca0, {{0.0, 418.0}, {98.0, 89.0}}, label: '58 premis'
+                                                        Button, 0x114e85830, {{0.0, 234.0}, {90.0, 81.0}}, label: '28 premis'
+                                                        Button, 0x114e5ac40, {{0.0, 659.0}, {61.0, 70.0}}, label: 'Premis bersijil JAKIM'
+                                                        Button, 0x114e59440, {{0.0, 587.0}, {90.0, 81.0}}, label: '19 premis'
+                                                        Button, 0x114e5edb0, {{0.0, 382.0}, {98.0, 89.0}}, label: '104 premis'
+                                                        Button, 0x114e59020, {{8.0, 496.0}, {84.0, 75.0}}, label: '11 premis'
+                                                        Button, 0x114e3dfc0, {{160.0, 230.0}, {98.0, 89.0}}, label: '247 premis'
+                                                        Button, 0x114e7daa0, {{187.0, -114.0}, {98.0, 89.0}}, label: '69 premis'
+                                                        Button, 0x103a72880, {{227.0, 313.0}, {98.0, 89.0}}, label: '149 premis'
+                                                        Button, 0x114e3db90, {{164.0, 154.0}, {98.0, 89.0}}, label: '201 premis'
+                                                        Button, 0x114e21c10, {{69.0, 121.0}, {98.0, 89.0}}, label: '174 premis'
+                                                      Other, 0x114e9b260, {{0.0, 62.0}, {402.0, 10.0}}
+                                                Other, 0x114e9b380, {{0.0, 62.0}, {402.0, 714.0}}
+                                              Other, 0x114e9ae40, {{108.0, 506.0}, {186.0, 37.0}}, label: 'status aplikasi'
+                                                StaticText, 0x114e9af60, {{124.0, 515.0}, {154.0, 19.0}}, label: 'Peta masih dimuatkan…', value: Peta masih dimuatk...
+                                              Other, 0x1083c0df0, {{0.0, 775.0}, {1.0, 1.0}}, label: 'isyarat'
+                                              Other, 0x1083c0f10, {{0.0, 775.0}, {402.0, 529.0}}, label: 'Tiada dalam senarai kami, dialog web'
+                                                Other, 0x1083c1030, {{24.0, 810.0}, {254.0, 29.0}}, label: 'Tiada dalam senarai kami', value: 2
+                                                  StaticText, 0x1083c1150, {{24.0, 812.0}, {212.0, 24.0}}, label: 'Tiada dalam senarai kami', value: Tiada dalam senara...
+                                                Other, 0x1083c1270, {{24.0, 846.0}, {254.0, 101.0}}
+                                                  StaticText, 0x1083c1390, {{24.0, 847.0}, {254.0, 99.0}}, label: 'Kami telah mengesan lokasi anda, tetapi tiada premis disahkan JAKIM berhampiran anda buat masa ini. Berikut premis terdekat, jika berkenaan.', value: Kami telah mengesa...
+                                                Other, 0x1083c14b0, {{24.0, 958.0}, {354.0, 167.0}}, label: 'nota'
+                                                  StaticText, 0x1083c15d0, {{97.0, 972.0}, {264.0, 119.0}}, label: 'Jika tempat anda berada tiada dalam senarai ini, ada kemungkinan ia tidak mempunyai sijil halal JAKIM. Cawangan lain bagi jenama yang sama mungkin disahkan, walaupun cawangan ini belum lagi.', value: Jika tempat anda b...
+                                                  Link, 0x1083c16f0, {{97.0, 1072.0}, {195.0, 39.0}}, label: 'Sahkan dengan JAKIM di halal.gov.my'
+                                                    StaticText, 0x114e92c00, {{97.0, 1072.0}, {195.0, 39.0}}, label: 'Sahkan dengan JAKIM di halal.gov.my', value: Sahkan dengan JAKI...
+                                                  StaticText, 0x114e92d20, {{179.0, 1092.0}, {5.0, 19.0}}, label: '.', value: .
+                                                Other, 0x114e94d00, {{24.0, 1136.0}, {354.0, 1133.0}}
+                                                  Other, 0x114e94e20, {{24.0, 1136.0}, {354.0, 623.0}}
+                                                    Button, 0x114e91bf0, {{24.0, 1136.0}, {354.0, 599.0}}, label: 'DUNKIN' DONUTS - SURIA KLCC22 m Pencuci MulutKopi', Focused
+                                                  Other, 0x114e91d10, {{24.0, 1238.0}, {354.0, 623.0}}
+                                                    Button, 0x114e98920, {{24.0, 1238.0}, {354.0, 599.0}}, label: 'CILI KAMPUNG - SURIA KLCC33 m MelayuNasi +2'
+                                                  Other, 0x114e98a40, {{24.0, 1340.0}, {354.0, 623.0}}
+                                                    Button, 0x114e98d40, {{24.0, 1340.0}, {354.0, 599.0}}, label: 'STUFF'D KLCC39 m Mexico'
+                                                  Other, 0x114e98e60, {{24.0, 1442.0}, {354.0, 623.0}}
+                                                    Button, 0x114e95960, {{24.0, 1442.0}, {354.0, 599.0}}, label: 'PASTRY KITCHEN50 m MelayuCina'
+                                                  Other, 0x114e95a80, {{24.0, 1544.0}, {354.0, 623.0}}
+                                                    Button, 0x114e95120, {{24.0, 1544.0}, {354.0, 599.0}}, label: 'LLAOLLAO SURIA KLCC55 m Pencuci Mulut'
+                                                  Other, 0x114e95240, {{24.0, 1646.0}, {354.0, 623.0}}
+                                                    Button, 0x114e95d80, {{24.0, 1646.0}, {354.0, 599.0}}, label: 'KOI THÉ SURIA KLCC63 m Teh & Bubble Tea'
+                                                Button, 0x114e95ea0, {{24.0, 1756.0}, {354.0, 41.0}}, label: 'Bukan mana-mana di atas'
+                                    Other, 0x114e93c80, {{0.0, 0.0}, {402.0, 874.0}}
+                                    Other, 0x114e93da0, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Bar skrol menegak, 1 halaman', value: 0%
+                                      Other, 0x114e944c0, {{396.0, 65.0}, {3.0, 744.0}}
+                                    Other, 0x114e945e0, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                      Other, 0x114e93440, {{65.0, 868.0}, {272.0, 3.0}}
+                                    Other, 0x114e93560, {{369.0, 62.0}, {30.0, 750.0}}, label: 'Bar skrol menegak, 1 halaman', value: 0%
+                                      Other, 0x114ea1030, {{396.0, 65.0}, {3.0, 744.0}}
+                                    Other, 0x114ea1150, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                      Other, 0x114e999a0, {{65.0, 868.0}, {272.0, 3.0}}
+                              Other, 0x114e99ac0, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                Other, 0x114e99580, {{65.0, 868.0}, {272.0, 3.0}}
+                              Other, 0x1083c1810, {{62.0, 841.0}, {278.0, 30.0}}, label: 'Bar skrol mendatar, 1 halaman', value: 0%
+                                Other, 0x1083c1930, {{65.0, 868.0}, {272.0, 3.0}}
+                        Other, 0x1083c1a50, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'CapsuleViewController'
+                          Other, 0x108315730, {{0.0, 0.0}, {402.0, 62.0}}
+                            Other, 0x108315850, {{0.0, 0.0}, {402.0, 62.0}}
+                          Other, 0x108315970, {{0.0, 776.0}, {402.0, 98.0}}
+                            Other, 0x108315a90, {{0.0, 776.0}, {402.0, 98.0}}
+                              Other, 0x108315bb0, {{0.0, 776.0}, {402.0, 98.0}}
+                                Other, 0x108315cd0, {{0.0, 776.0}, {402.0, 98.0}}
+                                  Other, 0x108315df0, {{0.0, 776.0}, {402.0, 98.0}}
+                                    Other, 0x108315f10, {{0.0, 776.0}, {402.0, 98.0}}
+                                      Other, 0x108316030, {{0.0, 776.0}, {402.0, 98.0}}
+                                  Other, 0x108316150, {{0.0, 776.0}, {402.0, 98.0}}
+                                    Other, 0x108316270, {{0.0, 776.0}, {402.0, 98.0}}
+                            Other, 0x108316390, {{34.0, 792.0}, {48.0, 48.0}}
+                              Other, 0x1083164b0, {{34.0, 792.0}, {48.0, 48.0}}
+                                Button, 0x1083165d0, {{34.0, 792.0}, {48.0, 48.0}}, label: 'Balik'
+                            Other, 0x1083166f0, {{90.0, 792.0}, {222.0, 48.0}}
+                              Other, 0x114e996a0, {{90.0, 792.0}, {222.0, 48.0}}
+                                Other, 0x114ea3550, {{90.0, 792.0}, {222.0, 48.0}}
+                                  Other, 0x114ea3670, {{90.0, 792.0}, {222.0, 48.0}}, identifier: 'CapsuleNavigationBar?isSelected=true&isDistractionControlOverlayUp=false', Selected
+                                    Button, 0x114ea3130, {{94.0, 796.0}, {40.0, 40.0}}, identifier: 'PageFormatMenuButton', label: 'Menu Halaman'
+                                      StaticText, 0x114ea3250, {{94.0, 796.0}, {0.0, 0.0}}
+                                    TextField, 0x114ea3d90, {{136.0, 806.0}, {132.3, 20.3}}, identifier: 'TabBarItemTitle', label: 'Alamat', value: ‎carimakanhalal.com
+                                    Button, 0x114ea3eb0, {{281.3, 805.7}, {17.7, 21.0}}, identifier: 'ReloadButton', label: 'segar semula'
+                            Other, 0x114e9aa20, {{320.0, 792.0}, {48.0, 48.0}}
+                              Other, 0x114e9ab40, {{320.0, 792.0}, {48.0, 48.0}}
+                                Button, 0x114ea45d0, {{320.0, 792.0}, {48.0, 48.0}}, label: 'Lagi'
+                  Other, 0x114ea46f0, {{0.0, 0.0}, {402.0, 874.0}}
+                    Other, 0x108316810, {{0.0, 0.0}, {402.0, 874.0}}
+            Other, 0x114e940a0, {{0.0, 0.0}, {402.0, 874.0}}
+              Other, 0x114e941c0, {{0.0, 0.0}, {402.0, 874.0}}
+    Window, 0x114e93860, {{0.0, 0.0}, {402.0, 874.0}}
+      Other, 0x114e93980, {{0.0, 0.0}, {402.0, 874.0}}
+        Other, 0x114e97220, {{0.0, 0.0}, {402.0, 874.0}}
+Path to element:
+ →Application, 0x1083b4fd0, pid: 25072, label: 'Safari'
+Query chain:
+ →Find: Application 'com.apple.mobilesafari'
+  Output: {
+    Application, 0x103cd7380, pid: 25072, label: 'Safari'
+  }
