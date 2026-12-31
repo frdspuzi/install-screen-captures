@@ -1,0 +1,519 @@
+++ 21:16:41 dirname ios/run.sh
++ 21:16:41 cd ios
++ 21:16:41 LANG_=ms
++ 21:16:41 MAJOR=26
++ 21:16:41 TEST=InstallTests
++ 21:16:41 URL=https://carimakanhalal.com/
++ 21:16:41 mkdir -p /tmp/shots
++ 21:16:41 xcodebuild -version
++ 21:16:41 xcrun simctl list devices available
++ 21:16:41 limit 240 /usr/bin/xcrun simctl list devices available
++ 21:16:41 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl list devices available
+++ 21:17:07 xcrun simctl list devices available -j
+++ 21:17:07 python3 -c '
+import json,sys
+want=['\''iPhone 17'\'','\''iPhone 16'\'','\''iPhone 18 Pro'\'','\''iPhone 17 Pro'\'','\''iPhone 17e'\'']
+all=[(r,d) for r,ds in json.load(sys.stdin)['\''devices'\''].items() if '\''iOS-26-'\'' in r+'\''-'\'' for d in ds]
+all=[x for x in all if x[1]['\''name'\''] in want]
+all.sort(key=lambda x:(int(x[0].split('\''-'\'')[-1]), want.index(x[1]['\''name'\''])))  # the oldest of this iOS: 26.4 does not paint
+print(all[0][1]['\''udid'\''])'
+++ 21:17:07 limit 240 /usr/bin/xcrun simctl list devices available -j
+++ 21:17:07 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl list devices available -j
++ 21:17:08 UDID=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:17:08 '[' ms = ms ']'
++ 21:17:08 LOCALE=ms_MY
++ 21:17:08 CODE=ms-MY
++ 21:17:08 HOMEBREW_NO_AUTO_UPDATE=1
++ 21:17:08 limit 600 brew install mitmproxy
++ 21:17:08 perl -e 'alarm shift; exec @ARGV or die' 600 brew install mitmproxy
+[32m==>[0m [1mFetching downloads for: [32mmitmproxy[39m[0m
+✔︎ Cask mitmproxy (12.3.1)
+[32m==>[0m [1mInstalling Cask [32mmitmproxy[39m[0m
+[34m==>[0m [1mLinking Binary 'mitmdump' to '/opt/homebrew/bin/mitmdump'[0m
+[34m==>[0m [1mLinking Binary 'mitmproxy' to '/opt/homebrew/bin/mitmproxy'[0m
+[34m==>[0m [1mLinking Binary 'mitmweb' to '/opt/homebrew/bin/mitmweb'[0m
+🍺  mitmproxy was successfully installed!
++ 21:17:17 mitmdump -q -p 8080 --allow-hosts '^carimakanhalal\.com' -s /Users/runner/work/install-screen-captures/install-screen-captures/ios/head.py
+++ 21:17:17 seq 30
++ 21:17:17 for i in '$(seq 30)'
++ 21:17:17 '[' -f /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem ']'
++ 21:17:17 sleep 2
++ 21:17:19 for i in '$(seq 30)'
++ 21:17:19 '[' -f /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem ']'
++ 21:17:19 nc -z 127.0.0.1 8080
+Connection to 127.0.0.1 port 8080 [tcp/http-alt] succeeded!
++ 21:17:19 break
+++ 21:17:19 networksetup -listnetworkserviceorder
+++ 21:17:19 sed 's/^([0-9]*) //'
++++ 21:17:19 route -n get default
+++ 21:17:19 head -1
++++ 21:17:19 awk '/interface:/{print $2}'
+++ 21:17:19 grep -B1 'Device: en0)'
++ 21:17:19 NET=Ethernet
++ 21:17:19 sudo networksetup -setwebproxy Ethernet 127.0.0.1 8080
++ 21:17:19 sudo networksetup -setsecurewebproxy Ethernet 127.0.0.1 8080
++ 21:17:19 limit 900 /usr/bin/xcrun simctl boot 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:17:19 perl -e 'alarm shift; exec @ARGV or die' 900 /usr/bin/xcrun simctl boot 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:17:23 limit 900 /usr/bin/xcrun simctl bootstatus 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:17:23 perl -e 'alarm shift; exec @ARGV or die' 900 /usr/bin/xcrun simctl bootstatus 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
+Monitoring boot status for iPhone 17 (8AE78EEB-4FA1-45F8-B224-9DD122CDDA18).
+[2026-12-31 21:18:10 +0000] Status=2, isTerminal=NO, Elapsed=00:48.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:40 seconds
+
+[2026-12-31 21:18:11 +0000] Status=2, isTerminal=NO, Elapsed=00:49.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:41 seconds
+
+[2026-12-31 21:18:12 +0000] Status=2, isTerminal=NO, Elapsed=00:50.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:42 seconds
+
+[2026-12-31 21:18:13 +0000] Status=2, isTerminal=NO, Elapsed=00:51.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:43 seconds
+
+[2026-12-31 21:18:14 +0000] Status=2, isTerminal=NO, Elapsed=00:52.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:44 seconds
+
+[2026-12-31 21:18:15 +0000] Status=2, isTerminal=NO, Elapsed=00:53.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:45 seconds
+
+[2026-12-31 21:18:16 +0000] Status=2, isTerminal=NO, Elapsed=00:54.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:46 seconds
+
+[2026-12-31 21:18:17 +0000] Status=2, isTerminal=NO, Elapsed=00:55.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:47 seconds
+
+[2026-12-31 21:18:18 +0000] Status=2, isTerminal=NO, Elapsed=00:56.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:48 seconds
+
+[2026-12-31 21:18:19 +0000] Status=2, isTerminal=NO, Elapsed=00:57.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:49 seconds
+
+[2026-12-31 21:18:20 +0000] Status=2, isTerminal=NO, Elapsed=00:58.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.-0LaunchServicesMigrator (00LaunchServicesMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:50 seconds
+
+[2026-12-31 21:18:23 +0000] Status=2, isTerminal=NO, Elapsed=01:02.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.securityd.KeychainMigrator (KeychainMigrator.migrator, user-agnostic)
+		Migration Elapsed:00:51 seconds
+
+[2026-12-31 21:18:26 +0000] Status=2, isTerminal=NO, Elapsed=01:05.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.managedconfiguration.migrator (MCProfile.migrator, user-agnostic)
+		Migration Elapsed:00:54 seconds
+
+[2026-12-31 21:18:31 +0000] Status=2, isTerminal=NO, Elapsed=01:09.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.WebBookmarks.migrator (WebBookmarks.migrator)
+		Migration Elapsed:00:57 seconds
+
+[2026-12-31 21:18:32 +0000] Status=2, isTerminal=NO, Elapsed=01:10.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.CloudTabsMigrator.migrator (CloudTabsMigrator.migrator)
+		Migration Elapsed:01:01 seconds
+
+[2026-12-31 21:18:35 +0000] Status=2, isTerminal=NO, Elapsed=01:13.
+	Waiting on Data Migration
+		Reason:Running plugin com.apple.PreferencesMigrator (PreferencesMigrator.migrator)
+		Migration Elapsed:01:03 seconds
+
+[2026-12-31 21:18:37 +0000] Status=4, isTerminal=NO, Elapsed=01:16.
+	Waiting on System App
+
+[2026-12-31 21:18:39 +0000] Status=4, isTerminal=NO, Elapsed=01:17.
+	Waiting on System App
+
+[2026-12-31 21:18:39 +0000] Status=4, isTerminal=NO, Elapsed=01:17.
+	Waiting on System App
+
+[2026-12-31 21:18:39 +0000] Status=4, isTerminal=NO, Elapsed=01:18.
+	Waiting on System App
+
+[2026-12-31 21:18:44 +0000] Status=4, isTerminal=NO, Elapsed=01:22.
+	Waiting on System App
+
+[2026-12-31 21:18:49 +0000] Status=4294967295, isTerminal=YES, Elapsed=01:27.
+	Finished
+
++ 21:18:55 xcrun simctl keychain 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 add-root-cert /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem
++ 21:18:55 limit 240 /usr/bin/xcrun simctl keychain 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 add-root-cert /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem
++ 21:18:57 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl keychain 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 add-root-cert /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem
++ 21:19:54 for i in 1 2 3
++ 21:19:54 xcrun simctl spawn 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 defaults write 'Apple Global Domain' AppleLanguages -array ms-MY
++ 21:19:54 limit 240 /usr/bin/xcrun simctl spawn 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 defaults write 'Apple Global Domain' AppleLanguages -array ms-MY
++ 21:19:54 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl spawn 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 defaults write 'Apple Global Domain' AppleLanguages -array ms-MY
++ 21:20:02 xcrun simctl spawn 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 defaults write 'Apple Global Domain' AppleLocale -string ms_MY
++ 21:20:02 limit 240 /usr/bin/xcrun simctl spawn 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 defaults write 'Apple Global Domain' AppleLocale -string ms_MY
++ 21:20:02 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl spawn 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 defaults write 'Apple Global Domain' AppleLocale -string ms_MY
++ 21:20:04 xcrun simctl shutdown 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:20:04 limit 240 /usr/bin/xcrun simctl shutdown 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:20:04 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl shutdown 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:20:08 limit 900 /usr/bin/xcrun simctl boot 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:20:08 perl -e 'alarm shift; exec @ARGV or die' 900 /usr/bin/xcrun simctl boot 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:20:10 limit 900 /usr/bin/xcrun simctl bootstatus 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:20:10 perl -e 'alarm shift; exec @ARGV or die' 900 /usr/bin/xcrun simctl bootstatus 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
+Monitoring boot status for iPhone 17 (8AE78EEB-4FA1-45F8-B224-9DD122CDDA18).
+Device already booted, nothing to do.
+
++ 21:21:24 tee /tmp/shots/language.txt
++ 21:21:24 xcrun simctl spawn 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 defaults read 'Apple Global Domain' AppleLanguages
++ 21:21:24 limit 240 /usr/bin/xcrun simctl spawn 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 defaults read 'Apple Global Domain' AppleLanguages
++ 21:21:24 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl spawn 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 defaults read 'Apple Global Domain' AppleLanguages
+(
+    "ms-MY"
+)
++ 21:21:29 grep -q ms-MY /tmp/shots/language.txt
++ 21:21:29 break
++ 21:21:29 grep -q ms-MY /tmp/shots/language.txt
++ 21:21:29 xcrun simctl ui 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 appearance light
++ 21:21:29 limit 240 /usr/bin/xcrun simctl ui 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 appearance light
++ 21:21:29 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl ui 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 appearance light
++ 21:21:29 xcrun simctl status_bar 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 21:21:29 limit 240 /usr/bin/xcrun simctl status_bar 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 21:21:29 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl status_bar 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 21:21:29 which xcodegen
++ 21:21:30 HOMEBREW_NO_AUTO_UPDATE=1
++ 21:21:30 limit 300 brew install xcodegen
++ 21:21:30 perl -e 'alarm shift; exec @ARGV or die' 300 brew install xcodegen
+[32m==>[0m [1mDownloading bottle manifests[0m
+✔︎ Bottle Manifest xcodegen (2.49.1)
+[32m==>[0m [1mFetching downloads for: [32mxcodegen[39m[0m
+✔︎ Bottle xcodegen (2.49.1)
+[34m==>[0m [1mPouring xcodegen--2.49.1.arm64_tahoe.bottle.tar.gz[0m
+🍺  /opt/homebrew/Cellar/xcodegen/2.49.1: 38 files, 10MB
++ 21:21:45 xcodegen generate
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/install-screen-captures/install-screen-captures/ios/Captures.xcodeproj
++ 21:21:45 for build in 1 2 3
++ 21:21:45 tail -15
++ 21:21:45 limit 900 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 -derivedDataPath /tmp/dd
++ 21:21:45 perl -e 'alarm shift; exec @ARGV or die' 900 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 -derivedDataPath /tmp/dd
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+
+Copy /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks/Testing.framework /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework (in target 'UITests' from project 'Captures')
+    cd /Users/runner/work/install-screen-captures/install-screen-captures/ios
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/Testing.framework /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/Frameworks
+
+RegisterExecutionPolicyException /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest (in target 'UITests' from project 'Captures')
+    cd /Users/runner/work/install-screen-captures/install-screen-captures/ios
+    builtin-RegisterExecutionPolicyException /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest
+
+Touch /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest (in target 'UITests' from project 'Captures')
+    cd /Users/runner/work/install-screen-captures/install-screen-captures/ios
+    /usr/bin/touch -c /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app/PlugIns/UITests.xctest
+
+** TEST BUILD SUCCEEDED **
+
++ 21:24:15 ls /tmp/dd/Build/Products/UITests_iphonesimulator26.5-arm64.xctestrun
+/tmp/dd/Build/Products/UITests_iphonesimulator26.5-arm64.xctestrun
++ 21:24:15 break
+++ 21:24:15 seq 40
++ 21:24:15 for i in '$(seq 40)'
+++ 21:24:15 awk '{print int($2)}'
+++ 21:24:15 sysctl -n vm.loadavg
++ 21:24:15 '[' 218 -lt 25 ']'
++ 21:24:15 sleep 30
++ 21:24:45 for i in '$(seq 40)'
+++ 21:24:45 awk '{print int($2)}'
+++ 21:24:45 sysctl -n vm.loadavg
++ 21:24:46 '[' 205 -lt 25 ']'
++ 21:24:46 sleep 30
++ 21:25:16 for i in '$(seq 40)'
+++ 21:25:16 sysctl -n vm.loadavg
+++ 21:25:16 awk '{print int($2)}'
++ 21:25:16 '[' 191 -lt 25 ']'
++ 21:25:16 sleep 30
++ 21:25:46 for i in '$(seq 40)'
+++ 21:25:46 awk '{print int($2)}'
+++ 21:25:46 sysctl -n vm.loadavg
++ 21:25:46 '[' 134 -lt 25 ']'
++ 21:25:46 sleep 30
++ 21:26:17 for i in '$(seq 40)'
+++ 21:26:17 sysctl -n vm.loadavg
+++ 21:26:17 awk '{print int($2)}'
++ 21:26:17 '[' 106 -lt 25 ']'
++ 21:26:17 sleep 30
++ 21:26:47 for i in '$(seq 40)'
+++ 21:26:47 sysctl -n vm.loadavg
+++ 21:26:47 awk '{print int($2)}'
++ 21:26:47 '[' 126 -lt 25 ']'
++ 21:26:47 sleep 30
++ 21:27:17 for i in '$(seq 40)'
+++ 21:27:17 sysctl -n vm.loadavg
+++ 21:27:17 awk '{print int($2)}'
++ 21:27:17 '[' 93 -lt 25 ']'
++ 21:27:17 sleep 30
++ 21:27:47 for i in '$(seq 40)'
+++ 21:27:47 sysctl -n vm.loadavg
+++ 21:27:47 awk '{print int($2)}'
++ 21:27:47 '[' 113 -lt 25 ']'
++ 21:27:47 sleep 30
++ 21:28:18 for i in '$(seq 40)'
+++ 21:28:18 sysctl -n vm.loadavg
+++ 21:28:18 awk '{print int($2)}'
++ 21:28:18 '[' 124 -lt 25 ']'
++ 21:28:18 sleep 30
++ 21:28:48 for i in '$(seq 40)'
+++ 21:28:48 awk '{print int($2)}'
+++ 21:28:48 sysctl -n vm.loadavg
++ 21:28:48 '[' 133 -lt 25 ']'
++ 21:28:48 sleep 30
++ 21:29:18 for i in '$(seq 40)'
+++ 21:29:18 sysctl -n vm.loadavg
+++ 21:29:18 awk '{print int($2)}'
++ 21:29:18 '[' 123 -lt 25 ']'
++ 21:29:18 sleep 30
++ 21:29:48 for i in '$(seq 40)'
+++ 21:29:48 awk '{print int($2)}'
+++ 21:29:48 sysctl -n vm.loadavg
++ 21:29:48 '[' 126 -lt 25 ']'
++ 21:29:48 sleep 30
++ 21:30:18 for i in '$(seq 40)'
+++ 21:30:18 awk '{print int($2)}'
+++ 21:30:18 sysctl -n vm.loadavg
++ 21:30:18 '[' 130 -lt 25 ']'
++ 21:30:18 sleep 30
++ 21:30:48 for i in '$(seq 40)'
+++ 21:30:49 sysctl -n vm.loadavg
+++ 21:30:49 awk '{print int($2)}'
++ 21:30:49 '[' 111 -lt 25 ']'
++ 21:30:49 sleep 30
++ 21:31:19 for i in '$(seq 40)'
+++ 21:31:19 sysctl -n vm.loadavg
+++ 21:31:19 awk '{print int($2)}'
++ 21:31:19 '[' 127 -lt 25 ']'
++ 21:31:19 sleep 30
++ 21:31:49 for i in '$(seq 40)'
+++ 21:31:49 awk '{print int($2)}'
+++ 21:31:49 sysctl -n vm.loadavg
++ 21:31:49 '[' 114 -lt 25 ']'
++ 21:31:49 sleep 30
++ 21:32:19 for i in '$(seq 40)'
+++ 21:32:20 sysctl -n vm.loadavg
+++ 21:32:20 awk '{print int($2)}'
++ 21:32:20 '[' 85 -lt 25 ']'
++ 21:32:20 sleep 30
++ 21:32:50 for i in '$(seq 40)'
+++ 21:32:50 sysctl -n vm.loadavg
+++ 21:32:50 awk '{print int($2)}'
++ 21:32:50 '[' 71 -lt 25 ']'
++ 21:32:50 sleep 30
++ 21:33:20 for i in '$(seq 40)'
+++ 21:33:20 sysctl -n vm.loadavg
+++ 21:33:20 awk '{print int($2)}'
++ 21:33:20 '[' 57 -lt 25 ']'
++ 21:33:20 sleep 30
++ 21:33:50 for i in '$(seq 40)'
+++ 21:33:50 awk '{print int($2)}'
+++ 21:33:50 sysctl -n vm.loadavg
++ 21:33:50 '[' 61 -lt 25 ']'
++ 21:33:50 sleep 30
++ 21:34:20 for i in '$(seq 40)'
+++ 21:34:20 awk '{print int($2)}'
+++ 21:34:20 sysctl -n vm.loadavg
++ 21:34:20 '[' 40 -lt 25 ']'
++ 21:34:20 sleep 30
++ 21:34:51 for i in '$(seq 40)'
+++ 21:34:51 sysctl -n vm.loadavg
+++ 21:34:51 awk '{print int($2)}'
++ 21:34:51 '[' 35 -lt 25 ']'
++ 21:34:51 sleep 30
++ 21:35:21 for i in '$(seq 40)'
+++ 21:35:21 sysctl -n vm.loadavg
+++ 21:35:21 awk '{print int($2)}'
++ 21:35:21 '[' 30 -lt 25 ']'
++ 21:35:21 sleep 30
++ 21:35:51 for i in '$(seq 40)'
+++ 21:35:51 sysctl -n vm.loadavg
+++ 21:35:51 awk '{print int($2)}'
++ 21:35:51 '[' 25 -lt 25 ']'
++ 21:35:51 sleep 30
++ 21:36:21 for i in '$(seq 40)'
+++ 21:36:21 awk '{print int($2)}'
+++ 21:36:21 sysctl -n vm.loadavg
++ 21:36:21 '[' 26 -lt 25 ']'
++ 21:36:21 sleep 30
++ 21:36:51 for i in '$(seq 40)'
+++ 21:36:51 awk '{print int($2)}'
+++ 21:36:51 sysctl -n vm.loadavg
++ 21:36:51 '[' 23 -lt 25 ']'
++ 21:36:51 break
++ 21:36:51 uptime
+21:36  up 21 mins, 1 user, load averages: 23.63 70.17 93.39
++ 21:36:52 open_site
++ 21:36:52 sleep 25
++ 21:36:52 xcrun simctl openurl 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 https://carimakanhalal.com/
++ 21:36:52 limit 240 /usr/bin/xcrun simctl openurl 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 https://carimakanhalal.com/
++ 21:36:52 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl openurl 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 https://carimakanhalal.com/
++ 21:37:18 for try in 1 2 3 4
++ 21:37:18 sleep 3
++ 21:37:18 xcrun simctl location 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 set 3.1579,101.7116
++ 21:37:18 limit 240 /usr/bin/xcrun simctl location 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 set 3.1579,101.7116
++ 21:37:19 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl location 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 set 3.1579,101.7116
++ 21:37:22 rm -f '/tmp/shots/*.png' '/tmp/shots/0*.txt' '/tmp/shots/fail*' /tmp/shots/taps.txt
++ 21:37:25 grep -v 'Get all elements\|Checking existence'
++ 21:37:25 TEST_RUNNER_PAGE_LANG=ms
++ 21:37:25 tail -40
++ 21:37:25 limit 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 -derivedDataPath /tmp/dd
++ 21:37:26 perl -e 'alarm shift; exec @ARGV or die' 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 -derivedDataPath /tmp/dd
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+2026-12-31 21:40:19.891 xcodebuild[44242:119217] [MT] IDETestOperationsObserverDebug: 112.974 elapsed -- Testing started completed.
+2026-12-31 21:40:19.891 xcodebuild[44242:119217] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-31 21:40:19.891 xcodebuild[44242:119217] [MT] IDETestOperationsObserverDebug: 112.974 sec, +112.974 sec -- end
+Failing tests:
+	InstallTests.testInstall()
+
+** TEST EXECUTE FAILED **
+
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests "-only-testing:UITests/InstallTests" -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 -derivedDataPath /tmp/dd
+
+2026-12-31 21:38:53.682238+0000 UITests-Runner[47675:127240] [Default] Running tests...
+    t =      nans Interface orientation changed to Portrait
+Test Suite 'Selected tests' started at 2026-12-31 21:39:01.966.
+Test Suite 'UITests.xctest' started at 2026-12-31 21:39:01.968.
+Test Suite 'InstallTests' started at 2026-12-31 21:39:01.968.
+Test Case '-[UITests.InstallTests testInstall]' started.
+    t =     0.00s Start Test at 2026-12-31 21:39:01.969
+    t =     1.19s Set Up
+    t =    22.71s Find the Button (Element at index 0)
+    t =    22.80s Find the "xmark.circle.fill" Button
+    t =    22.85s Find the "xmark.circle.fill" Button
+    t =    22.90s Find the "xmark.circle.fill" Button
+    t =    22.98s Tap "xmark.circle.fill" Button
+    t =    22.98s     Wait for com.apple.mobilesafari to idle
+    t =    22.99s     Find the "xmark.circle.fill" Button
+    t =    23.03s     Check for interrupting elements affecting "xmark.circle.fill" Button
+    t =    23.25s     Synthesize event
+    t =    23.69s     Wait for com.apple.mobilesafari to idle
+    t =    42.81s Requesting snapshot of accessibility hierarchy for app with pid 43975
+    t =    43.45s Requesting snapshot of accessibility hierarchy for app with pid 43975
+/Users/runner/work/install-screen-captures/install-screen-captures/ios/UITests/InstallTests.swift:76: error: -[UITests.InstallTests testInstall] : failed - the page is not painted: 227777 bytes
+    t =    43.79s Tear Down
+Test Case '-[UITests.InstallTests testInstall]' failed (44.368 seconds).
+Test Suite 'InstallTests' failed at 2026-12-31 21:39:46.338.
+	 Executed 1 test, with 1 failure (0 unexpected) in 44.368 (44.371) seconds
+Test Suite 'UITests.xctest' failed at 2026-12-31 21:39:46.348.
+	 Executed 1 test, with 1 failure (0 unexpected) in 44.368 (44.381) seconds
+Test Suite 'Selected tests' failed at 2026-12-31 21:39:46.349.
+	 Executed 1 test, with 1 failure (0 unexpected) in 44.368 (44.383) seconds
+
+Test session results, code coverage, and logs:
+	/tmp/dd/Logs/Test/Test-UITests-2026.12.31_21-38-18-+0000.xcresult
+
+Testing started
++ 21:40:24 ls '/tmp/shots/08-*.png'
+ls: /tmp/shots/08-*.png: No such file or directory
++ 21:40:24 xcrun simctl shutdown 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:40:24 limit 240 /usr/bin/xcrun simctl shutdown 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:40:24 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl shutdown 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:40:28 xcrun simctl boot 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:40:28 limit 240 /usr/bin/xcrun simctl boot 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:40:28 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl boot 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:40:30 xcrun simctl bootstatus 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:40:30 limit 240 /usr/bin/xcrun simctl bootstatus 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
++ 21:40:30 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl bootstatus 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18
+Monitoring boot status for iPhone 17 (8AE78EEB-4FA1-45F8-B224-9DD122CDDA18).
+Device already booted, nothing to do.
+
++ 21:41:09 sleep 20
++ 21:41:30 xcrun simctl status_bar 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 21:41:30 limit 240 /usr/bin/xcrun simctl status_bar 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 21:41:30 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl status_bar 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 21:41:39 open_site
++ 21:41:39 xcrun simctl openurl 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 https://carimakanhalal.com/
++ 21:41:39 sleep 25
++ 21:41:39 limit 240 /usr/bin/xcrun simctl openurl 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 https://carimakanhalal.com/
++ 21:41:39 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl openurl 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 https://carimakanhalal.com/
++ 21:42:04 for try in 1 2 3 4
++ 21:42:04 xcrun simctl location 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 set 3.1579,101.7116
++ 21:42:04 sleep 3
++ 21:42:04 limit 240 /usr/bin/xcrun simctl location 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 set 3.1579,101.7116
++ 21:42:04 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl location 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 set 3.1579,101.7116
++ 21:42:07 rm -f /tmp/shots/00-first.png /tmp/shots/01-page.png /tmp/shots/01-page.txt '/tmp/shots/fail*' /tmp/shots/taps.txt
++ 21:42:08 TEST_RUNNER_PAGE_LANG=ms
++ 21:42:08 tail -40
++ 21:42:08 grep -v 'Get all elements\|Checking existence'
++ 21:42:08 limit 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 -derivedDataPath /tmp/dd
++ 21:42:08 perl -e 'alarm shift; exec @ARGV or die' 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 -derivedDataPath /tmp/dd
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+{ platform:iOS Simulator, arch:x86_64, id:8AE78EEB-4FA1-45F8-B224-9DD122CDDA18, OS:26.2, name:iPhone 17 }
+2026-12-31 21:47:19.615 xcodebuild[54362:147626] [MT] IDETestOperationsObserverDebug: 271.866 elapsed -- Testing started completed.
+2026-12-31 21:47:19.616 xcodebuild[54362:147626] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-31 21:47:19.616 xcodebuild[54362:147626] [MT] IDETestOperationsObserverDebug: 271.866 sec, +271.866 sec -- end
+    t =   152.75s Find the Button (Element at index 0)
+    t =   152.96s Find the "Tambah" Button
+    t =   153.11s Find the "Tambah" Button
+    t =   153.31s Find the "Tambah" Button
+    t =   153.53s Tap "Tambah" Button
+    t =   153.53s     Wait for com.apple.mobilesafari to idle
+    t =   153.53s     Find the "Tambah" Button
+    t =   153.75s     Check for interrupting elements affecting "Tambah" Button
+    t =   154.04s     Synthesize event
+    t =   154.85s     Wait for com.apple.mobilesafari to idle
+    t =   187.57s Requesting snapshot of accessibility hierarchy for app with pid 52275
+    t =   188.19s Requesting snapshot of accessibility hierarchy for app with pid 52275
+    t =   188.52s Find the Icon (Element at index 0)
+    t =   188.59s Find the "CariMakanHalal" Icon
+    t =   188.64s Find the "CariMakanHalal" Icon
+    t =   188.68s Find the "CariMakanHalal" Icon
+    t =   188.73s Tap "CariMakanHalal" Icon
+    t =   188.73s     Wait for com.apple.springboard to idle
+    t =   188.74s     Find the "CariMakanHalal" Icon
+    t =   188.78s     Check for interrupting elements affecting "CariMakanHalal" Icon
+    t =   188.83s     Synthesize event
+    t =   189.49s     Wait for com.apple.springboard to idle
+    t =   223.19s Requesting snapshot of accessibility hierarchy for app with pid 52275
+    t =   223.56s Requesting snapshot of accessibility hierarchy for app with pid 52275
+    t =   223.64s Tear Down
+Test Case '-[UITests.InstallTests testInstall]' passed (224.041 seconds).
+Test Suite 'InstallTests' passed at 2026-12-31 21:47:04.829.
+	 Executed 1 test, with 0 failures (0 unexpected) in 224.041 (224.044) seconds
+Test Suite 'UITests.xctest' passed at 2026-12-31 21:47:04.830.
+	 Executed 1 test, with 0 failures (0 unexpected) in 224.041 (224.045) seconds
+Test Suite 'Selected tests' passed at 2026-12-31 21:47:04.830.
+	 Executed 1 test, with 0 failures (0 unexpected) in 224.041 (224.047) seconds
+2026-12-31 21:47:18.713647+0000 UITests-Runner[56254:172198] [Default] Xcode took 13.77 seconds to acknowledge that testing finished.
+
+Test session results, code coverage, and logs:
+	/tmp/dd/Logs/Test/Test-UITests-2026.12.31_21-42-41-+0000.xcresult
+
+** TEST EXECUTE SUCCEEDED **
+
+Testing started
++ 21:47:28 ls /tmp/shots/08-app.png
+/tmp/shots/08-app.png
++ 21:47:28 break
++ 21:47:28 xcrun simctl io 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 screenshot /tmp/shots/zz-end.png
++ 21:47:28 limit 240 /usr/bin/xcrun simctl io 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 screenshot /tmp/shots/zz-end.png
++ 21:47:28 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl io 8AE78EEB-4FA1-45F8-B224-9DD122CDDA18 screenshot /tmp/shots/zz-end.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 4388EA7F-05CE-4AF4-BF78-1A51D06362D8 (screenID: 1, name: LCD)
+Wrote screenshot to: /tmp/shots/zz-end.png
