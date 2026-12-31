@@ -1,0 +1,14 @@
+com.android.chrome:id/negative_button | 319 1694 681 1820
+Jangan sekali-kali benarkan | 90 1496 990 1646
+com.android.chrome:id/menu_button | 954 136 1080 283
+Tetapan | 493 2073 679 2199
+Tetapan tapak | 42 2330 314 2337
+Lokasi | 189 608 311 672
+https://carimakanhalal.com | 189 1621 699 1685
+Edit | 570 1469 981 1533
+Benarkan | 196 1191 378 1255
+Tempat ini ada sijil halal? | 212 2115 866 2275
+Cuba Lagi | 63 2230 1002 2338
+com.android.chrome:id/location_bar_status_icon | 137 178 200 241
+Kebenaran | 189 554 397 618
+com.android.chrome:id/switchWidget | 915 569 1024 695
