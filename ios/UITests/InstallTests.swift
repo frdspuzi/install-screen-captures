@@ -69,7 +69,7 @@ final class InstallTests: XCTestCase {
         }
         if ProcessInfo.processInfo.environment["PAGE_LANG"] == "en", let en = find(safari, ["EN"], wait: 5) { tap(en); sleep(4) }
         if safari.state != .runningForeground { safari.activate(); sleep(15) }
-        redrawMap(safari)
+        redrawMap(safari); redrawMap(safari)  // once was not enough on iOS 26
         shot("01-page", safari)
         // A page that is there but not painted makes a very small picture.
         let page = (try? Data(contentsOf: URL(fileURLWithPath: "\(out)/01-page.png")).count) ?? 0
@@ -109,7 +109,7 @@ final class InstallTests: XCTestCase {
         shot("05-scrolled", safari)
         guard let row = find(safari, add) else { shot("fail-add", safari); return XCTFail("no Add to Home Screen") }
         tap(row)
-        sleep(12)  // the sheet is empty at first
+        sleep(30)  // the sheet is empty at first, and our icon comes last
         for _ in 0..<15 {
             if let add = find(safari, ["Add", "Tambah"], wait: 1), add.isEnabled { break }
             sleep(3)
@@ -124,6 +124,7 @@ final class InstallTests: XCTestCase {
         guard let icon = find(home, ["CariMakanHalal"], wait: 30) else { shot("fail-icon", home); return XCTFail("no icon") }
         tap(icon)
         sleep(20)
+        if XCUIApplication(bundleIdentifier: "com.apple.webapp").state != .runningForeground { tap(icon); sleep(20) }
         // The installed app has its own layout: look for the map again, and only in the app itself.
         let web = XCUIApplication(bundleIdentifier: "com.apple.webapp")
         chip = .zero; cross = .zero
