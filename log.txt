@@ -1,0 +1,1319 @@
+++ 11:08:02 dirname ios/run.sh
++ 11:08:02 cd ios
++ 11:08:02 LANG_=en
++ 11:08:02 MAJOR=27
++ 11:08:02 TEST=InstallTests
++ 11:08:02 URL=https://carimakanhalal.com/
++ 11:08:02 mkdir -p /tmp/shots
++ 11:08:02 xcodebuild -version
++ 11:08:03 xcrun simctl list devices available
++ 11:08:03 limit 240 /usr/bin/xcrun simctl list devices available
++ 11:08:03 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl list devices available
+++ 11:08:08 python3 -c '
+import json,sys
+want=['\''iPhone 17'\'','\''iPhone 16'\'','\''iPhone 18 Pro'\'','\''iPhone 17 Pro'\'']
+all=[(r,d) for r,ds in json.load(sys.stdin)['\''devices'\''].items() if '\''iOS-27-'\'' in r for d in ds]
+all=[x for x in all if x[1]['\''name'\''] in want]
+all.sort(key=lambda x:(int(x[0].split('\''-'\'')[-1]), want.index(x[1]['\''name'\''])))  # the oldest of this iOS: 26.4 does not paint
+print(all[0][1]['\''udid'\''])'
+++ 11:08:08 xcrun simctl list devices available -j
+++ 11:08:08 limit 240 /usr/bin/xcrun simctl list devices available -j
+++ 11:08:08 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl list devices available -j
++ 11:08:08 UDID=67A19394-84B0-410F-B0E3-A58B4380B622
++ 11:08:08 '[' en = ms ']'
++ 11:08:08 LOCALE=en_MY
++ 11:08:08 CODE=en-MY
++ 11:08:08 PREFS=/Users/runner/Library/Developer/CoreSimulator/Devices/67A19394-84B0-410F-B0E3-A58B4380B622/data/Library/Preferences
++ 11:08:08 mkdir -p /Users/runner/Library/Developer/CoreSimulator/Devices/67A19394-84B0-410F-B0E3-A58B4380B622/data/Library/Preferences
++ 11:08:08 defaults write /Users/runner/Library/Developer/CoreSimulator/Devices/67A19394-84B0-410F-B0E3-A58B4380B622/data/Library/Preferences/.GlobalPreferences.plist AppleLanguages -array en-MY
++ 11:08:08 defaults write /Users/runner/Library/Developer/CoreSimulator/Devices/67A19394-84B0-410F-B0E3-A58B4380B622/data/Library/Preferences/.GlobalPreferences.plist AppleLocale -string en_MY
++ 11:08:09 HOMEBREW_NO_AUTO_UPDATE=1
++ 11:08:09 limit 600 brew install mitmproxy
++ 11:08:09 perl -e 'alarm shift; exec @ARGV or die' 600 brew install mitmproxy
+[32m==>[0m [1mFetching downloads for: [32mmitmproxy[39m[0m
+✔︎ Cask mitmproxy (12.3.1)
+[32m==>[0m [1mInstalling Cask [32mmitmproxy[39m[0m
+[34m==>[0m [1mLinking Binary 'mitmdump' to '/opt/homebrew/bin/mitmdump'[0m
+[34m==>[0m [1mLinking Binary 'mitmproxy' to '/opt/homebrew/bin/mitmproxy'[0m
+[34m==>[0m [1mLinking Binary 'mitmweb' to '/opt/homebrew/bin/mitmweb'[0m
+🍺  mitmproxy was successfully installed!
++ 11:08:18 mitmdump -q -p 8080 --allow-hosts '^carimakanhalal\.com' -s /Users/runner/work/install-screen-captures/install-screen-captures/ios/head.py
+++ 11:08:18 seq 30
++ 11:08:18 for i in '$(seq 30)'
++ 11:08:18 '[' -f /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem ']'
++ 11:08:18 sleep 2
++ 11:08:20 for i in '$(seq 30)'
++ 11:08:20 '[' -f /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem ']'
++ 11:08:20 nc -z 127.0.0.1 8080
+Connection to 127.0.0.1 port 8080 [tcp/http-alt] succeeded!
++ 11:08:20 break
+++ 11:08:20 networksetup -listnetworkserviceorder
++++ 11:08:20 awk '/interface:/{print $2}'
++++ 11:08:20 route -n get default
+++ 11:08:20 head -1
+++ 11:08:20 sed 's/^([0-9]*) //'
+++ 11:08:20 grep -B1 'Device: en0)'
++ 11:08:20 NET=Ethernet
++ 11:08:20 sudo networksetup -setwebproxy Ethernet 127.0.0.1 8080
++ 11:08:20 sudo networksetup -setsecurewebproxy Ethernet 127.0.0.1 8080
++ 11:08:20 limit 900 /usr/bin/xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 11:08:20 perl -e 'alarm shift; exec @ARGV or die' 900 /usr/bin/xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 11:08:24 limit 900 /usr/bin/xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
++ 11:08:24 perl -e 'alarm shift; exec @ARGV or die' 900 /usr/bin/xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
+Monitoring boot status for iPhone 17 (67A19394-84B0-410F-B0E3-A58B4380B622).
+Device already booted, nothing to do.
+
++ 11:12:07 xcrun simctl keychain 67A19394-84B0-410F-B0E3-A58B4380B622 add-root-cert /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem
++ 11:12:07 limit 240 /usr/bin/xcrun simctl keychain 67A19394-84B0-410F-B0E3-A58B4380B622 add-root-cert /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem
++ 11:12:07 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl keychain 67A19394-84B0-410F-B0E3-A58B4380B622 add-root-cert /Users/runner/.mitmproxy/mitmproxy-ca-cert.pem
++ 11:12:12 xcrun simctl spawn 67A19394-84B0-410F-B0E3-A58B4380B622 defaults read 'Apple Global Domain' AppleLanguages
++ 11:12:12 limit 240 /usr/bin/xcrun simctl spawn 67A19394-84B0-410F-B0E3-A58B4380B622 defaults read 'Apple Global Domain' AppleLanguages
++ 11:12:12 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl spawn 67A19394-84B0-410F-B0E3-A58B4380B622 defaults read 'Apple Global Domain' AppleLanguages
+(
+    "en-US"
+)
++ 11:13:30 xcrun simctl ui 67A19394-84B0-410F-B0E3-A58B4380B622 appearance light
++ 11:13:30 limit 240 /usr/bin/xcrun simctl ui 67A19394-84B0-410F-B0E3-A58B4380B622 appearance light
++ 11:13:30 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl ui 67A19394-84B0-410F-B0E3-A58B4380B622 appearance light
++ 11:13:36 xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 11:13:36 limit 240 /usr/bin/xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 11:13:36 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 11:13:41 which xcodegen
++ 11:13:42 HOMEBREW_NO_AUTO_UPDATE=1
++ 11:13:42 limit 300 brew install xcodegen
++ 11:13:42 perl -e 'alarm shift; exec @ARGV or die' 300 brew install xcodegen
+[32m==>[0m [1mDownloading bottle manifests[0m
+✔︎ Bottle Manifest xcodegen (2.49.1)
+[32m==>[0m [1mFetching downloads for: [32mxcodegen[39m[0m
+✔︎ Bottle xcodegen (2.49.1)
+[34m==>[0m [1mPouring xcodegen--2.49.1.arm64_golden_gate.bottle.tar.gz[0m
+🍺  /opt/homebrew/Cellar/xcodegen/2.49.1: 38 files, 10MB
++ 11:14:08 xcodegen generate
+⚙️  Generating plists...
+⚙️  Generating project...
+⚙️  Writing project...
+Created project at /Users/runner/work/install-screen-captures/install-screen-captures/ios/Captures.xcodeproj
++ 11:14:09 for build in 1 2 3
++ 11:14:09 tail -15
++ 11:14:09 limit 900 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
++ 11:14:09 perl -e 'alarm shift; exec @ARGV or die' 900 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
+ios/run.sh: line 5:  3099 Alarm clock: 14         perl -e 'alarm shift; exec @ARGV or die' "$@"
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd/SDKExplicitPrecompiledModules/XPC-4EID01GM5NCVNB08J7JZSBK5K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd/SDKExplicitPrecompiledModules/os-EJLXLTPKH9HY9E3IUME98R16K.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd/SDKExplicitPrecompiledModules/CoreAudioTypes-DT3Y29OF46A0O39NI0PH48M2M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd/SDKExplicitPrecompiledModules/CFNetwork-8XSOG413NQIG7ON0BLR3SLCL7.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd/SDKExplicitPrecompiledModules/Security-8MVG4R53SIQM6LPU6U00Z79ZG.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd/SDKExplicitPrecompiledModules/CoreGraphics-92957G8Y6WITDI5FQX42NY199.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd/SDKExplicitPrecompiledModules/CoreAudio-B26Y61AHM1GIFKTQYFWRX6D3N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/dd/SDKExplicitPrecompiledModules/Foundation-XAXRE86OBYRFGKJYSFJWK4N5.pcm
++ 11:29:15 ls '/tmp/dd/Build/Products/*.xctestrun'
+ls: /tmp/dd/Build/Products/*.xctestrun: No such file or directory
++ 11:29:20 for build in 1 2 3
++ 11:29:21 limit 900 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
++ 11:29:22 tail -15
++ 11:29:23 perl -e 'alarm shift; exec @ARGV or die' 900 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
+2026-12-31 11:36:54.002 xcodebuild[3776:20843] Writing error result bundle to /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/ResultBundle_2026-31-12_11-36-0053.xcresult
+xcodebuild: error: Unable to find a device matching the provided destination specifier:
+		{ id:67A19394-84B0-410F-B0E3-A58B4380B622 }
+
+	The requested device could not be found because no available devices matched the request.
+
+	Destinations compatible with the "UITests" scheme:
+		{ platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:4cf5e377869b8e4efcbd8aa08b838f335db3ed8a, name:My Mac }
+		{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+		{ platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+
+	Destinations incompatible with the "UITests" scheme:
+		{ platform:macOS, arch:arm64e, id:4cf5e377869b8e4efcbd8aa08b838f335db3ed8a, name:My Mac, error:My Mac’s macOS platform doesn’t match Host.app’s supported platforms. You can change Host.app’s Base SDK or Supported Platforms to support My Mac. }
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
+
++ 11:37:53 ls '/tmp/dd/Build/Products/*.xctestrun'
+ls: /tmp/dd/Build/Products/*.xctestrun: No such file or directory
++ 11:37:54 for build in 1 2 3
++ 11:37:55 limit 900 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
++ 11:37:55 tail -15
++ 11:37:56 perl -e 'alarm shift; exec @ARGV or die' 900 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
+2026-12-31 11:48:03.441 xcodebuild[4283:24569] Writing error result bundle to /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/ResultBundle_2026-31-12_11-48-0003.xcresult
+xcodebuild: error: Unable to find a device matching the provided destination specifier:
+		{ id:67A19394-84B0-410F-B0E3-A58B4380B622 }
+
+	The requested device could not be found because no available devices matched the request.
+
+	Destinations compatible with the "UITests" scheme:
+		{ platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:4cf5e377869b8e4efcbd8aa08b838f335db3ed8a, name:My Mac }
+		{ platform:iOS, id:dvtdevice-DVTiPhonePlaceholder-iphoneos:placeholder, name:Any iOS Device }
+		{ platform:iOS Simulator, id:dvtdevice-DVTiOSDeviceSimulatorPlaceholder-iphonesimulator:placeholder, name:Any iOS Simulator Device }
+
+	Destinations incompatible with the "UITests" scheme:
+		{ platform:macOS, arch:arm64e, id:4cf5e377869b8e4efcbd8aa08b838f335db3ed8a, name:My Mac, error:My Mac’s macOS platform doesn’t match Host.app’s supported platforms. You can change Host.app’s Base SDK or Supported Platforms to support My Mac. }
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
+
++ 12:10:39 ls '/tmp/dd/Build/Products/*.xctestrun'
+ls: /tmp/dd/Build/Products/*.xctestrun: No such file or directory
+++ 12:10:39 seq 40
++ 12:10:41 for i in '$(seq 40)'
+++ 12:10:42 sysctl -n vm.loadavg
+++ 12:10:42 awk '{print int($2)}'
++ 12:10:42 '[' 521 -lt 25 ']'
++ 12:10:43 sleep 30
++ 12:11:18 for i in '$(seq 40)'
+++ 12:11:23 sysctl -n vm.loadavg
+++ 12:11:25 awk '{print int($2)}'
++ 12:11:32 '[' 517 -lt 25 ']'
++ 12:11:32 sleep 30
++ 12:12:06 for i in '$(seq 40)'
+++ 12:12:07 sysctl -n vm.loadavg
+++ 12:12:07 awk '{print int($2)}'
++ 12:12:10 '[' 519 -lt 25 ']'
++ 12:12:10 sleep 30
++ 12:12:42 for i in '$(seq 40)'
+++ 12:12:43 sysctl -n vm.loadavg
+++ 12:12:43 awk '{print int($2)}'
++ 12:12:47 '[' 511 -lt 25 ']'
++ 12:12:48 sleep 30
++ 12:13:21 for i in '$(seq 40)'
+++ 12:13:25 sysctl -n vm.loadavg
+++ 12:13:25 awk '{print int($2)}'
++ 12:13:26 '[' 513 -lt 25 ']'
++ 12:13:27 sleep 30
++ 12:14:01 for i in '$(seq 40)'
+++ 12:14:04 sysctl -n vm.loadavg
+++ 12:14:04 awk '{print int($2)}'
++ 12:14:11 '[' 519 -lt 25 ']'
++ 12:14:13 sleep 30
++ 12:14:51 for i in '$(seq 40)'
+++ 12:14:54 sysctl -n vm.loadavg
+++ 12:14:54 awk '{print int($2)}'
++ 12:14:58 '[' 522 -lt 25 ']'
++ 12:15:04 sleep 30
++ 12:15:38 for i in '$(seq 40)'
+++ 12:15:42 sysctl -n vm.loadavg
+++ 12:15:43 awk '{print int($2)}'
++ 12:15:44 '[' 532 -lt 25 ']'
++ 12:15:46 sleep 30
++ 12:16:19 for i in '$(seq 40)'
+++ 12:16:22 sysctl -n vm.loadavg
+++ 12:16:22 awk '{print int($2)}'
++ 12:16:23 '[' 527 -lt 25 ']'
++ 12:16:24 sleep 30
++ 12:16:55 for i in '$(seq 40)'
+++ 12:16:58 awk '{print int($2)}'
+++ 12:16:58 sysctl -n vm.loadavg
++ 12:16:59 '[' 518 -lt 25 ']'
++ 12:17:01 sleep 30
++ 12:17:34 for i in '$(seq 40)'
+++ 12:17:35 sysctl -n vm.loadavg
+++ 12:17:35 awk '{print int($2)}'
++ 12:17:37 '[' 506 -lt 25 ']'
++ 12:17:38 sleep 30
++ 12:18:11 for i in '$(seq 40)'
+++ 12:18:12 awk '{print int($2)}'
+++ 12:18:12 sysctl -n vm.loadavg
++ 12:18:14 '[' 516 -lt 25 ']'
++ 12:18:15 sleep 30
++ 12:18:46 for i in '$(seq 40)'
+++ 12:18:47 awk '{print int($2)}'
+++ 12:18:47 sysctl -n vm.loadavg
++ 12:18:50 '[' 528 -lt 25 ']'
++ 12:18:50 sleep 30
++ 12:19:24 for i in '$(seq 40)'
+++ 12:19:41 awk '{print int($2)}'
+++ 12:19:41 sysctl -n vm.loadavg
++ 12:19:52 '[' 539 -lt 25 ']'
++ 12:19:54 sleep 30
++ 12:20:28 for i in '$(seq 40)'
+++ 12:20:32 sysctl -n vm.loadavg
+++ 12:20:33 awk '{print int($2)}'
++ 12:20:37 '[' 557 -lt 25 ']'
++ 12:20:40 sleep 30
++ 12:21:18 for i in '$(seq 40)'
+++ 12:21:20 sysctl -n vm.loadavg
+++ 12:21:22 awk '{print int($2)}'
++ 12:21:23 '[' 576 -lt 25 ']'
++ 12:21:24 sleep 30
++ 12:21:56 for i in '$(seq 40)'
+++ 12:21:59 awk '{print int($2)}'
+++ 12:22:01 sysctl -n vm.loadavg
++ 12:22:02 '[' 594 -lt 25 ']'
++ 12:22:04 sleep 30
++ 12:22:35 for i in '$(seq 40)'
+++ 12:22:40 sysctl -n vm.loadavg
+++ 12:22:40 awk '{print int($2)}'
++ 12:22:43 '[' 616 -lt 25 ']'
++ 12:22:44 sleep 30
++ 12:23:19 for i in '$(seq 40)'
+++ 12:23:24 sysctl -n vm.loadavg
+++ 12:23:27 awk '{print int($2)}'
++ 12:23:36 '[' 647 -lt 25 ']'
++ 12:23:39 sleep 30
++ 12:24:15 for i in '$(seq 40)'
+++ 12:24:22 sysctl -n vm.loadavg
+++ 12:24:23 awk '{print int($2)}'
++ 12:24:32 '[' 675 -lt 25 ']'
++ 12:24:36 sleep 30
++ 12:25:17 for i in '$(seq 40)'
+++ 12:25:24 sysctl -n vm.loadavg
+++ 12:25:24 awk '{print int($2)}'
++ 12:25:36 '[' 689 -lt 25 ']'
++ 12:25:37 sleep 30
++ 12:26:09 for i in '$(seq 40)'
+++ 12:26:16 awk '{print int($2)}'
+++ 12:26:16 sysctl -n vm.loadavg
++ 12:26:25 '[' 689 -lt 25 ']'
++ 12:26:35 sleep 30
++ 12:27:07 for i in '$(seq 40)'
+++ 12:27:08 sysctl -n vm.loadavg
+++ 12:27:08 awk '{print int($2)}'
++ 12:27:10 '[' 683 -lt 25 ']'
++ 12:27:10 sleep 30
++ 12:27:42 for i in '$(seq 40)'
+++ 12:27:45 sysctl -n vm.loadavg
+++ 12:27:46 awk '{print int($2)}'
++ 12:27:55 '[' 678 -lt 25 ']'
++ 12:27:56 sleep 30
++ 12:28:29 for i in '$(seq 40)'
+++ 12:28:31 sysctl -n vm.loadavg
+++ 12:28:30 awk '{print int($2)}'
++ 12:28:32 '[' 680 -lt 25 ']'
++ 12:28:33 sleep 30
++ 12:29:08 for i in '$(seq 40)'
+++ 12:29:14 awk '{print int($2)}'
+++ 12:29:14 sysctl -n vm.loadavg
++ 12:29:16 '[' 682 -lt 25 ']'
++ 12:29:17 sleep 30
++ 12:29:49 for i in '$(seq 40)'
+++ 12:29:51 sysctl -n vm.loadavg
+++ 12:29:52 awk '{print int($2)}'
++ 12:29:58 '[' 682 -lt 25 ']'
++ 12:30:00 sleep 30
++ 12:30:35 for i in '$(seq 40)'
+++ 12:30:41 sysctl -n vm.loadavg
+++ 12:30:41 awk '{print int($2)}'
++ 12:30:49 '[' 681 -lt 25 ']'
++ 12:30:51 sleep 30
++ 12:31:24 for i in '$(seq 40)'
+++ 12:31:25 sysctl -n vm.loadavg
+++ 12:31:25 awk '{print int($2)}'
++ 12:31:26 '[' 680 -lt 25 ']'
++ 12:31:28 sleep 30
++ 12:32:13 for i in '$(seq 40)'
+++ 12:32:17 sysctl -n vm.loadavg
+++ 12:32:18 awk '{print int($2)}'
++ 12:32:18 '[' 684 -lt 25 ']'
++ 12:32:25 sleep 30
++ 12:32:59 for i in '$(seq 40)'
+++ 12:33:01 awk '{print int($2)}'
+++ 12:33:01 sysctl -n vm.loadavg
++ 12:33:03 '[' 683 -lt 25 ']'
++ 12:33:08 sleep 30
++ 12:33:48 for i in '$(seq 40)'
+++ 12:33:51 sysctl -n vm.loadavg
+++ 12:33:51 awk '{print int($2)}'
++ 12:33:56 '[' 673 -lt 25 ']'
++ 12:33:58 sleep 30
++ 12:34:30 for i in '$(seq 40)'
+++ 12:34:33 awk '{print int($2)}'
+++ 12:34:34 sysctl -n vm.loadavg
++ 12:34:39 '[' 668 -lt 25 ']'
++ 12:34:42 sleep 30
++ 12:35:15 for i in '$(seq 40)'
+++ 12:35:16 sysctl -n vm.loadavg
+++ 12:35:17 awk '{print int($2)}'
++ 12:35:19 '[' 661 -lt 25 ']'
++ 12:35:20 sleep 30
++ 12:36:00 for i in '$(seq 40)'
+++ 12:36:04 sysctl -n vm.loadavg
+++ 12:36:05 awk '{print int($2)}'
++ 12:36:09 '[' 660 -lt 25 ']'
++ 12:36:11 sleep 30
++ 12:36:42 for i in '$(seq 40)'
+++ 12:36:42 sysctl -n vm.loadavg
+++ 12:36:42 awk '{print int($2)}'
++ 12:36:43 '[' 645 -lt 25 ']'
++ 12:36:43 sleep 30
++ 12:37:15 for i in '$(seq 40)'
+++ 12:37:15 sysctl -n vm.loadavg
+++ 12:37:15 awk '{print int($2)}'
++ 12:37:16 '[' 625 -lt 25 ']'
++ 12:37:17 sleep 30
++ 12:37:48 for i in '$(seq 40)'
+++ 12:37:48 sysctl -n vm.loadavg
+++ 12:37:49 awk '{print int($2)}'
++ 12:37:50 '[' 612 -lt 25 ']'
++ 12:37:50 sleep 30
++ 12:38:22 for i in '$(seq 40)'
+++ 12:38:22 sysctl -n vm.loadavg
+++ 12:38:23 awk '{print int($2)}'
++ 12:38:23 '[' 604 -lt 25 ']'
++ 12:38:24 sleep 30
++ 12:38:54 for i in '$(seq 40)'
+++ 12:38:55 awk '{print int($2)}'
+++ 12:38:55 sysctl -n vm.loadavg
++ 12:38:56 '[' 583 -lt 25 ']'
++ 12:38:56 sleep 30
++ 12:39:33 uptime
+12:39  up  1:33, 1 user, load averages: 594.31 628.94 613.88
++ 12:39:41 open_site
++ 12:39:41 sleep 25
++ 12:39:41 xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 12:39:43 limit 240 /usr/bin/xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 12:39:46 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 12:40:08 for try in 1 2 3 4
++ 12:40:08 sleep 3
++ 12:40:08 xcrun simctl location 67A19394-84B0-410F-B0E3-A58B4380B622 set 3.1579,101.7116
++ 12:40:08 limit 240 /usr/bin/xcrun simctl location 67A19394-84B0-410F-B0E3-A58B4380B622 set 3.1579,101.7116
++ 12:40:08 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl location 67A19394-84B0-410F-B0E3-A58B4380B622 set 3.1579,101.7116
++ 12:40:11 rm -f '/tmp/shots/*.png' '/tmp/shots/0*.txt' '/tmp/shots/fail*' /tmp/shots/taps.txt
++ 12:40:11 TEST_RUNNER_PAGE_LANG=en
++ 12:40:11 grep -v 'Get all elements\|Checking existence'
++ 12:40:11 tail -40
++ 12:40:11 limit 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
++ 12:40:12 perl -e 'alarm shift; exec @ARGV or die' 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
+2026-12-31 12:41:15.089 xcodebuild[8783:43130] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 12:41:15.378 xcodebuild[8783:43130] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 12:41:15.386 xcodebuild[8783:43130] [MT] IDELaunchReport: 6dbc58f8b2695c40:6dbc58f8b2696200:Launching UITests Finished with error: Simulator device failed to install the application.
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    DVTErrorCreationDateKey = "2026-12-31 12:41:15 +0000";
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    SimCallingSelector = "installApplication:withOptions:installationInfo:error:";
+    SourceFileLine = 778;
+}
+--
+Failed to get bundle ID from /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    SourceFileLine = 778;
+}
+--
+
+2026-12-31 12:41:15.390 xcodebuild[8783:43130] [MT] IDELaunchReport: 6dbc58f8b2695c40:6dbc58f8b2696200:Launching UITests com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "67A19394-84B0-410F-B0E3-A58B4380B622";
+    "device_model" = "iPhone18,3";
+    "device_osBuild" = "27.0 (24A434)";
+    "device_osBuild_monotonic" = 24000434000000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone18,3";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 253;
+    "operation_errorCode" = 13;
+    "operation_errorDomain" = IXErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDELaunchiPhoneSimulatorLauncher;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 1;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 64;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_runnable_productType" = "com.apple.product-type.application";
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.1";
+    "sdk_osVersion" = "27.1";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+}
+2026-12-31 12:41:15.390 xcodebuild[8783:43130] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 12:41:15.398 xcodebuild[8783:43130] [MT] IDELaunchReport: 6dbc58f8b2695c40:6dbc58f8b2695c40: Finished with error: Simulator device failed to install the application.
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    DVTErrorCreationDateKey = "2026-12-31 12:41:15 +0000";
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    SimCallingSelector = "installApplication:withOptions:installationInfo:error:";
+    SourceFileLine = 778;
+}
+--
+Failed to get bundle ID from /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    SourceFileLine = 778;
+}
+--
+
+2026-12-31 12:41:15.401 xcodebuild[8783:43130] [MT] IDELaunchReport: 6dbc58f8b2695c40:6dbc58f8b2695c40: com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "67A19394-84B0-410F-B0E3-A58B4380B622";
+    "device_model" = "iPhone18,3";
+    "device_osBuild" = "27.0 (24A434)";
+    "device_osBuild_monotonic" = 24000434000000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone18,3";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 437;
+    "operation_errorCode" = 13;
+    "operation_errorDomain" = IXErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDERunOperationWorkerGroup;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 1;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 64;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_runnable_productType" = "com.apple.product-type.application";
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.1";
+    "sdk_osVersion" = "27.1";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+}
+2026-12-31 12:43:05.043 xcodebuild[8783:43130] [MT] IDETestOperationsObserverDebug: 115.461 elapsed -- Testing started completed.
+2026-12-31 12:43:05.044 xcodebuild[8783:43130] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-31 12:43:05.044 xcodebuild[8783:43130] [MT] IDETestOperationsObserverDebug: 115.466 sec, +115.466 sec -- end
+Testing failed:
+	Simulator device failed to install the application.
+	UITests-Runner encountered an error (Failed to install or launch the test runner. (Underlying Error: Simulator device failed to install the application. Missing bundle ID. (Underlying Error: Failed to get bundle ID from /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app. Missing bundle ID.)))
+
+** TEST EXECUTE FAILED **
+
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests "-only-testing:UITests/InstallTests" -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
+
+
+
+*** If you believe this error represents a bug, please attach the result bundle at /tmp/dd/Logs/Test/Test-UITests-2026.12.31_12-41-05-+0000.xcresult
+
+
+Test session results, code coverage, and logs:
+	/tmp/dd/Logs/Test/Test-UITests-2026.12.31_12-41-05-+0000.xcresult
+
+Testing started
++ 12:43:07 ls '/tmp/shots/08-*.png'
+ls: /tmp/shots/08-*.png: No such file or directory
++ 12:43:07 xcrun simctl shutdown 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:43:07 limit 240 /usr/bin/xcrun simctl shutdown 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:43:07 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl shutdown 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:43:12 xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:43:12 limit 240 /usr/bin/xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:43:12 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:43:43 xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:43:43 limit 240 /usr/bin/xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:43:44 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
+Monitoring boot status for iPhone 17 (67A19394-84B0-410F-B0E3-A58B4380B622).
+Device already booted, nothing to do.
+
++ 12:45:36 sleep 20
++ 12:45:56 xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 12:45:56 limit 240 /usr/bin/xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 12:45:56 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 12:46:06 open_site
++ 12:46:06 xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 12:46:06 sleep 25
++ 12:46:06 limit 240 /usr/bin/xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 12:46:06 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 12:46:32 for try in 1 2 3 4
++ 12:46:33 sleep 3
++ 12:46:33 xcrun simctl location 67A19394-84B0-410F-B0E3-A58B4380B622 set 3.1579,101.7116
++ 12:46:35 limit 240 /usr/bin/xcrun simctl location 67A19394-84B0-410F-B0E3-A58B4380B622 set 3.1579,101.7116
++ 12:46:36 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl location 67A19394-84B0-410F-B0E3-A58B4380B622 set 3.1579,101.7116
++ 12:46:40 rm -f '/tmp/shots/*.png' '/tmp/shots/0*.txt' '/tmp/shots/fail*' /tmp/shots/taps.txt
++ 12:46:40 TEST_RUNNER_PAGE_LANG=en
++ 12:46:40 grep -v 'Get all elements\|Checking existence'
++ 12:46:40 tail -40
++ 12:46:40 limit 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
++ 12:46:41 perl -e 'alarm shift; exec @ARGV or die' 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
+2026-12-31 12:47:20.478 xcodebuild[14414:61198] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 12:47:20.525 xcodebuild[14414:61198] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 12:47:20.526 xcodebuild[14414:61198] [MT] IDELaunchReport: 5372774cc8c0dd00:5372774cc8c0e1c0:Launching UITests Finished with error: Simulator device failed to install the application.
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    DVTErrorCreationDateKey = "2026-12-31 12:47:20 +0000";
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    SimCallingSelector = "installApplication:withOptions:installationInfo:error:";
+    SourceFileLine = 778;
+}
+--
+Failed to get bundle ID from /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    SourceFileLine = 778;
+}
+--
+
+2026-12-31 12:47:20.526 xcodebuild[14414:61198] [MT] IDELaunchReport: 5372774cc8c0dd00:5372774cc8c0e1c0:Launching UITests com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "67A19394-84B0-410F-B0E3-A58B4380B622";
+    "device_model" = "iPhone18,3";
+    "device_osBuild" = "27.0 (24A434)";
+    "device_osBuild_monotonic" = 24000434000000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone18,3";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 45;
+    "operation_errorCode" = 13;
+    "operation_errorDomain" = IXErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDELaunchiPhoneSimulatorLauncher;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 1;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 64;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_runnable_productType" = "com.apple.product-type.application";
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.1";
+    "sdk_osVersion" = "27.1";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+}
+2026-12-31 12:47:20.526 xcodebuild[14414:61198] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 12:47:20.527 xcodebuild[14414:61198] [MT] IDELaunchReport: 5372774cc8c0dd00:5372774cc8c0dd00: Finished with error: Simulator device failed to install the application.
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    DVTErrorCreationDateKey = "2026-12-31 12:47:20 +0000";
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    SimCallingSelector = "installApplication:withOptions:installationInfo:error:";
+    SourceFileLine = 778;
+}
+--
+Failed to get bundle ID from /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    SourceFileLine = 778;
+}
+--
+
+2026-12-31 12:47:20.527 xcodebuild[14414:61198] [MT] IDELaunchReport: 5372774cc8c0dd00:5372774cc8c0dd00: com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "67A19394-84B0-410F-B0E3-A58B4380B622";
+    "device_model" = "iPhone18,3";
+    "device_osBuild" = "27.0 (24A434)";
+    "device_osBuild_monotonic" = 24000434000000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone18,3";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 143;
+    "operation_errorCode" = 13;
+    "operation_errorDomain" = IXErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDERunOperationWorkerGroup;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 1;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 64;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_runnable_productType" = "com.apple.product-type.application";
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.1";
+    "sdk_osVersion" = "27.1";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+}
+2026-12-31 12:48:41.594 xcodebuild[14414:61198] [MT] IDETestOperationsObserverDebug: 94.903 elapsed -- Testing started completed.
+2026-12-31 12:48:41.597 xcodebuild[14414:61198] [MT] IDETestOperationsObserverDebug: 0.001 sec, +0.001 sec -- start
+2026-12-31 12:48:41.597 xcodebuild[14414:61198] [MT] IDETestOperationsObserverDebug: 94.903 sec, +94.902 sec -- end
+Testing failed:
+	Simulator device failed to install the application.
+	UITests-Runner encountered an error (Failed to install or launch the test runner. (Underlying Error: Simulator device failed to install the application. Missing bundle ID. (Underlying Error: Failed to get bundle ID from /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app. Missing bundle ID.)))
+
+** TEST EXECUTE FAILED **
+
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests "-only-testing:UITests/InstallTests" -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
+
+
+
+*** If you believe this error represents a bug, please attach the result bundle at /tmp/dd/Logs/Test/Test-UITests-2026.12.31_12-47-05-+0000.xcresult
+
+
+Test session results, code coverage, and logs:
+	/tmp/dd/Logs/Test/Test-UITests-2026.12.31_12-47-05-+0000.xcresult
+
+Testing started
++ 12:49:02 ls '/tmp/shots/08-*.png'
+ls: /tmp/shots/08-*.png: No such file or directory
++ 12:49:02 xcrun simctl shutdown 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:49:03 limit 240 /usr/bin/xcrun simctl shutdown 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:49:03 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl shutdown 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:49:11 xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:49:11 limit 240 /usr/bin/xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:49:11 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:49:22 xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:49:24 limit 240 /usr/bin/xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:49:26 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
+Monitoring boot status for iPhone 17 (67A19394-84B0-410F-B0E3-A58B4380B622).
+Device already booted, nothing to do.
+
++ 12:51:29 sleep 20
++ 12:51:49 xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 12:51:49 limit 240 /usr/bin/xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 12:51:49 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 12:51:54 open_site
++ 12:51:54 sleep 25
++ 12:51:54 xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 12:51:54 limit 240 /usr/bin/xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 12:51:54 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 12:52:19 for try in 1 2 3 4
++ 12:52:19 sleep 3
++ 12:52:19 xcrun simctl location 67A19394-84B0-410F-B0E3-A58B4380B622 set 3.1579,101.7116
++ 12:52:20 limit 240 /usr/bin/xcrun simctl location 67A19394-84B0-410F-B0E3-A58B4380B622 set 3.1579,101.7116
++ 12:52:20 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl location 67A19394-84B0-410F-B0E3-A58B4380B622 set 3.1579,101.7116
++ 12:52:23 rm -f '/tmp/shots/*.png' '/tmp/shots/0*.txt' '/tmp/shots/fail*' /tmp/shots/taps.txt
++ 12:52:23 TEST_RUNNER_PAGE_LANG=en
++ 12:52:23 grep -v 'Get all elements\|Checking existence'
++ 12:52:23 tail -40
++ 12:52:23 limit 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
++ 12:52:23 perl -e 'alarm shift; exec @ARGV or die' 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
+2026-12-31 12:53:08.129 xcodebuild[18404:74497] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 12:53:08.227 xcodebuild[18404:74497] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 12:53:08.231 xcodebuild[18404:74497] [MT] IDELaunchReport: 42c91f32fa151e00:42c91f32fa152200:Launching UITests Finished with error: Simulator device failed to install the application.
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    DVTErrorCreationDateKey = "2026-12-31 12:53:08 +0000";
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    SimCallingSelector = "installApplication:withOptions:installationInfo:error:";
+    SourceFileLine = 778;
+}
+--
+Failed to get bundle ID from /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    SourceFileLine = 778;
+}
+--
+
+2026-12-31 12:53:08.251 xcodebuild[18404:74497] [MT] IDELaunchReport: 42c91f32fa151e00:42c91f32fa152200:Launching UITests com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "67A19394-84B0-410F-B0E3-A58B4380B622";
+    "device_model" = "iPhone18,3";
+    "device_osBuild" = "27.0 (24A434)";
+    "device_osBuild_monotonic" = 24000434000000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone18,3";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 96;
+    "operation_errorCode" = 13;
+    "operation_errorDomain" = IXErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDELaunchiPhoneSimulatorLauncher;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 1;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 64;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_runnable_productType" = "com.apple.product-type.application";
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.1";
+    "sdk_osVersion" = "27.1";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+}
+2026-12-31 12:53:08.257 xcodebuild[18404:74497] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 12:53:08.263 xcodebuild[18404:74497] [MT] IDELaunchReport: 42c91f32fa151e00:42c91f32fa151e00: Finished with error: Simulator device failed to install the application.
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    DVTErrorCreationDateKey = "2026-12-31 12:53:08 +0000";
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    SimCallingSelector = "installApplication:withOptions:installationInfo:error:";
+    SourceFileLine = 778;
+}
+--
+Failed to get bundle ID from /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    SourceFileLine = 778;
+}
+--
+
+2026-12-31 12:53:08.263 xcodebuild[18404:74497] [MT] IDELaunchReport: 42c91f32fa151e00:42c91f32fa151e00: com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "67A19394-84B0-410F-B0E3-A58B4380B622";
+    "device_model" = "iPhone18,3";
+    "device_osBuild" = "27.0 (24A434)";
+    "device_osBuild_monotonic" = 24000434000000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone18,3";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 143;
+    "operation_errorCode" = 13;
+    "operation_errorDomain" = IXErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDERunOperationWorkerGroup;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 1;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 64;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_runnable_productType" = "com.apple.product-type.application";
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.1";
+    "sdk_osVersion" = "27.1";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+}
+2026-12-31 12:54:33.163 xcodebuild[18404:74497] [MT] IDETestOperationsObserverDebug: 89.634 elapsed -- Testing started completed.
+2026-12-31 12:54:33.163 xcodebuild[18404:74497] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-31 12:54:33.163 xcodebuild[18404:74497] [MT] IDETestOperationsObserverDebug: 89.634 sec, +89.634 sec -- end
+Testing failed:
+	Simulator device failed to install the application.
+	UITests-Runner encountered an error (Failed to install or launch the test runner. (Underlying Error: Simulator device failed to install the application. Missing bundle ID. (Underlying Error: Failed to get bundle ID from /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app. Missing bundle ID.)))
+
+** TEST EXECUTE FAILED **
+
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests "-only-testing:UITests/InstallTests" -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
+
+
+
+*** If you believe this error represents a bug, please attach the result bundle at /tmp/dd/Logs/Test/Test-UITests-2026.12.31_12-53-02-+0000.xcresult
+
+
+Test session results, code coverage, and logs:
+	/tmp/dd/Logs/Test/Test-UITests-2026.12.31_12-53-02-+0000.xcresult
+
+Testing started
++ 12:54:40 ls '/tmp/shots/08-*.png'
+ls: /tmp/shots/08-*.png: No such file or directory
++ 12:54:40 xcrun simctl shutdown 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:54:40 limit 240 /usr/bin/xcrun simctl shutdown 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:54:40 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl shutdown 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:54:47 xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:54:47 limit 240 /usr/bin/xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:54:47 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:54:59 xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:55:00 limit 240 /usr/bin/xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
++ 12:55:02 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
+Monitoring boot status for iPhone 17 (67A19394-84B0-410F-B0E3-A58B4380B622).
+Device already booted, nothing to do.
+
++ 12:56:49 sleep 20
++ 12:57:09 xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 12:57:09 limit 240 /usr/bin/xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 12:57:09 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 12:57:11 open_site
++ 12:57:11 xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 12:57:11 sleep 25
++ 12:57:11 limit 240 /usr/bin/xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 12:57:11 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 12:57:36 for try in 1 2 3 4
++ 12:57:37 sleep 3
++ 12:57:37 xcrun simctl location 67A19394-84B0-410F-B0E3-A58B4380B622 set 3.1579,101.7116
++ 12:57:38 limit 240 /usr/bin/xcrun simctl location 67A19394-84B0-410F-B0E3-A58B4380B622 set 3.1579,101.7116
++ 12:57:38 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl location 67A19394-84B0-410F-B0E3-A58B4380B622 set 3.1579,101.7116
++ 12:57:41 rm -f '/tmp/shots/*.png' '/tmp/shots/0*.txt' '/tmp/shots/fail*' /tmp/shots/taps.txt
++ 12:57:41 TEST_RUNNER_PAGE_LANG=en
++ 12:57:41 grep -v 'Get all elements\|Checking existence'
++ 12:57:41 tail -40
++ 12:57:41 limit 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
++ 12:57:41 perl -e 'alarm shift; exec @ARGV or die' 2000 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/InstallTests -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
+2026-12-31 12:58:28.092 xcodebuild[22897:88437] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 12:58:28.259 xcodebuild[22897:88437] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 12:58:28.360 xcodebuild[22897:88437] [MT] IDELaunchReport: 5e38d15a5f1f9e80:5e38d15a5f1fa200:Launching UITests Finished with error: Simulator device failed to install the application.
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    DVTErrorCreationDateKey = "2026-12-31 12:58:28 +0000";
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    SimCallingSelector = "installApplication:withOptions:installationInfo:error:";
+    SourceFileLine = 778;
+}
+--
+Failed to get bundle ID from /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    SourceFileLine = 778;
+}
+--
+
+2026-12-31 12:58:28.360 xcodebuild[22897:88437] [MT] IDELaunchReport: 5e38d15a5f1f9e80:5e38d15a5f1fa200:Launching UITests com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "67A19394-84B0-410F-B0E3-A58B4380B622";
+    "device_model" = "iPhone18,3";
+    "device_osBuild" = "27.0 (24A434)";
+    "device_osBuild_monotonic" = 24000434000000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone18,3";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 162;
+    "operation_errorCode" = 13;
+    "operation_errorDomain" = IXErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDELaunchiPhoneSimulatorLauncher;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 1;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 64;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_runnable_productType" = "com.apple.product-type.application";
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.1";
+    "sdk_osVersion" = "27.1";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+}
+2026-12-31 12:58:28.361 xcodebuild[22897:88437] [MT] IDESchemeActionSDKRecord: operatingSystemBuild = <DVTBuildVersion 24A94232>, error = invalidDigitCount(94232).
+2026-12-31 12:58:28.362 xcodebuild[22897:88437] [MT] IDELaunchReport: 5e38d15a5f1f9e80:5e38d15a5f1f9e80: Finished with error: Simulator device failed to install the application.
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    DVTErrorCreationDateKey = "2026-12-31 12:58:28 +0000";
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    IDERunOperationFailingWorker = IDELaunchiPhoneSimulatorLauncher;
+    SimCallingSelector = "installApplication:withOptions:installationInfo:error:";
+    SourceFileLine = 778;
+}
+--
+Failed to get bundle ID from /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app
+Domain: IXErrorDomain
+Code: 13
+Failure Reason: Missing bundle ID.
+User Info: {
+    FunctionName = "+[IXPlaceholder _placeholderForBundle:client:withParent:installType:metadata:placeholderType:mayBeDeltaPackage:isFromSerializedPlaceholder:location:error:]";
+    SourceFileLine = 778;
+}
+--
+
+2026-12-31 12:58:28.362 xcodebuild[22897:88437] [MT] IDELaunchReport: 5e38d15a5f1f9e80:5e38d15a5f1f9e80: com.apple.dt.IDERunOperationWorkerFinished {
+    "device_identifier" = "67A19394-84B0-410F-B0E3-A58B4380B622";
+    "device_model" = "iPhone18,3";
+    "device_osBuild" = "27.0 (24A434)";
+    "device_osBuild_monotonic" = 24000434000000000;
+    "device_os_variant" = 1;
+    "device_platform" = "com.apple.platform.iphonesimulator";
+    "device_platform_family" = 2;
+    "device_reality" = 2;
+    "device_thinningType" = "iPhone18,3";
+    "device_transport" = 4;
+    "launchSession_initiator" = 1;
+    "launchSession_schemeCommand" = "Test Without Building";
+    "launchSession_schemeCommand_enum" = 102;
+    "launchSession_targetArch" = arm64;
+    "launchSession_targetArch_enum" = 6;
+    "operation_duration_ms" = 301;
+    "operation_errorCode" = 13;
+    "operation_errorDomain" = IXErrorDomain;
+    "operation_errorWorker" = IDELaunchiPhoneSimulatorLauncher;
+    "operation_error_reportable" = 1;
+    "operation_name" = IDERunOperationWorkerGroup;
+    "param_consoleMode" = 0;
+    "param_debugger_attachToExtensions" = 0;
+    "param_debugger_attachToXPC" = 0;
+    "param_debugger_type" = 1;
+    "param_destination_isProxy" = 0;
+    "param_destination_platform" = "com.apple.platform.iphonesimulator";
+    "param_diag_MTE_enable" = 0;
+    "param_diag_MainThreadChecker_stopOnIssue" = 0;
+    "param_diag_MallocStackLogging_enableDuringAttach" = 0;
+    "param_diag_MallocStackLogging_enableForXPC" = 0;
+    "param_diag_allowLocationSimulation" = 1;
+    "param_diag_checker_mtc_enable" = 0;
+    "param_diag_checker_tpc_enable" = 1;
+    "param_diag_gpu_frameCapture_enable" = 3;
+    "param_diag_gpu_shaderValidation_enable" = 0;
+    "param_diag_gpu_validation_enable" = 1;
+    "param_diag_guardMalloc_enable" = 0;
+    "param_diag_memoryGraphOnResourceException" = 0;
+    "param_diag_queueDebugging_enable" = 0;
+    "param_diag_runtimeProfile_generate" = 0;
+    "param_diag_sanitizer_asan_enable" = 0;
+    "param_diag_sanitizer_mtasan_enable" = 0;
+    "param_diag_sanitizer_tsan_enable" = 0;
+    "param_diag_sanitizer_tsan_stopOnIssue" = 0;
+    "param_diag_sanitizer_ubsan_enable" = 0;
+    "param_diag_sanitizer_ubsan_stopOnIssue" = 0;
+    "param_diag_showNonLocalizedStrings" = 0;
+    "param_diag_viewDebugging_enabled" = 0;
+    "param_diag_viewDebugging_insertDylibOnLaunch" = 0;
+    "param_install_style" = 2;
+    "param_launcher_UID" = 2;
+    "param_launcher_allowDeviceSensorReplayData" = 0;
+    "param_launcher_kind" = 0;
+    "param_launcher_style" = 0;
+    "param_launcher_substyle" = 64;
+    "param_runnable_appExtensionHostRunMode" = 0;
+    "param_runnable_productType" = "com.apple.product-type.application";
+    "param_testing_launchedForTesting" = 1;
+    "param_testing_suppressSimulatorApp" = 1;
+    "param_testing_usingCLI" = 0;
+    "sdk_canonicalName" = "iphonesimulator27.1";
+    "sdk_osVersion" = "27.1";
+    "sdk_platformID" = 7;
+    "sdk_variant" = iphonesimulator;
+}
+2026-12-31 12:59:49.694 xcodebuild[22897:88437] [MT] IDETestOperationsObserverDebug: 84.683 elapsed -- Testing started completed.
+2026-12-31 12:59:49.694 xcodebuild[22897:88437] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-12-31 12:59:49.694 xcodebuild[22897:88437] [MT] IDETestOperationsObserverDebug: 84.683 sec, +84.683 sec -- end
+Testing failed:
+	Simulator device failed to install the application.
+	UITests-Runner encountered an error (Failed to install or launch the test runner. (Underlying Error: Simulator device failed to install the application. Missing bundle ID. (Underlying Error: Failed to get bundle ID from /tmp/dd/Build/Products/Debug-iphonesimulator/UITests-Runner.app. Missing bundle ID.)))
+
+** TEST EXECUTE FAILED **
+
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests "-only-testing:UITests/InstallTests" -test-timeouts-enabled YES -default-test-execution-time-allowance 1800 -maximum-test-execution-time-allowance 1800 -destination id=67A19394-84B0-410F-B0E3-A58B4380B622 -derivedDataPath /tmp/dd
+
+
+
+*** If you believe this error represents a bug, please attach the result bundle at /tmp/dd/Logs/Test/Test-UITests-2026.12.31_12-58-24-+0000.xcresult
+
+
+Test session results, code coverage, and logs:
+	/tmp/dd/Logs/Test/Test-UITests-2026.12.31_12-58-24-+0000.xcresult
+
+Testing started
++ 13:00:06 ls '/tmp/shots/08-*.png'
+ls: /tmp/shots/08-*.png: No such file or directory
++ 13:00:06 xcrun simctl shutdown 67A19394-84B0-410F-B0E3-A58B4380B622
++ 13:00:06 limit 240 /usr/bin/xcrun simctl shutdown 67A19394-84B0-410F-B0E3-A58B4380B622
++ 13:00:06 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl shutdown 67A19394-84B0-410F-B0E3-A58B4380B622
++ 13:00:12 xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 13:00:12 limit 240 /usr/bin/xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 13:00:12 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl boot 67A19394-84B0-410F-B0E3-A58B4380B622
++ 13:00:22 xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
++ 13:00:23 limit 240 /usr/bin/xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
++ 13:00:23 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl bootstatus 67A19394-84B0-410F-B0E3-A58B4380B622
+Monitoring boot status for iPhone 17 (67A19394-84B0-410F-B0E3-A58B4380B622).
+Device already booted, nothing to do.
+
++ 13:02:15 sleep 20
++ 13:02:37 xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 13:02:37 limit 240 /usr/bin/xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 13:02:37 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl status_bar 67A19394-84B0-410F-B0E3-A58B4380B622 override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ''
++ 13:02:40 open_site
++ 13:02:40 xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 13:02:40 sleep 25
++ 13:02:40 limit 240 /usr/bin/xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 13:02:40 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl openurl 67A19394-84B0-410F-B0E3-A58B4380B622 https://carimakanhalal.com/
++ 13:03:05 xcrun simctl io 67A19394-84B0-410F-B0E3-A58B4380B622 screenshot /tmp/shots/zz-end.png
++ 13:03:05 limit 240 /usr/bin/xcrun simctl io 67A19394-84B0-410F-B0E3-A58B4380B622 screenshot /tmp/shots/zz-end.png
++ 13:03:05 perl -e 'alarm shift; exec @ARGV or die' 240 /usr/bin/xcrun simctl io 67A19394-84B0-410F-B0E3-A58B4380B622 screenshot /tmp/shots/zz-end.png
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 2783269D-F173-4C22-96BD-224A0C716241 (screenID: 1, name: LCD)
+Wrote screenshot to: /tmp/shots/zz-end.png
