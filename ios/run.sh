@@ -1,6 +1,9 @@
 #!/bin/bash
 # run.sh <ms|en> <iOS major>
-set -x
+PS4='+ $(date +%T) '; set -x
+# On the iOS 27 Mac a setup step sometimes hangs for most of an hour: every one gets a limit (macOS has no `timeout`).
+limit() { perl -e 'alarm shift; exec @ARGV or die' "$@"; }
+xcrun() { limit 240 /usr/bin/xcrun "$@"; }
 cd "$(dirname "$0")"
 # On iOS 27 openurl sometimes never returns: do not wait for it.
 open_site() { xcrun simctl openurl "$UDID" "$URL" & sleep 25; }
@@ -21,15 +24,18 @@ xcrun simctl spawn "$UDID" defaults write "Apple Global Domain" AppleLocale -str
 xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID"
 xcrun simctl ui "$UDID" appearance light
 xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ""
-which xcodegen || brew install xcodegen || { curl -sL -o /tmp/xg.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip && unzip -q /tmp/xg.zip -d /tmp/xg && export PATH="/tmp/xg/xcodegen/bin:$PATH"; }
+which xcodegen || HOMEBREW_NO_AUTO_UPDATE=1 limit 300 brew install xcodegen || { curl -sL -o /tmp/xg.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip && unzip -q /tmp/xg.zip -d /tmp/xg && export PATH="/tmp/xg/xcodegen/bin:$PATH"; }
 xcodegen generate
-xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination "id=$UDID" -derivedDataPath /tmp/dd | tail -15
+for build in 1 2 3; do
+  limit 900 xcodebuild build-for-testing -project Captures.xcodeproj -scheme UITests -destination "id=$UDID" -derivedDataPath /tmp/dd | tail -15
+  ls /tmp/dd/Build/Products/*.xctestrun && break
+done
 open_site
 # Safari on the simulator quits or misses a tap now and then: start over until the installed app has opened.
 for try in 1 2 3 4; do
   xcrun simctl location "$UDID" set 3.1579,101.7116 & sleep 3
   rm -f /tmp/shots/*.png /tmp/shots/0*.txt /tmp/shots/fail* /tmp/shots/taps.txt
-  TEST_RUNNER_PAGE_LANG=$LANG_ xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/$TEST -test-timeouts-enabled YES -default-test-execution-time-allowance 720 -maximum-test-execution-time-allowance 720 -destination "id=$UDID" -derivedDataPath /tmp/dd | grep -v "Get all elements\|Checking existence" | tail -40
+  TEST_RUNNER_PAGE_LANG=$LANG_ limit 1200 xcodebuild test-without-building -project Captures.xcodeproj -scheme UITests -only-testing:UITests/$TEST -test-timeouts-enabled YES -default-test-execution-time-allowance 720 -maximum-test-execution-time-allowance 720 -destination "id=$UDID" -derivedDataPath /tmp/dd | grep -v "Get all elements\|Checking existence" | tail -40
   ls /tmp/shots/08-*.png && break
   # Once Safari has crashed its pages stay blank: restart the phone.
   xcrun simctl shutdown "$UDID"; xcrun simctl boot "$UDID"; xcrun simctl bootstatus "$UDID"; sleep 20
