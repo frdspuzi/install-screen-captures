@@ -1,0 +1,5 @@
+Privasi & Keselamatan | com.apple.settings.privacyAndSecurity | 16.0 638.0 370.0 52.0
+Perkhidmatan Lokasi |  | 76.0 422.6666666666667 157.66666666666666 20.333333333333314
+Tapak Web Safari | com.apple.mobilesafari | 16.0 509.33333015441895 370.0 52.0
+Semasa Guna App | LOCATION_SERVICES_AUTH_WHEN_IN_USE | 16.0 279.66666412353516 370.0 53.0
+Cuba Lagi |  | 24.0 712.0 354.0 41.0
