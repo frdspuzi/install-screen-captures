@@ -19,12 +19,15 @@ all=[x for x in all if x[1]['name'] in want]
 all.sort(key=lambda x:(int(x[0].split('-')[-1]), want.index(x[1]['name'])))  # the oldest of this iOS: 26.4 does not paint
 print(all[0][1]['udid'])")
 [ "$LANG_" = ms ] && LOCALE=ms_MY CODE=ms-MY || LOCALE=en_MY CODE=en-MY
-# The language goes in before the first start: every start keeps the iOS 27 Mac busy for many minutes.
-PREFS="$HOME/Library/Developer/CoreSimulator/Devices/$UDID/data/Library/Preferences"; mkdir -p "$PREFS"
-defaults write "$PREFS/.GlobalPreferences.plist" AppleLanguages -array "$CODE"
-defaults write "$PREFS/.GlobalPreferences.plist" AppleLocale -string "$LOCALE"
 limit 900 /usr/bin/xcrun simctl boot "$UDID"; limit 900 /usr/bin/xcrun simctl bootstatus "$UDID"
-xcrun simctl spawn "$UDID" defaults read "Apple Global Domain" AppleLanguages
+# The language is set inside the running phone, then it starts again (written to its files from outside, it is ignored). Never go on in the wrong one.
+for i in 1 2 3; do
+  xcrun simctl spawn "$UDID" defaults write "Apple Global Domain" AppleLanguages -array "$CODE"
+  xcrun simctl spawn "$UDID" defaults write "Apple Global Domain" AppleLocale -string "$LOCALE"
+  xcrun simctl shutdown "$UDID"; limit 900 /usr/bin/xcrun simctl boot "$UDID"; limit 900 /usr/bin/xcrun simctl bootstatus "$UDID"
+  xcrun simctl spawn "$UDID" defaults read "Apple Global Domain" AppleLanguages | tee /tmp/shots/language.txt; grep -q "$CODE" /tmp/shots/language.txt && break
+done
+grep -q "$CODE" /tmp/shots/language.txt || { echo "the phone is not in $CODE"; exit 1; }
 xcrun simctl ui "$UDID" appearance light
 xcrun simctl status_bar "$UDID" override --time 9:41 --batteryState discharging --batteryLevel 100 --cellularBars 4 --wifiBars 3 --operatorName ""
 which xcodegen || HOMEBREW_NO_AUTO_UPDATE=1 limit 300 brew install xcodegen || { curl -sL -o /tmp/xg.zip https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip && unzip -q /tmp/xg.zip -d /tmp/xg && export PATH="/tmp/xg/xcodegen/bin:$PATH"; }
