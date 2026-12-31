@@ -1,5 +1,5 @@
 """Install the site from Chrome on the emulator. Usage: run.py <ms|en>"""
-import os, re, subprocess, sys, time
+import json, os, re, subprocess, sys, time, urllib.request
 import xml.etree.ElementTree as ET
 LANG, OUT = sys.argv[1], '/tmp/shots'
 os.makedirs(OUT, exist_ok=True)
@@ -45,6 +45,26 @@ def tap(*words, wait=15, begins=True):
     return False
 
 
+# As ios/head.py, for Chrome: move the web manifest and the app's tags from the page's <body> to its <head>, as the next version sends them.
+MOVE = """document.head.append(...document.body.querySelectorAll('title, link[rel="manifest"], link[rel="icon"], link[rel="apple-touch-icon"], meta[name="mobile-web-app-capable"], meta[name^="apple-mobile-web-app-"]'))"""
+
+
+def fix_head(port=9222):
+    import websocket
+    pages = json.load(urllib.request.urlopen(f'http://127.0.0.1:{port}/json/list'))
+    page = next(p for p in pages if p['type'] == 'page' and 'carimakanhalal.com' in p['url'])
+    ws = websocket.create_connection(page['webSocketDebuggerUrl'], suppress_origin=True, timeout=30)
+    def call(n, method, **params):
+        ws.send(json.dumps({'id': n, 'method': method, 'params': params}))
+        while True:
+            m = json.loads(ws.recv())
+            if m.get('id') == n: return m
+    call(1, 'Runtime.evaluate', expression=MOVE); time.sleep(5)
+    print('manifest', str(call(2, 'Page.getAppManifest'))[:300])
+    print('in the way of installing:', call(3, 'Page.getInstallabilityErrors'))
+    ws.close()
+
+
 adb('root'); time.sleep(3); adb('wait-for-device')
 sh(f'setprop persist.sys.locale {"ms-MY" if LANG == "ms" else "en-US"}')
 adb('reboot'); time.sleep(10); adb('wait-for-device')
@@ -63,6 +83,8 @@ sh('am start -a android.intent.action.VIEW -d https://carimakanhalal.com/ com.an
 time.sleep(30)
 shot('00-first')
 if tap('com.android.chrome:id/negative_button', 'No thanks', 'Tidak', wait=3): time.sleep(2)
+adb('forward', 'tcp:9222', 'localabstract:chrome_devtools_remote')
+fix_head()
 if LANG == 'en': tap('EN', wait=5, begins=False); time.sleep(3)
 shot('01-page')
 tap('com.android.chrome:id/menu_button')

@@ -124,8 +124,10 @@ final class InstallTests: XCTestCase {
         guard let icon = find(home, ["CariMakanHalal"], wait: 30) else { shot("fail-icon", home); return XCTFail("no icon") }
         tap(icon)
         sleep(20)
-        redrawMap(home)
-        redrawMap(home)  // once was not enough on iOS 26
+        // The installed app has its own layout: look for the map again, and only in the app itself.
+        let web = XCUIApplication(bundleIdentifier: "com.apple.webapp")
+        chip = .zero; cross = .zero
+        if web.state == .runningForeground { redrawMap(web); redrawMap(web) }  // once was not enough on iOS 26
         shot("08-app", home)
     }
 }
